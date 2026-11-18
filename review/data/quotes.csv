@@ -253,6 +253,10 @@ A--Zhong-2025,"Traditional static threshold systems often generate excessive fal
 A--Zhong-2025,"The framework's unsupervised learning approach allows it to be used in federated environments, where labeled training data can be scarce or absent.","Sec. 5.2.2, p. 8",model_algorithm_integration
 A--Zhong-2025,"The problem with the proposed adaptive threshold algorithm is that if the market is abnormal and entirely unexpected behaviour should occur in the markets, then this approach does not handle it well.","Sec. 5.3, p. 9",model_performance_evaluation
 A--Zhong-2025,Validation on anonymized real-world datasets from financial institutions would provide crucial evidence of the framework's operational effectiveness and identify additional edge cases requiring algorithmic refinement.,"Sec. 5.3, p. 9",model_performance_evaluation
+I--Burgi-2025,"For directional predictions, a similar framework does not exist. Instead, there are a number of specialized tests available that are able to assess the accuracy for specific cases.","Sect. I, p. 7909",model_performance_evaluation
+I--Burgi-2025,Rejecting the null of independence can be interpreted as the forecast being different from randomly guessing.,"Sect. II, p. 7910",model_performance_evaluation
+I--Burgi-2025,the Pesaran and Timmermann (1992) test has a higher variance in finite samples,"Sect. II, p. 7910",model_performance_evaluation
+I--Burgi-2025,"while following the predictions of German forecasters is profitable, just picking the same direction as last period will lead to a higher profit","Sect. VI, p. 7916",model_performance_evaluation
 I--Ganong-2025,"In about three quarters of months, workers' pay differs from the prior month.","Section 3, p. 4",income_expense_management
 I--Ganong-2025,"The median month has a change of 5 percent, and in one quarter of months the change in pay is at least 17 percent.","Section 3, p. 4",income_expense_management
 I--Ganong-2025,"This earnings instability is pervasive, but it has been masked in past analysis of annual data.","Abstract, p. 2",income_expense_management
@@ -423,6 +427,10 @@ I--FederalReserve-2024,"Thirty percent of adults with family income less than $2
 I--FederalReserve-2024,"In 2023, 54 percent of adults said they had set aside money for three months of expenses in an emergency savings or 'rainy day' fund—unchanged from 2022 but down from a high of 59 percent of adults in 2021.","Expenses section, page 37",savings_debt_management
 I--FederalReserve-2024,Fifteen percent of all adults said that they could have covered three months of expenses in this way. Thirty-one percent of adults indicated they could not cover three months of expenses by any means.,"Expenses section, page 38",savings_debt_management
 I--FederalReserve-2024,"Forty-five percent of adults said they were mostly or very comfortable choosing and managing their investments, while 55 percent of adults said they were not comfortable or only slightly comfortable.","Retirement and Investments section, page 72",financial_planning
+I--Pradipta-2024,"SARIMA with a windowing size of 56, indicating the smallest MAPE value of 3,91%. The value <10%, so it can be said to produce an excellent forecasting value.","Abstract, p. 22",sarima
+I--Pradipta-2024,"In the windowing process, changing a window's size produces the lowest error value","Sect. D, p. 26",model_performance_evaluation
+I--Pradipta-2024,"If the results of the MAPE value are < 10%, then it can be said that the forecasting results are excellent.","Sect. E, p. 26",model_performance_evaluation
+I--Pradipta-2024,the MAPE value of the SARIMA model with windowing size 56 has the smallest value of 3.91%,"Sect. F, p. 29",sarima
 I--Simonse-2024,"We found that the combination of economic factors predicted financial stress better than income alone. Particularly, buffer savings had a large contribution to predicting financial stress.","Abstract, p. 1",savings_debt_management
 I--Simonse-2024,"The number of debts had a smaller relative contribution to predicting financial stress, whereas we did not find support for debt amount as a predictor of financial stress.","Abstract, p. 1",savings_debt_management
 I--Simonse-2024,"Employment was negatively associated with financial stress, but only for households with the lowest incomes. We found no support for income volatility predicting financial stress.","Abstract, p. 1",income_expense_management
@@ -510,6 +518,13 @@ A--Alenazi-2023,Such functions however prioritize cognitive operations rather th
 A--Alenazi-2023,This indicates limited support for encouraging users to compare their entered transactions with those in bank statements.,"Sec. 5.4, p. 7",pfm_apps_problems
 A--Alenazi-2023,we strongly call for better design for budgeting app articulating the concept of mental accounting and support the use of money envelopes with allocated budget,"Sec. 5.3, p. 7",budgeting
 A--Alenazi-2023,"Findings suggest the value of more nuanced vocabulary for describing the key concepts of accounts, transactions and budgets as informed by mental accounting theory","Sec. 6, p. 7",pfm_apps_features
+A--Arumugam-2023,Theil's U-statistics provides a measure of forecast accuracy relative to a naive forecast model. Lower values of Theil's U-statistics indicate better forecast accuracy.,"Sect. 4, p. 6",model_performance_evaluation
+A--Arumugam-2023,The most parsimonious ARIMA or SARIMA model was selected for each dataset,"Abstract, p. 1",sarima
+A--Arumugam-2023,Negative values of the Frantic measure suggest an overestimation of the time series,"Sect. 4, p. 6",model_performance_evaluation
+A--Dobos-2023,"another approach which is used for gross error detection is Inter Quartile Range (IQR), in which an instance outside of the range between the first and third quartile is considered anomalous","Sect. 2, p. 3",interquartile_range
+A--Dobos-2023,IQR is the confident method in which its Selectivity is 98.1% and 99.15% on average on 5% and 10% GE datasets,"Sect. 4.5, p. 22",interquartile_range
+A--Dobos-2023,The OP is intuitively the ability of a GE detector to find all the positive samples ... the Selectivity is intuitively the ability of a GE detector not to label as positive a sample that is negative,"Sect. 4, p. 11",model_performance_evaluation
+A--Dobos-2023,"Although OCSVM outperforms the others on F1 Score, Accuracy, and OP, this method outputted a higher value of false positive than the others","Sect. 4.5, p. 22",model_performance_evaluation
 I--Hamid-2023,"The Organisation for Economic Co-operation and Development Financial Literacy Survey of 2018 response is used to study the impact of financial knowledge, financial inclusion, and socio-demographic characteristics on financial resilience.","Abstract, p. 479",data_collection
 I--Hamid-2023,"The third component (Resil 3) is related to having financial cushion, taking into consideration elements connected to the ability in withstanding financial shock.",p. 483,savings_debt_management
 I--Hamid-2023,The last component (Resil 5) is related to having a financial planning includes elements linked to actively saving and having financial goals in the future.,p. 483,financial_planning
@@ -522,6 +537,10 @@ I--Hamid-2023,"It is also observed that in comparison with living in the centre 
 I--Hamid-2023,This suggests that higher financial knowledge facilitates individuals in managing their finances and handling financial shortfall and stress.,p. 496,savings_debt_management
 I--Hamid-2023,"This includes elements related to keeping control of money, taking care of expenditure, having financial cushion, handling financial shortfall and stress, and having a financial planning.",p. 496,financial_planning
 I--Hamid-2023,"Overall, it is found that higher final knowledge increases the probability of being financially resilient.",p. 496,financial_planning
+I--Hewamalage-2023,Arguably the simplest benchmark that is commonly employed in forecasting is the naive forecast ... that simply uses the last known observation as the forecast.,"Sect. 3.1.1, p. 795",sarima
+I--Hewamalage-2023,"On series that have clear seasonal patterns, models should accordingly be benchmarked against the seasonal naive model as the most simplistic benchmark","Sect. 3.1.2, p. 799",sarima
+I--Hewamalage-2023,"on series having values close to 0, MAPE gives excessively large values irrespective of the actual prediction","Sect. 3.3, p. 802",model_performance_evaluation
+I--Hewamalage-2023,The visual appeal of a generated forecast ... are not good criteria to judge forecasts.,"Sect. 3.4, p. 802",model_performance_evaluation
 I--Sapiri-2023,Financial attitude is an important thing in making investment decisions.,"Sect. 5, p. 51",financial_planning
 I--Sapiri-2023,"Good financial behavior, such as budget management and savings, contributes to smart investment decisions.","Abstract, p. 45",savings_debt_management
 I--Sapiri-2023,"Financial literacy is a factor influencing individual investment decisions (Xiao et al., 2006).","Sect. 5, p. 51",financial_planning
@@ -550,3 +569,9 @@ I--Yeo-2023,the theory of financial planning behaviour has not been empirically 
 I--Yeo-2023,the outcomes of financial planning have not been theorised,"Sect. Limitations and future research directions, p. 16",financial_planning
 I--Yeo-2023,the systematic literature review herein was limited to a single theoretical lens (TPB).,"Sect. Limitations and future research directions, p. 16",financial_planning
 I--Yeo-2023,the relationships in the theory of financial planning behaviour are inherently linear.,"Sect. Limitations and future research directions, p. 16",financial_planning
+I--HyndmanKoehler-2006,A scaled error is less than one if it arises from a better forecast than the average one-step naive forecast computed in-sample.,"Sect. 3, p. 685",model_performance_evaluation
+I--HyndmanKoehler-2006,"When MASE < 1, the proposed method gives, on average, smaller errors than the one-step errors from the naive method.","Sect. 3, p. 685",model_performance_evaluation
+I--HyndmanKoehler-2006,"many of these proposed measures of forecast accuracy are not generally applicable, can be infinite or undefined, and can produce misleading results","Sect. 1, p. 679",model_performance_evaluation
+I--PesaranTimmermann-1992,This article develops a distribution-free procedure for testing the accuracy of forecasts when the focus of the analysis is on the correct prediction of the direction of change,"Abstract, p. 461",model_performance_evaluation
+I--PesaranTimmermann-1992,the test does not require quantitative information on y and uses only information on the signs of y_t and x_t,"Sect. 1, p. 461",model_performance_evaluation
+I--PesaranTimmermann-1992,"it is possible to imagine cases in which the rational-expectations hypothesis is not rejected, and yet expectations have little predictive power","Sect. 3, p. 464",model_performance_evaluation

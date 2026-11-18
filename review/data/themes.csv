@@ -7,14 +7,14 @@ Personal Financial Management Apps,pfm_apps_overview,Overview of Personal Financ
 Personal Financial Management Apps,pfm_apps_features,Features of Personal Financial Management Apps,6,A--DSouza-2026; I--Yadav-2026; A--Ghonaim-2025; A--Thakur-2025; L--Vecina-2025; A--Alenazi-2023
 Personal Financial Management Apps,pfm_apps_problems,Problems in Personal Financial Management Apps,6,A--DSouza-2026; I--Yadav-2026; A--Ghonaim-2025; A--Thakur-2025; L--Vecina-2025; A--Alenazi-2023
 Personal Financial Management Apps,pfm_apps_importance,Importance of PFM Applications in Financial Planning,2,I--Yadav-2026; L--Vecina-2025
-Models and Algorithms,sarima,Seasonal Auto-Regressive Integrated Moving Average,5,A--DSouza-2026; A--Lu-2025; L--Dasmarinas-2024; I--Box-2015; I--Hyndman-2007
+Models and Algorithms,sarima,Seasonal Auto-Regressive Integrated Moving Average,8,A--DSouza-2026; A--Lu-2025; I--Pradipta-2024; L--Dasmarinas-2024; A--Arumugam-2023; I--Hewamalage-2023; I--Box-2015; I--Hyndman-2007
 Models and Algorithms,rule_based_classification,Rule-Based Classification,8,A--DSouza-2026; I--Yadav-2026; A--DeyArefin-2025; A--Zhong-2025; A--Guo-2024; I--Laaber-2024; L--Bunyi-2024; I--Arfani-2022
 Models and Algorithms,linear_programming,Linear Programming,4,I--Yadav-2026; A--Gulbakyt-2025; A--Lu-2025; A--DeZarza-2024
-Models and Algorithms,interquartile_range,Inter-Quartile Range,1,I--Tukey-1977
+Models and Algorithms,interquartile_range,Inter-Quartile Range,2,A--Dobos-2023; I--Tukey-1977
 Models and Algorithms,model_algorithm_integration,Integration of Models and Algorithms,10,A--DSouza-2026; I--Yadav-2026; A--Ghonaim-2025; A--Hamdare-2025; A--Huang-2025; A--Lu-2025; A--Thakur-2025; A--Zhong-2025; L--Santiago-2025; A--DeZarza-2024
 System Methodology,development_methodology,Development Methodology,2,L--Santiago-2025; I--Sathe-2023
 System Methodology,data_collection,Data Collection,14,I--Yadav-2026; L--Francisco-2026; L--PSA-2026; A--DeyArefin-2025; A--Ghonaim-2025; A--Gulbakyt-2025; A--Hamdare-2025; L--BangkoSentral-2025; L--Esperanza-2025; L--PSA-2025; L--Santiago-2025; L--Vecina-2025; L--Bunyi-2024; L--Dasmarinas-2024
 System Methodology,model_development,Model Development,8,I--Yadav-2026; L--PSA-2026; A--DeyArefin-2025; A--Ghonaim-2025; A--Hamdare-2025; A--Thakur-2025; A--Zhong-2025; L--PSA-2025
 System Methodology,system_development,System Development,5,I--Yadav-2026; A--DeyArefin-2025; A--Ghonaim-2025; A--Thakur-2025; L--Santiago-2025
 System Evaluation,software_quality_evaluation,Software Quality Evaluation,10,A--DSouza-2026; A--Ghonaim-2025; A--Huang-2025; I--Lim-2025; L--Santiago-2025; I--Ariningsih-2024; I--ISO-2023; I--Lianto-2023; I--Lewis-2018; I--Brooke-1996
-System Evaluation,model_performance_evaluation,Model Performance Evaluation,14,A--DSouza-2026; A--DeyArefin-2025; A--Ghonaim-2025; A--Gulbakyt-2025; A--Hamdare-2025; A--Huang-2025; A--Lu-2025; A--Thakur-2025; A--Zhong-2025; L--Santiago-2025; A--Guo-2024; L--Bunyi-2024; L--Dasmarinas-2024; L--LaspinasMurcia-2024
+System Evaluation,model_performance_evaluation,Model Performance Evaluation,21,A--DSouza-2026; A--DeyArefin-2025; A--Ghonaim-2025; A--Gulbakyt-2025; A--Hamdare-2025; A--Huang-2025; A--Lu-2025; A--Thakur-2025; A--Zhong-2025; I--Burgi-2025; L--Santiago-2025; A--Guo-2024; I--Pradipta-2024; L--Bunyi-2024; L--Dasmarinas-2024; L--LaspinasMurcia-2024; A--Arumugam-2023; A--Dobos-2023; I--Hewamalage-2023; I--HyndmanKoehler-2006; I--PesaranTimmermann-1992

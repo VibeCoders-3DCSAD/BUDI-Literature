@@ -2,65 +2,93 @@
 
 **Checked:** 2026-11-18
 **Reference list:** `Base/references/references.md` (63 entries)
-**Corpus:** `literature/mds/` + `review/notes/` (53 papers)
+**Corpus:** `literature/mds/` + `review/notes/` (60 papers)
 **Builder:** `scripts/build_matrix.py --check` — 0 errors, 12 informational gaps
 
 This file records how the Literature corpus lines up with the reference list the
-chapters cite, and what the last repair changed. It is authored, not generated;
+chapters cite, and what the last pass changed. It is authored, not generated;
 regenerate the numbers with `scripts/build_matrix.py --check` if the corpus moves.
+
+The official paper set is the Drive reference list plus any paper added by a task
+file in `In/`. `In/task.md` added the metric-definition sources behind the Chapter
+3 thresholds, and that is where the seven papers below came from.
 
 ---
 
-## State after the repair
+## State after this pass
 
 | Measure | Value |
 | :--- | :--- |
-| Papers in `metadata.json` | 53 |
-| Conversions in `literature/mds/` | 53 |
-| Authored notes in `review/notes/` | 53 |
-| Notes the builder recognised before the repair | 7 |
-| Notes it recognises now | 53 |
-| Papers extracted | 51 |
+| Papers in `metadata.json` | 60 |
+| Conversions in `literature/mds/` | 60 |
+| Authored notes in `review/notes/` | 60 |
+| Papers extracted | 58 |
+| Papers with no full text | 2 |
 | Taxonomy modules covered | 19 of 19 |
 | Builder errors | 0 |
+| Informational gaps | 12 |
 
-The repair was a filename fix, not a content change. A previous pass renamed the
-notes to citation style (`Adams et al., 2022.md`), but the builder resolves a note
-as `review/notes/{paper_id}.md`, so 46 of the 53 notes were invisible and the
-matrix reported 7 extracted papers and 14 of 19 modules. Every note already
-carried its `paper_id` in frontmatter, so the 46 files were renamed back to
-`{paper_id}.md` and nothing else in them changed. The matrix, the five CSVs, and
-the two Chapter 2 summary tables were rebuilt from the corrected corpus.
+The corpus grew by seven papers on 2026-11-18, from 53 to 60. All seven were
+converted with `scripts/prepare_pdf.py --page-aware`, registered in the sidecar
+with page-1-verified metadata, and extracted into notes. `I--Hnatkowska-2022`
+gained its source PDF, which had been sitting in `literature/pdfs/` under the
+vendor filename `hnatkowska2022.pdf` and was renamed to the author-year
+convention; its note is still a stub because the text is behind a paywall.
 
-Conversion files are named by author and year, which is the documented convention:
-each is mapped back to its stem through the sidecar's `conversion_md` field, so
-their names are independent of the note names and were left alone.
+The earlier repair of the note filenames still holds: the builder resolves a note
+as `review/notes/{paper_id}.md`, and all 60 notes now match a stem.
 
 ---
 
-## References with no corpus source
+## Metric-definition sources now in the corpus
 
-Ten entries are cited in Chapters 1 to 3 but have no PDF, conversion, or note.
-They arrived with the pass that sourced the SARIMA and IQR thresholds, and they
-are the definitional citations behind the error metrics and the directional test.
+Seven of the ten sources behind the Chapter 3 thresholds are now held locally.
 
-| Reference | Cite as | Used for |
-| :--- | :--- | :--- |
-| Arumugam & Natarajan (2023) | Arumugam & Natarajan, 2023 | Theil's U2 applied to SARIMA |
-| Bürgi (2025) | Bürgi, 2025 | directional-accuracy testing |
-| Dobos et al. (2023) | Dobos et al., 2023 | IQR compared with other detectors |
-| Hewamalage et al. (2023) | Hewamalage et al., 2023 | naive and seasonal-naive baselines, MASE |
-| Hyndman & Koehler (2006) | Hyndman & Koehler, 2006 | MASE definition |
-| Lewis (1982) | Lewis, 1982 | SMAPE interpretation bands |
-| Pesaran & Timmermann (1992) | Pesaran & Timmermann, 1992 | directional-accuracy significance |
-| Powers (2011) | Powers, 2011 | precision, recall, F1 definitions |
-| Pradipta et al. (2024) | Pradipta et al., 2024 | Lewis bands in a recent SARIMA study |
-| Theil (1966) | Theil, 1966 | Theil's U2 statistic |
+| Reference | Stem | Document | Notes |
+| :--- | :--- | :--- | :--- |
+| Arumugam & Natarajan (2023) | `A--Arumugam-2023` | Instrumentation Mesure Métrologie 22(4) | Theil's U for ARIMA and SARIMA |
+| Bürgi (2025) | `I--Burgi-2025` | Applied Economics 57(48) | Directional-accuracy tests |
+| Dobos et al. (2023) | `A--Dobos-2023` | Computers & Chemical Engineering 175 | IQR as a detector, with precision figures |
+| Hewamalage et al. (2023) | `I--Hewamalage-2023` | Data Mining and Knowledge Discovery 37(2) | Naive and seasonal-naive baselines, MASE |
+| Hyndman & Koehler (2006) | `I--HyndmanKoehler-2006` | International Journal of Forecasting 22(4) | MASE definition |
+| Pesaran & Timmermann (1992) | `I--PesaranTimmermann-1992` | Journal of Business & Economic Statistics 10(4) | Directional-accuracy test |
+| Pradipta et al. (2024) | `I--Pradipta-2024` | JANAPATI 13(1) | SARIMA with a sliding window, MAPE 3.91% |
 
-All ten are marked `[verified]` in the reference list, so their metadata is
-already settled; what is missing is the source document and therefore the note.
-Adding them would give the corpus a `model_performance_evaluation` source for
-every metric the chapters use, which is the weakest part of the current coverage.
+Three findings from reading these sources affect how Chapter 3 should cite them.
+
+1. **Pradipta et al. do not cite Lewis (1982).** Their four-band MAPE scale is
+   attributed to Apriyanti et al. (2020), a support-vector-regression study of
+   traffic accidents. The bands match Lewis's, so the paper is sound evidence that
+   the scale is in current use, but it cannot carry the Lewis attribution. Cite
+   Lewis (1982) for the bands and Pradipta et al. (2024) for current use, as
+   Chapter 3 already does.
+2. **Dobos et al. define the interquartile range as the raw interval between the
+   first and third quartile**, following Laurikkala et al. (2000), not the
+   1.5-times-interquartile-range fences. Its 98.1% precision is therefore evidence
+   that an IQR rule is precise when false alarms are the concern, not a measurement
+   of the exact rule BUDGIE implements. Chapter 3 should describe it that way.
+3. **Pesaran and Timmermann's page range is 461–465**, as printed in the journal
+   and in `Base/references/references.md`. The working note in `In/task.md` gives
+   561–565, which is wrong.
+
+## References still with no corpus source
+
+Three entries are cited in Chapters 1 to 3 and have no PDF, conversion, or note.
+All three are inaccessible online, so the corpus cannot close them without a
+library copy or an interlibrary request.
+
+| Reference | Cite as | Used for | Status |
+| :--- | :--- | :--- | :--- |
+| Lewis, C. D. (1982) | Lewis, 1982 | SMAPE interpretation bands | Book, not available online |
+| Powers, D. M. W. (2011) | Powers, 2011 | Precision, recall, F1 definitions | Journal archive not reachable |
+| Theil, H. (1966) | Theil, 1966 | Theil's U2 statistic | Book, not available online |
+
+All three are marked `[verified]` in the reference list, so the metadata is
+settled. The definitional content they supply is also covered indirectly: Theil's
+U is defined and applied in `A--Arumugam-2023`, and precision and recall on a
+confusion matrix are defined in `A--Dobos-2023`. The notes record that the
+original definitions remain uncited from source, which is the honest state of the
+corpus until the documents arrive.
 
 ## The Bangko Sentral lettering — settled
 
@@ -82,22 +110,44 @@ The builder still reports a duplicate-year gap on `L--BangkoSentral-2026a` /
 `2026b`, which is expected: both carry `year: 2026` because the disambiguating
 letter lives in the stem, not the year field.
 
+## PDFs archived as out of scope
+
+Eight PDFs in `literature/pdfs/` matched no entry in the reference list and no
+task file, so they were moved to `bucket/archive/` on 2026-11-18. They are
+untracked (PDFs are gitignored) and the move is reversible.
+
+| File | What it is | Why it is out of scope |
+| :--- | :--- | :--- |
+| `Bangko Sentral ng Pilipinas, 2021a.pdf` | 101-page BSP report, title page unreadable | Not cited; no 2021 BSP work is in the list |
+| `Bangko Sentral ng Pilipinas, 2021b.pdf` | 2021 Consumer Finance Survey report | Superseded by the 2025 survey the chapters cite |
+| `Bangko Sentral ng Pilipinas, 2025a.pdf` | 142-page BSP report | Not the 2025 CFIS held as `L--BangkoSentral-2025` |
+| `Bangko Sentral ng Pilipinas, 2026d.pdf` | Second Quarter 2026 BSP report | A later edition; the corpus holds the Q2 CES as `2026a` |
+| `Bangko Sentral ng Pilipinas, 2026e.pdf` | Consumer Expectations Survey, Q3 2026 | A later quarter than the CES the chapters cite |
+| `Fenig & Petersen, 2024.pdf` | NBER working paper 32821, budgeting experiment | Not cited |
+| `National Institute of Standards and Technology, 2024.pdf` | NIST AI 600-1, generative AI risk profile | Not cited |
+| `Organisation for Economic Co-operation and Development, 2023.pdf` | OECD/INFE 2023 adult financial literacy survey | Not cited; the chapters use BSP and PSA data |
+
+If the paper on the AI risk framework or the OECD literacy survey is wanted later,
+the file is still in `bucket/archive/` and can be returned to `literature/pdfs/`
+and entered in the sidecar.
+
 ## Remaining gaps in the corpus itself
 
 | Gap | Count | Detail |
 | :--- | :--- | :--- |
-| Papers with no module assignment | 2 | `I--Bangor-2008`, `I--Hnatkowska-2022` |
+| Papers with no full text | 2 | `I--Bangor-2008` (SUS benchmark), `I--Hnatkowska-2022` (rule compatibility), both paywalled |
 | Entries with no DOI in `metadata.json` | 29 | Reports, theses, and book chapters without one |
 | Papers whose note records a self-contradiction | 8 | Reported as informational; the extractor keeps both figures with locators |
+| PDFs no longer on disk for a registered paper | 6 | Conversions and notes are intact; only the source PDF is absent |
 
-None of these is an error. The two unassigned papers are cited in Chapter 3 for
-the SUS benchmark and for rule-compatibility checking, so they belong in the
-corpus even before they carry modules; assigning `model_performance_evaluation`
-to both would be defensible, but the module is a claim about where the paper sits
-in the outline, so it is left to the extraction pass that reads them.
+The six papers whose source PDF is absent are `A--Hamdare-2025`,
+`I--Sapiri-2023`, `L--Vecina-2025`, `I--FederalReserve-2024`, `L--PSA-2025`, and
+`L--PSA-2026`. The sidecar still names the file it was converted from, which is
+accurate history; the PDF itself is not committed and can be re-fetched.
 
 ## What this means for sourcing
 
-The corpus matches the reference list exactly except for the ten metric sources
-above. It does not need pruning: all 53 papers map to a cited work, and all three
-BSP reports are cited in Chapters 1 and 2.
+The corpus covers every reference except the three inaccessible books and
+articles. All three BSP works are cited in Chapters 1 and 2, and every metric the
+chapters test against now has a source note, either the original definition or a
+study that applies it. No pruning is needed beyond the archived out-of-scope set.

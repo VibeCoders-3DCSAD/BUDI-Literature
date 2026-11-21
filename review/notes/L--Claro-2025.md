@@ -29,7 +29,7 @@ Filipino households face inadequate savings — only 30% hold sufficient savings
 ## Method
 
 **Design.** quantitative descriptive-correlational research design, anchored on the Capability Approach, Consumer Financial Behaviour Theory and Self-Determination Theory (Theoretical Framework, p. 174; Methodology, p. 174).
-**Sample.** n = 300 local government employees from local government units in Davao del Norte; 50.66% male and 49.33% female, spread across the 0-24 (12.33%), 25-34 (33.33%), 35-44 (37.00%), 45-54 (13.33%) and 55 and above (4.00%) age groups (Research Respondents, p. 175).
+**Sample.** n = 300 local government employees from local government units in Davao del Norte, drawn from regular, casual or contractual staff who had served at least one year; the paper prints no breakdown of the sample by sex or age (Research Respondents, p. 175).
 **Context.** geography: Davao del Norte, Philippines; population: LGU employees; setting: a structured survey of local public servants conducted in 2024, with the publisher ISRG (Background, pp. 171-172; Research Respondents, p. 175).
 
 - Ground financial well-being in the Capability Approach, Consumer Financial Behaviour Theory and Self-Determination Theory, treating well-being as the capacity to meet daily obligations, plan for expenses and handle unexpected events (Theoretical Framework, p. 174; RRL, p. 173).
@@ -41,7 +41,7 @@ Filipino households face inadequate savings — only 30% hold sufficient savings
 
 ## Key Findings
 
-- num: The study surveys 300 local government employees from Davao del Norte, 50.66% male and 49.33% female, with the largest age groups 35-44 (37.00%) and 25-34 (33.33%) (Research Respondents, p. 175).
+- num: The study surveys 300 local government employees from Davao del Norte (Research Respondents, p. 175).
 - Financial well-being is measured through three indicators — financial preparedness, beliefs of credit limits and risky indebtedness behaviour — and respondents rated preparedness and credit-limit beliefs as high or very high, and risky indebtedness behaviour as moderate (Conclusion, p. 175).
 - num: 30% of Filipinos hold sufficient savings, which the paper cites as the evidence of inadequate household financial resilience (Background, p. 172).
 - Access, availability, affordability and usage of financial services significantly predict financial well-being (Conclusion, p. 175).
@@ -86,12 +86,6 @@ Filipino households face inadequate savings — only 30% hold sufficient savings
 | Outcome | Metric | Value | CI | p | Locator |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Survey sample | respondents | 300 | — | — | Research Respondents, p. 175 |
-| Respondent sex distribution | share of sample | 50.66% male; 49.33% female | — | — | Research Respondents, p. 175 |
-| Respondent age 0-24 | share of sample | 12.33% | — | — | Research Respondents, p. 175 |
-| Respondent age 25-34 | share of sample | 33.33% | — | — | Research Respondents, p. 175 |
-| Respondent age 35-44 | share of sample | 37.00% | — | — | Research Respondents, p. 175 |
-| Respondent age 45-54 | share of sample | 13.33% | — | — | Research Respondents, p. 175 |
-| Respondent age 55 and above | share of sample | 4.00% | — | — | Research Respondents, p. 175 |
 | Filipino households with sufficient savings | share of population | 30% | — | — | Background, p. 172 |
 | Effect of financial literacy on financial well-being | reported significance | Not significant; reported as a weak positive correlation only | — | Not reported | Conclusion, p. 175 |
 | Effect of accessibility on financial well-being | reported significance | Significant; strongest of the five regressors | — | Not reported | Conclusion, p. 175 |

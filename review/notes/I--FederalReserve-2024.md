@@ -30,7 +30,7 @@ The report measures the financial conditions, spending, and savings buffers of U
 ## Method
 
 **Design.** Annual online survey of U.S. adults (Survey of Household Economics and Decisionmaking, SHED), fielded in the fourth quarter (October 2023) of each year since 2013.
-**Sample.** U.S. adults aged 18 and over; the survey is fielded online with a probability-based panel (more than 11,000 respondents in prior waves; the 2023 wave reports survey details in its appendices). Not applicable as an analytic sample in the academic-experimental sense.
+**Sample.** U.S. adults aged 18 and over; the survey is fielded online with a probability-based panel. The 2023 wave contacted 16,656 panel members, of whom 11,488 completed the survey and 11,400 remained in the final sample (Appendix). Not applicable as an analytic sample in the academic-experimental sense.
 **Context.** geography: United States; population: U.S. households/adults; setting: nationally representative panel survey.
 
 - SHED uses a probability-based internet panel to be representative of the U.S. adult population, with supplemental measures to reach under-covered groups.

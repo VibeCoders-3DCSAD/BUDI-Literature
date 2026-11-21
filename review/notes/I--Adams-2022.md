@@ -19,7 +19,7 @@ module_rationale:
 
 ## Summary
 
-Using regulatory credit-card data for 13 large banks from 2014 to 2021, the authors decompose credit-card profitability into a transaction function, a credit function, and fees. The credit function supplies about 80 percent of profitability, fees about 15 percent, and the transaction function is slightly negative once rewards and other expenses are counted. Revolvers, especially heavy revolvers, pay most of the interest and a large share of the fees.
+Using regulatory credit-card data for 13 large banks from 2014 to 2021, the authors decompose credit-card profitability into a transaction function, a credit function, and fees. The credit function supplies about 80 percent of profitability, fees about 16 percent, and the transaction function is slightly negative once rewards and other expenses are counted. Revolvers, especially heavy revolvers, pay most of the interest and a large share of the fees.
 
 ## Method
 

@@ -1449,6 +1449,128 @@
       "source_pdf_path": "literature/pdfs/Pradipta et al., 2024.pdf",
       "conversion_md": "Pradipta et al., 2024_marked.md",
       "conversion_md_path": "literature/mds/Pradipta et al., 2024_marked.md"
+    },
+    "I--Bhutta-2023": {
+      "stem": "I--Bhutta-2023",
+      "designation": "I",
+      "source_pdf": "Bhutta et al., 2023.pdf",
+      "source_pdf_sha256": "7ef812b9a6a2be5a29c02682ff7a4a3668ae8f45a21688b6282e3c67f10153c4",
+      "page_count": 43,
+      "converted_at": "2026-11-23T16:57:45Z",
+      "title": "The Smart Money is in Cash? Financial Literacy and Liquid Savings Among U.S. Families",
+      "authors": [
+        "Bhutta, N.",
+        "Blair, J.",
+        "Dettling, L. J."
+      ],
+      "first_author": "Bhutta",
+      "year": "2023",
+      "venue": "Journal of Accounting and Public Policy, 42(2), 107000",
+      "pages": "107000",
+      "doi": "10.1016/j.jaccpubpol.2022.107000",
+      "publisher": "Elsevier",
+      "note": "Federal Reserve Board. The PDF is the FEDS working paper 2021-076, dated November 17, 2021; the journal version appeared in 2023 and the reference list cites that version. Body text therefore predates the journal copy-edit.",
+      "metadata_source": "verified from PDF page 1 on 2026-11-24",
+      "source_pdf_path": "literature/pdfs/Bhutta et al., 2023.pdf",
+      "conversion_md": "Bhutta et al., 2023_marked.md",
+      "conversion_md_path": "literature/mds/Bhutta et al., 2023_marked.md"
+    },
+    "A--LopezLedezma-2025": {
+      "stem": "A--LopezLedezma-2025",
+      "designation": "A",
+      "source_pdf": "Lopez-Ledezma & Velarde, 2025.pdf",
+      "source_pdf_sha256": "5240bd2721ce912177c2264e0393815f2a6c8a6e1803fc9b0171f15d1c73e8a5",
+      "page_count": 13,
+      "converted_at": "2026-11-23T16:57:54Z",
+      "title": "Cyber Security Data Science: Machine Learning Methods and Their Performance on Imbalanced Datasets",
+      "authors": [
+        "Lopez-Ledezma, M.",
+        "Velarde, G."
+      ],
+      "first_author": "Lopez-Ledezma",
+      "year": "2025",
+      "venue": "Digital Management and Artificial Intelligence. Proceedings of the Fourth International Scientific-Practical Conference (ISPC 2024), 569-578",
+      "pages": "569-578",
+      "doi": "10.1007/978-3-031-88052-0_45",
+      "publisher": "Springer",
+      "note": "Universidad Privada Boliviana and IU International University of Applied Sciences. The PDF is the author's manuscript (arXiv 2505.04204); the version of record paginates 569-578.",
+      "metadata_source": "verified from PDF page 1 on 2026-11-24",
+      "source_pdf_path": "literature/pdfs/Lopez-Ledezma & Velarde, 2025.pdf",
+      "conversion_md": "Lopez-Ledezma & Velarde, 2025_marked.md",
+      "conversion_md_path": "literature/mds/Lopez-Ledezma & Velarde, 2025_marked.md"
+    },
+    "I--Machfud-2023": {
+      "stem": "I--Machfud-2023",
+      "designation": "I",
+      "source_pdf": "Machfud & Martianto, 2023.pdf",
+      "source_pdf_sha256": "4e15c1a6c8890628f51a331ead04bca5cfcaaf80029456396380f0f1001b370a",
+      "page_count": 8,
+      "converted_at": "2026-11-23T16:58:02Z",
+      "title": "Optimalisasi Konsumsi Pangan pada Rumah Tangga Berpendapatan Rendah di DKI Jakarta (Optimization of Food Consumption Among Low Income Households in DKI Jakarta)",
+      "authors": [
+        "Machfud, E. F. K.",
+        "Martianto, D."
+      ],
+      "first_author": "Machfud",
+      "year": "2023",
+      "venue": "Jurnal Ilmu Gizi dan Dietetik, 2(1), 37-44",
+      "pages": "37-44",
+      "doi": "10.25182/jigd.2023.2.1.37-44",
+      "publisher": "Institut Pertanian Bogor",
+      "note": "Institut Pertanian Bogor. Written in Indonesian with an English abstract; the published PDF, not a manuscript.",
+      "metadata_source": "verified from PDF page 1 on 2026-11-24",
+      "source_pdf_path": "literature/pdfs/Machfud & Martianto, 2023.pdf",
+      "conversion_md": "Machfud & Martianto, 2023_marked.md",
+      "conversion_md_path": "literature/mds/Machfud & Martianto, 2023_marked.md"
+    },
+    "A--Mostajabdaveh-2025": {
+      "stem": "A--Mostajabdaveh-2025",
+      "designation": "A",
+      "source_pdf": "Mostajabdaveh et al., 2025.pdf",
+      "source_pdf_sha256": "2c1bd8bb0c0a18bd7de527430abe300c1768b40625e601eb78e955a185657b17",
+      "page_count": 62,
+      "converted_at": "2026-11-23T16:58:51Z",
+      "title": "A Branch-and-Price Algorithm for Fast and Equitable Last-Mile Relief Aid Distribution",
+      "authors": [
+        "Mostajabdaveh, M.",
+        "Salman, F. S.",
+        "Gutjahr, W. J."
+      ],
+      "first_author": "Mostajabdaveh",
+      "year": "2025",
+      "venue": "European Journal of Operational Research, 324(2), 522-537",
+      "pages": "522-537",
+      "doi": "10.1016/j.ejor.2025.01.032",
+      "publisher": "Elsevier",
+      "note": "Polytechnique Montreal, Koc University and University of Vienna. The PDF is the arXiv preprint 2512.19882 dated December 24, 2025; the journal version paginates 522-537 and its appendix differs from the preprint's online supplement.",
+      "metadata_source": "verified from PDF page 1 on 2026-11-24",
+      "source_pdf_path": "literature/pdfs/Mostajabdaveh et al., 2025.pdf",
+      "conversion_md": "Mostajabdaveh et al., 2025_marked.md",
+      "conversion_md_path": "literature/mds/Mostajabdaveh et al., 2025_marked.md"
+    },
+    "A--Peysakhovich-2026": {
+      "stem": "A--Peysakhovich-2026",
+      "designation": "A",
+      "source_pdf": "Peysakhovich & Sieradzki, 2026.pdf",
+      "source_pdf_sha256": "38ba603f6c7494bf662bf0934f2f84294a86547c6c6fbd7f87be3f513c1ccc9e",
+      "page_count": 36,
+      "converted_at": "2026-11-23T16:59:18Z",
+      "title": "How to spot outliers: an Ensemble Anomaly Detection Framework",
+      "authors": [
+        "Peysakhovich, D.",
+        "Sieradzki, R."
+      ],
+      "first_author": "Peysakhovich",
+      "year": "2026",
+      "venue": "arXiv preprint arXiv:2606.20079",
+      "pages": "1-36",
+      "doi": "10.48550/arXiv.2606.20079",
+      "publisher": "arXiv",
+      "note": "UBS and NYU Stern. Preprint dated June 2026; no journal version exists as of this intake.",
+      "metadata_source": "verified from PDF page 1 on 2026-11-24",
+      "source_pdf_path": "literature/pdfs/Peysakhovich & Sieradzki, 2026.pdf",
+      "conversion_md": "Peysakhovich & Sieradzki, 2026_marked.md",
+      "conversion_md_path": "literature/mds/Peysakhovich & Sieradzki, 2026_marked.md"
     }
   }
 }

@@ -1,8 +1,8 @@
 # Corpus coverage against the canonical reference list
 
-**Checked:** 2026-11-18
-**Reference list:** `Base/references/references.md` (63 entries)
-**Corpus:** `literature/mds/` + `review/notes/` (60 papers)
+**Checked:** 2026-11-24
+**Reference list:** `Base/references/references.md` (75 entries)
+**Corpus:** `literature/mds/` + `review/notes/` (65 papers)
 **Builder:** `scripts/build_matrix.py --check` — 0 errors, 12 informational gaps
 
 This file records how the Literature corpus lines up with the reference list the
@@ -19,14 +19,23 @@ file in `In/`. `In/task.md` added the metric-definition sources behind the Chapt
 
 | Measure | Value |
 | :--- | :--- |
-| Papers in `metadata.json` | 60 |
-| Conversions in `literature/mds/` | 60 |
-| Authored notes in `review/notes/` | 60 |
-| Papers extracted | 58 |
+| Papers in `metadata.json` | 65 |
+| Conversions in `literature/mds/` | 65 |
+| Authored notes in `review/notes/` | 65 |
+| Papers extracted | 63 |
 | Papers with no full text | 2 |
 | Taxonomy modules covered | 19 of 19 |
 | Builder errors | 0 |
 | Informational gaps | 12 |
+
+The corpus grew by five papers on 2026-11-24, from 60 to 65: the Chapter III works
+`I--Bhutta-2023`, `A--LopezLedezma-2025`, `I--Machfud-2023`,
+`A--Mostajabdaveh-2025` and `A--Peysakhovich-2026`, all converted with
+`--page-aware` and extracted into notes. Four arrived as working papers or
+preprints (FEDS 2021-076, arXiv 2505.04204, arXiv 2512.19882, arXiv 2606.20079),
+which each `metadata.json` note records. The full list of references still without
+a corpus source is `Out/references-missing-sources.md`; the count is now 26, down
+from 31.
 
 The corpus grew by seven papers on 2026-11-18, from 53 to 60. All seven were
 converted with `scripts/prepare_pdf.py --page-aware`, registered in the sidecar
@@ -73,9 +82,9 @@ Three findings from reading these sources affect how Chapter 3 should cite them.
 
 ## References still with no corpus source
 
-Three entries are cited in Chapters 1 to 3 and have no PDF, conversion, or note.
-All three are inaccessible online, so the corpus cannot close them without a
-library copy or an interlibrary request.
+This section records the three metric-definition sources that cannot be obtained
+online; it is not the full missing list, which is `Out/references-missing-sources.md`
+(26 entries as of 2026-11-24).
 
 | Reference | Cite as | Used for | Status |
 | :--- | :--- | :--- | :--- |

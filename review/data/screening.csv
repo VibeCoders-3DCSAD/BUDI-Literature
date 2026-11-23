@@ -1,5 +1,6 @@
 paper_id,first_author,year,designation,type,status,module_count,modules,has_doi,venue_verified,converted
 A--DSouza-2026,D'Souza,2026,algorithm,preprint,extracted,10,financial_planning; budgeting; pfm_apps_overview; pfm_apps_features; pfm_apps_problems; sarima; rule_based_classification; model_algorithm_integration; software_quality_evaluation; model_performance_evaluation,yes,yes,yes
+A--Peysakhovich-2026,Peysakhovich,2026,algorithm,preprint,extracted,3,interquartile_range; model_algorithm_integration; model_performance_evaluation,yes,yes,yes
 I--Cumaio-2026,Cumaio,2026,international,journal-article,extracted,3,financial_planning; savings_debt_management; income_expense_management,yes,yes,yes
 I--Samli-2026,Samli,2026,international,journal-article,extracted,3,financial_planning; budgeting; savings_debt_management,no,yes,yes
 I--Yadav-2026,Yadav,2026,international,journal-article,extracted,14,financial_planning; budgeting; savings_debt_management; income_expense_management; pfm_apps_overview; pfm_apps_features; pfm_apps_problems; pfm_apps_importance; rule_based_classification; linear_programming; model_algorithm_integration; data_collection; model_development; system_development,yes,yes,yes
@@ -12,7 +13,9 @@ A--Ghonaim-2025,Ghonaim,2025,algorithm,journal-article,extracted,12,budgeting; s
 A--Gulbakyt-2025,Gulbakyt,2025,algorithm,journal-article,extracted,5,financial_planning; budgeting; linear_programming; data_collection; model_performance_evaluation,no,yes,yes
 A--Hamdare-2025,Agrawal,2025,algorithm,journal-article,extracted,5,income_expense_management; model_algorithm_integration; data_collection; model_development; model_performance_evaluation,no,yes,yes
 A--Huang-2025,Huang,2025,algorithm,journal-article,extracted,3,model_algorithm_integration; software_quality_evaluation; model_performance_evaluation,yes,yes,yes
+A--LopezLedezma-2025,Lopez-Ledezma,2025,algorithm,conference-paper,extracted,1,model_performance_evaluation,yes,yes,yes
 A--Lu-2025,Lu,2025,algorithm,journal-article,extracted,5,budgeting; sarima; linear_programming; model_algorithm_integration; model_performance_evaluation,yes,yes,yes
+A--Mostajabdaveh-2025,Mostajabdaveh,2025,algorithm,journal-article,extracted,1,linear_programming,yes,yes,yes
 A--Thakur-2025,Thakur,2025,algorithm,journal-article,extracted,9,budgeting; income_expense_management; pfm_apps_overview; pfm_apps_features; pfm_apps_problems; model_algorithm_integration; model_development; system_development; model_performance_evaluation,yes,yes,yes
 A--Zhong-2025,Zhong,2025,algorithm,conference-paper,extracted,4,rule_based_classification; model_algorithm_integration; model_development; model_performance_evaluation,yes,yes,yes
 I--Burgi-2025,Bürgi,2025,international,journal-article,extracted,1,model_performance_evaluation,yes,yes,yes
@@ -40,10 +43,12 @@ L--LaspinasMurcia-2024,Laspinas,2024,local,journal-article,extracted,1,model_per
 A--Alenazi-2023,Alenazi,2023,algorithm,conference-paper,extracted,5,budgeting; income_expense_management; pfm_apps_overview; pfm_apps_features; pfm_apps_problems,yes,yes,yes
 A--Arumugam-2023,Arumugam,2023,algorithm,journal-article,extracted,2,sarima; model_performance_evaluation,yes,yes,yes
 A--Dobos-2023,Dobos,2023,algorithm,journal-article,extracted,2,interquartile_range; model_performance_evaluation,yes,yes,yes
+I--Bhutta-2023,Bhutta,2023,international,journal-article,extracted,2,financial_planning; savings_debt_management,yes,yes,yes
 I--Hamid-2023,Hamid,2023,international,journal-article,extracted,2,financial_planning; savings_debt_management,yes,yes,yes
 I--Hewamalage-2023,Hewamalage,2023,international,journal-article,extracted,2,sarima; model_performance_evaluation,yes,yes,yes
 I--ISO-2023,International Organization for Standardization,2023,international,other,extracted,1,software_quality_evaluation,no,yes,yes
 I--Lianto-2023,Lianto,2023,international,journal-article,extracted,1,software_quality_evaluation,yes,yes,yes
+I--Machfud-2023,Machfud,2023,international,journal-article,extracted,2,budgeting; linear_programming,yes,yes,yes
 I--Sapiri-2023,Sapiri,2023,international,journal-article,extracted,2,financial_planning; savings_debt_management,no,yes,yes
 I--Sathe-2023,Sathe,2023,international,journal-article,extracted,1,development_methodology,yes,yes,yes
 I--Yeo-2023,Yeo,2023,international,journal-article,extracted,4,financial_planning; budgeting; savings_debt_management; income_expense_management,yes,yes,yes

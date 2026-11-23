@@ -1,7 +1,7 @@
 # Literature Review Matrix Validation
 
-- Generated: **2026-11-18T14:09:55.056822+00:00**
-- Papers: **60** | extracted: **58** | not extracted: **2**
+- Generated: **2026-11-23T17:27:59.459490+00:00**
+- Papers: **65** | extracted: **63** | not extracted: **2**
 - Errors: **0** | informational gaps: **12**
 
 Regenerate with `python3 scripts/build_matrix.py --check` (exit 1 on any error).
@@ -26,7 +26,7 @@ Rules are defined in `docs/standards/review-layout.md`.
 | `modules_covered` | 19 |
 | `modules_total` | 19 |
 | `papers_unassigned` | 2 |
-| `extracted` | 58 |
+| `extracted` | 63 |
 | `not_extracted` | 2 |
 | `no_doi` | 29 |
 | `unverified_venue` | 0 |
@@ -55,10 +55,10 @@ None. Every rule passed.
 
 | Year | Papers |
 | :--- | ---: |
-| 2026 | 8 |
-| 2025 | 18 |
+| 2026 | 9 |
+| 2025 | 20 |
 | 2024 | 12 |
-| 2023 | 10 |
+| 2023 | 12 |
 | 2022 | 4 |
 | 2018 | 1 |
 | 2015 | 1 |
@@ -71,6 +71,6 @@ None. Every rule passed.
 
 | Designation | Papers |
 | :--- | ---: |
-| algorithm | 14 |
-| international | 32 |
+| algorithm | 17 |
+| international | 34 |
 | local | 14 |

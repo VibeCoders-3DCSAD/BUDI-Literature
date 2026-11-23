@@ -14,6 +14,11 @@ A--DSouza-2026,"Budgeting within Personal Finance Management Systems (PFMS) is f
 A--DSouza-2026,Comparative studies reported in the literature consistently demonstrate that Isolation Forest achieves superior detection capability relative to density-based and boundary-based alternatives,"Section 5.3, p. 12",model_performance_evaluation
 A--DSouza-2026,"Deep learning architectures are explored for anomaly detection in PFMS when spending behavior exhibits complex, non-linear patterns across high-dimensional feature spaces.","Section 5.4, p. 12",model_performance_evaluation
 A--DSouza-2026,"These systems combined, provide a basic monitoring and data transparency feature, while assuming that the user's spending behaviour and inputs are always accurate.","Section 2.1, p. 3",pfm_apps_problems
+A--Peysakhovich-2026,"Errors in risk valuation outputs – arising from data-feed failures, model misconfiguration, or system malfunctions – can propagate undetected through an investment bank's risk infrastructure and generate material operational losses.","Abstract, p. 1",model_algorithm_integration
+A--Peysakhovich-2026,"We design, implement, and empirically evaluate the Ensemble Quality Assessment Framework (EQAF): a layered, unsupervised architecture that combines complementary outlier-detection methods.","Abstract, p. 1",model_algorithm_integration
+A--Peysakhovich-2026,The calibrated ensemble achieves F1-scores of 61–79% – substantially outperforming the best individual method (6–66%) across four distinct risk-measure datasets.,"Abstract, p. 1",model_performance_evaluation
+A--Peysakhovich-2026,AUC-ROC improvements of 4–6 percentage points confirm the advantage is robust to threshold selection.,"Abstract, p. 1",model_performance_evaluation
+A--Peysakhovich-2026,Purely statistical detection methods structurally fail to identify stale-value anomalies.,"Abstract, p. 1",interquartile_range
 I--Cumaio-2026,"This study employs a semi-systematic literature review (S-SLR) to examine 109 articles sourced from Scopus and Web of Science, published between 2011 and 2024.","Abstract, p. 1",savings_debt_management
 I--Cumaio-2026,"The evidence shows mixed results regarding the influence of FL and behavioural factors on saving and debt behaviours, with saving receiving greater attention.","Abstract, p. 1",savings_debt_management
 I--Cumaio-2026,This step revealed the absence of any SLR addressing the topic defined by the conceptual framework in Figure 1.,"Sec. 2.2 Document Selection, p. 4",savings_debt_management
@@ -196,6 +201,12 @@ A--Huang-2025,its efficacy may still depend on the availability of transaction t
 A--Huang-2025,"By stabilizing alert volumes, TA-IFDC reduced manual review time by around 12% in pilot replay.","Sec. 6 Discussion, p. 21",software_quality_evaluation
 A--Huang-2025,"Continuous, time-stamped streams are assumed; legacy stacks with coarse or asynchronous logging may need ordering and clock-alignment shims.","Sec. 7 Conclusion, p. 22",model_algorithm_integration
 A--Huang-2025,"The current calibration loop leans on model-derived agreement signals; bringing in external feedback—analyst decisions, customer reports, inter-bank intelligence—should help under extreme imbalance, though privacy and integration constraints must be handled.","Sec. 7 Conclusion, p. 22",model_algorithm_integration
+A--LopezLedezma-2025,"In many cases, the positive class samples, those that represent a problem, occur at a much lower frequency than negative samples, and this poses a challenge for machine learning algorithms.","Abstract, p. 1",model_performance_evaluation
+A--LopezLedezma-2025,"We found that imbalance learning techniques had positive and negative effects, as reported in related studies. Thus, these techniques should be applied with caution.","Abstract, p. 1",model_performance_evaluation
+A--LopezLedezma-2025,"Besides, we found different best performers for each dataset.","Abstract, p. 1",model_performance_evaluation
+A--LopezLedezma-2025,"XGB and RF proved to be robust classifiers and performed well with or without sampling on both datasets in terms of classification accuracy, with XGB being faster than RF.","Section 4, p. 9",model_performance_evaluation
+A--LopezLedezma-2025,Sampling helped improve recall at the expense of deteriorating precision.,"Section 4, p. 9",model_performance_evaluation
+A--LopezLedezma-2025,"Except for GBDT, SMOTE had deteriorating effects, possibly because the generation of synthetic minority samples might introduce noise.","Section 4, p. 9",model_performance_evaluation
 A--Lu-2025,"This paper proposes and empirically evaluates an end-to-end framework that (i) forecasts category-level demand from public macro data, (ii) learns diminishing-returns marketing response curves","Abstract, p. 493",model_algorithm_integration
 A--Lu-2025,"A budget is simultaneously a forecast (what is likely to happen), a commitment device (what the organization will fund), and a control system (how performance will be evaluated).","Sec. I Introduction, p. 493",budgeting
 A--Lu-2025,Budgeting is one of the most repeated and most consequential management processes inside organizations.,"Sec. I Introduction, p. 493",budgeting
@@ -215,6 +226,11 @@ A--Lu-2025,"The main limitation of this paper is that the data sources are not i
 A--Lu-2025,Our use of Advertising.csv is a stylized approximation designed to highlight the mechanics of optimization rather than to provide causal estimates.,"Sec. III.B Data Reliability, p. 499",model_algorithm_integration
 A--Lu-2025,"Because a budget is produced by a black box, operating teams may struggle to understand or accept targets, undermining execution.","Sec. V.D Model Risk Management, p. 518",model_algorithm_integration
 A--Lu-2025,Our results show that a cap is merely a feasibility boundary.,"Sec. V Discussion, p. 516",linear_programming
+A--Mostajabdaveh-2025,"In major disasters, prepositioned supplies often fall short of meeting all demands.","Abstract, p. 2",linear_programming
+A--Mostajabdaveh-2025,"To balance efficiency and equity, we formulate a bi-objective problem: minimizing a Gini-index-based measure of inequity in unsatisfied demand for fair distribution and minimizing total travel time for timely delivery.","Abstract, p. 2",linear_programming
+A--Mostajabdaveh-2025,Our bi-objective approach reduces aid distribution inequity by 34% without compromising efficiency.,"Abstract, p. 2",linear_programming
+A--Mostajabdaveh-2025,Computational tests on realistic datasets ... show that the B&P algorithm significantly outperforms commercial MIP solvers.,"Abstract, p. 2",linear_programming
+A--Mostajabdaveh-2025,"When time constraints are very loose or tight, lexicographic optimization prioritizing demand coverage over fairness is effective.","Abstract, p. 2",linear_programming
 A--Thakur-2025,Extreme Boost (XGBoost) outperforms other individual models with highest R-square value and voting ensemble regressor outperforms ensemble techniques with highest R-square value of 78.11% and lowest relative absolute error of 0.6121.,"Abstract, p. 1",model_performance_evaluation
 A--Thakur-2025,"XGBoost technique outperforms other individual machine learning models with a highest r-square value of 77.89, while Voting Ensemble Regressor outperforms individual models and other ensemble approaches with highest r-square value of 78.11 and lowest relative absolute error of 0.1765.","Sec. 4 Results and Discussion, p. 6",model_performance_evaluation
 A--Thakur-2025,"Despite the availability of expense tracking apps, many still rely on manual input systems, which can be time-consuming and prone to error.","Sec. 1 Introduction, p. 2",pfm_apps_problems
@@ -525,6 +541,12 @@ A--Dobos-2023,"another approach which is used for gross error detection is Inter
 A--Dobos-2023,IQR is the confident method in which its Selectivity is 98.1% and 99.15% on average on 5% and 10% GE datasets,"Sect. 4.5, p. 22",interquartile_range
 A--Dobos-2023,The OP is intuitively the ability of a GE detector to find all the positive samples ... the Selectivity is intuitively the ability of a GE detector not to label as positive a sample that is negative,"Sect. 4, p. 11",model_performance_evaluation
 A--Dobos-2023,"Although OCSVM outperforms the others on F1 Score, Accuracy, and OP, this method outputted a higher value of false positive than the others","Sect. 4.5, p. 22",model_performance_evaluation
+I--Bhutta-2023,Most financial advisors recommend storing three to six months of expenses in liquid assets in case of an emergency.,"Abstract, p. 1",financial_planning
+I--Bhutta-2023,Yet we estimate that more than half of U.S. families do not have at least three months of their non-discretionary expenses in liquid savings.,"Abstract, p. 1",savings_debt_management
+I--Bhutta-2023,"We find that financial literacy is strongly predictive of having three months of liquid savings, controlling for income, income variability, and even parental resources.","Abstract, p. 1",savings_debt_management
+I--Bhutta-2023,These results indicate that accumulation of an emergency fund is not simply a function of income.,"Abstract, p. 1",savings_debt_management
+I--Bhutta-2023,This suggests that the phenomenon of 'wealthy hand-to-mouth' families may reflect financial mistakes rather than portfolio optimization.,"Abstract, p. 1",financial_planning
+I--Bhutta-2023,Many financial planners indicate that establishing these funds should be the very first step in a families' financial plan.,"Section 1, p. 3",financial_planning
 I--Hamid-2023,"The Organisation for Economic Co-operation and Development Financial Literacy Survey of 2018 response is used to study the impact of financial knowledge, financial inclusion, and socio-demographic characteristics on financial resilience.","Abstract, p. 479",data_collection
 I--Hamid-2023,"The third component (Resil 3) is related to having financial cushion, taking into consideration elements connected to the ability in withstanding financial shock.",p. 483,savings_debt_management
 I--Hamid-2023,The last component (Resil 5) is related to having a financial planning includes elements linked to actively saving and having financial goals in the future.,p. 483,financial_planning
@@ -541,6 +563,11 @@ I--Hewamalage-2023,Arguably the simplest benchmark that is commonly employed in 
 I--Hewamalage-2023,"On series that have clear seasonal patterns, models should accordingly be benchmarked against the seasonal naive model as the most simplistic benchmark","Sect. 3.1.2, p. 799",sarima
 I--Hewamalage-2023,"on series having values close to 0, MAPE gives excessively large values irrespective of the actual prediction","Sect. 3.3, p. 802",model_performance_evaluation
 I--Hewamalage-2023,The visual appeal of a generated forecast ... are not good criteria to judge forecasts.,"Sect. 3.4, p. 802",model_performance_evaluation
+I--Machfud-2023,The share of household food expenditure decreased along with the increase in income class.,"Abstract, p. 37",budgeting
+I--Machfud-2023,"Households in quintile 1 were food insecure, had moderate energy deficits, and had less diverse consumption patterns.","Abstract, p. 37",budgeting
+I--Machfud-2023,The food consumption optimization model used linear programming and generated 4 models.,"Abstract, p. 37",linear_programming
+I--Machfud-2023,"Each model could fulfill the energy and protein needs of 90-110% RDA and increase the DDP score 80-97 with costs of Rp10,649-Rp15,756, which was below the actual expenditure.","Abstract, p. 37",linear_programming
+I--Machfud-2023,"By selecting the right food and using the expenditure allocation maximum equal to quintile 1 household food expenditure, energy, and protein adequacy can still be fulfilled and the DDP score can still be increased.","Abstract, p. 37",budgeting
 I--Sapiri-2023,Financial attitude is an important thing in making investment decisions.,"Sect. 5, p. 51",financial_planning
 I--Sapiri-2023,"Good financial behavior, such as budget management and savings, contributes to smart investment decisions.","Abstract, p. 45",savings_debt_management
 I--Sapiri-2023,"Financial literacy is a factor influencing individual investment decisions (Xiao et al., 2006).","Sect. 5, p. 51",financial_planning

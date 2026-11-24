@@ -1,7 +1,7 @@
 # References Audit
 
 Audited 2026-11-24 against `Base/references/references.md` §A. 75 references are in
-scope; 63 satisfy all five conditions and 12 do not.
+scope; 67 satisfy all five conditions and 8 do not.
 
 Re-run the same day, after the Box, Yeo and BSP labels were reconciled across the
 reference list and Appendix A, with the full matrix recomputed from the files. The
@@ -15,6 +15,10 @@ Six works moved to a full pass: Bhutta et al. (2023), Gaudreault and Branco (202
 Lopez-Ledezma and Velarde (2025), Machfud and Martianto (2023), Mostajabdaveh et al.
 (2025), and Peysakhovich and Sieradzki (2026). The other eight still fail a condition
 they failed before, so the remaining 20 gaps are untouched by the appendix work.
+
+Sixth pass, same day, after four of the six missing PDFs were restored: the Federal
+Reserve report, Agrawal et al. (2025), Sapiri and Awaluddin (2023) and Vecina and
+Encarnacion (2025). Condition 5 moves to 67 of 75 and the total to 67, leaving 8.
 
 Fifth pass, same day, after the seven drafted sentences were pasted into Chapter II
 and the citation map was recomputed against the new text. Condition 2 now passes for
@@ -48,8 +52,8 @@ discussed, tabulated, categorised, and held with a note.
 | 2 | Discussed in Chapter II | 75 | 0 |
 | 3 | In the summary tables | 75 | 0 |
 | 4 | Categorised literature or study | 69 | 6 |
-| 5 | PDF and note in the repo | 63 | 12 |
-| — | All five conditions | 63 | 12 |
+| 5 | PDF and note in the repo | 67 | 8 |
+| — | All five conditions | 67 | 8 |
 
 Table A.1 carries 25 rows and Table A.2 carries 50, one row for every reference entry.
 The generated tables carry 19 and 50, matching the 69 extracted notes, so six works
@@ -72,7 +76,7 @@ table it appears in; `category` is its `review_stream`.
 | 8 | BSP (2025) | `L--BangkoSentral-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 9 | BSP (2026a) | `L--BangkoSentral-2026a` | yes | yes | A.2 | S | study | yes | yes |
 | 10 | BSP (2026b) | `L--BangkoSentral-2026b` | yes | yes | A.2 | S | study | yes | yes |
-| 11 | Board of Governors (2024) | `I--FederalReserve-2024` | yes | yes | A.2 | S | study | **no** | yes |
+| 11 | Board of Governors (2024) | `I--FederalReserve-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 12 | Box et al. (2015) | `I--Box-2015` | yes | yes | A.1 | L | literature | yes | yes |
 | 13 | Brooke (1996) | `I--Brooke-1996` | yes | yes | A.1 | L | literature | yes | yes |
 | 14 | Bürgi (2025) | `I--Burgi-2025` | yes | yes | A.2 | S | study | yes | yes |
@@ -97,7 +101,7 @@ table it appears in; `category` is its `review_stream`.
 | 33 | Ghonaim & El-Sharawy (2025) | `A--Ghonaim-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 34 | Gulbakyt et al. (2025) | `A--Gulbakyt-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 35 | Guo et al. (2024) | `A--Guo-2024` | yes | yes | A.2 | S | study | yes | yes |
-| 36 | Agrawal et al. (2025) | `A--Hamdare-2025` | yes | yes | A.2 | S | study | **no** | yes |
+| 36 | Agrawal et al. (2025) | `A--Hamdare-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 37 | Hamid et al. (2023) | `I--Hamid-2023` | yes | yes | A.2 | S | study | yes | yes |
 | 38 | He & Zhou (2022) | `I--HeZhou-2022` | yes | yes | A.2 | S | study | yes | yes |
 | 39 | Hewamalage et al. (2023) | `I--Hewamalage-2023` | yes | yes | A.1 | L | literature | yes | yes |
@@ -126,13 +130,13 @@ table it appears in; `category` is its `review_stream`.
 | 62 | Pradipta et al. (2024) | `I--Pradipta-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 63 | Samli et al. (2026) | `I--Samli-2026` | yes | yes | A.2 | S | study | yes | yes |
 | 64 | Santiago et al. (2025) | `L--Santiago-2025` | yes | yes | A.2 | S | study | yes | yes |
-| 65 | Sapiri & Awaluddin (2023) | `I--Sapiri-2023` | yes | yes | A.2 | S | study | **no** | yes |
+| 65 | Sapiri & Awaluddin (2023) | `I--Sapiri-2023` | yes | yes | A.2 | S | study | yes | yes |
 | 66 | Sathe & Panse (2023) | `I--Sathe-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 67 | Simonse et al. (2024) | `I--Simonse-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 68 | Thakur & Jadhav (2025) | `A--Thakur-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 69 | Theil (1966) | `X--Theil-1966` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
 | 70 | Tukey (1977) | `I--Tukey-1977` | yes | yes | A.1 | L | literature | yes | yes |
-| 71 | Vecina & Encarnacion (2025) | `L--Vecina-2025` | yes | yes | A.2 | S | study | **no** | yes |
+| 71 | Vecina & Encarnacion (2025) | `L--Vecina-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 72 | Yadav et al. (2026) | `I--Yadav-2026` | yes | yes | A.1 | L | literature | yes | yes |
 | 73 | Yeo et al. (2023) | `I--Yeo-2023` | yes | yes | A.2 | S | study | yes | yes |
 | 74 | Yoganandham (2025) | `I--Yoganandham-2025` | yes | yes | A.1 | L | literature | yes | yes |
@@ -224,14 +228,25 @@ Placement is also unresolved at the directory level: `studies/sources/` and
 literature-or-study split currently exists only in `review_stream` and the two
 generated tables, not in the corpus layout.
 
-### 5. Twelve works lack a source or a note
+### 5. Eight works lack a source or a note
 
-**No PDF in the repo (6).** Agrawal et al. (2025), Board of Governors of the Federal
-Reserve System (2024), Philippine Statistics Authority (2025), Philippine Statistics
-Authority (2026), Sapiri and Awaluddin (2023), and Vecina and Encarnacion (2025). Each
-has a conversion and an extracted note, and each metadata entry records that its PDF
-was left behind in `bucket/` during the 2026-11-24 restructure. Those six files are not
-elsewhere in the workspace.
+**Two series entries no longer have a PDF (2).** The two Philippine Statistics
+Authority entries, PSA (2025) and PSA (2026), each hold a note but no source file. Both
+are series entries: the 2025 entry concatenates the four quarterly HFCE press releases
+and the 2026 entry the first two. Neither metadata entry ever recorded a filename,
+because the entries were built by printing PSA's releases rather than by fetching one
+document. The PSA site answers automated requests with a challenge page and the Wayback
+Machine holds no snapshot of the releases or of their PDFs, so these two need a manual
+download from a browser and a re-run of this audit.
+
+**Restored on 2026-11-24 (4).** Agrawal et al. (2025), Board of Governors of the
+Federal Reserve System (2024), Sapiri and Awaluddin (2023) and Vecina and Encarnacion
+(2025) were found in the archived literature copy and in the publishers' own files. The
+Federal Reserve report and Agrawal et al. are byte-identical to the files that were
+converted, matching the SHA-256 hashes in their conversion frontmatter; Sapiri and
+Awaluddin is the journal's open-access file at the same 9-page length; Vecina and
+Encarnacion is the article at its published 18 pages, two fewer than the converted copy,
+so that metadata entry now records the file actually held.
 
 **No extraction note (6).** Dastjerdy et al. (2023), ISTQB (2023), Lewis (1982), Lin
 et al. (2025), Powers (2011), and Theil (1966) have neither a PDF nor a note and are
@@ -257,6 +272,7 @@ as a Chapter II mention.
 
 ## What would close the audit
 
-1. Hold the six missing PDFs again.
+1. Download the two PSA series entries in a browser, place them in `literature/sources/`
+   and record them in `metadata.json`.
 2. Source the six unheld works, or agree they are Chapter III-only and accept the gap.
 3. Decide whether `studies/` should hold the 50 study-classified works.

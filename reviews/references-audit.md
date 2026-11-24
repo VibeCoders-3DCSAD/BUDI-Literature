@@ -1,35 +1,17 @@
 # References Audit
 
 Audited 2026-11-24 against `Base/references/references.md` §A. 75 references are in
-scope; 67 satisfy all five conditions and 8 do not.
+scope; 71 satisfy all five conditions and 4 do not.
 
-Re-run the same day, after the Box, Yeo and BSP labels were reconciled across the
-reference list and Appendix A, with the full matrix recomputed from the files. The
-label work changed no condition. The re-run did correct one cell: He and Zhou (2022)
-is never named in Chapter II, so condition 2 fails for it and the earlier count of 50
-passing works was one too high.
+The matrix is recomputed from the files on every pass, and Git carries the earlier
+counts. The conditions closed in this order during the day: condition 3 after fourteen
+drafted rows were pasted into Tables A.1 and A.2; condition 2 after seven drafted
+sentences were pasted into Chapter II; condition 4 as notes were extracted first for
+Bangor and Hnatkowska, then for Dastjerdy, ISTQB, Lin and Powers; condition 5 after four
+held PDFs were restored and then four more works were sourced.
 
-Third pass, same day, after the fourteen drafted rows were pasted into Tables A.1 and
-A.2. Condition 3 now passes for all 75, and the overall total rises from 49 to 55.
-Six works moved to a full pass: Bhutta et al. (2023), Gaudreault and Branco (2024),
-Lopez-Ledezma and Velarde (2025), Machfud and Martianto (2023), Mostajabdaveh et al.
-(2025), and Peysakhovich and Sieradzki (2026). The other eight still fail a condition
-they failed before, so the remaining 20 gaps are untouched by the appendix work.
-
-Sixth pass, same day, after four of the six missing PDFs were restored: the Federal
-Reserve report, Agrawal et al. (2025), Sapiri and Awaluddin (2023) and Vecina and
-Encarnacion (2025). Condition 5 moves to 67 of 75 and the total to 67, leaving 8.
-
-Fifth pass, same day, after the seven drafted sentences were pasted into Chapter II
-and the citation map was recomputed against the new text. Condition 2 now passes for
-all 75 works, and six of the seven gain a full pass, taking the total from 57 to 63.
-ISTQB remains in the 12 because it still has no note and no held source.
-
-Fourth pass, same day, after the Bangor and Hnatkowska notes were extracted from
-their held PDFs. Both works now carry a `review_stream` and appear in the generated
-tables, so condition 4 passes for 69 works and condition 5 for 63, and the total
-rises from 55 to 57. The remaining 18 gaps are all sources, notes or categories for
-works the corpus does not hold.
+The four works still failing are PSA (2025) and PSA (2026), which hold a note but no
+PDF, and Lewis (1982) and Theil (1966), which hold neither.
 
 Each reference is the citing unit, not a file. A work passes only when it is listed,
 discussed, tabulated, categorised, and held with a note.
@@ -51,12 +33,12 @@ discussed, tabulated, categorised, and held with a note.
 | 1 | In the References list | 75 | 0 |
 | 2 | Discussed in Chapter II | 75 | 0 |
 | 3 | In the summary tables | 75 | 0 |
-| 4 | Categorised literature or study | 69 | 6 |
-| 5 | PDF and note in the repo | 67 | 8 |
-| — | All five conditions | 67 | 8 |
+| 4 | Categorised literature or study | 73 | 2 |
+| 5 | PDF and note in the repo | 71 | 4 |
+| — | All five conditions | 71 | 4 |
 
 Table A.1 carries 25 rows and Table A.2 carries 50, one row for every reference entry.
-The generated tables carry 19 and 50, matching the 69 extracted notes, so six works
+The generated tables carry 21 and 52, matching the 73 extracted notes, so two works
 with an appendix row have no generated-table row because they have no note.
 
 ## Per-reference matrix
@@ -86,7 +68,7 @@ table it appears in; `category` is its `review_stream`.
 | 18 | Cumaio et al. (2026) | `I--Cumaio-2026` | yes | yes | A.2 | S | study | yes | yes |
 | 19 | Danahy et al. (2024) | `I--Danahy-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 20 | Dasmariñas et al. (2024) | `L--Dasmarinas-2024` | yes | yes | A.2 | S | study | yes | yes |
-| 21 | Dastjerdy et al. (2023) | `X--Dastjerdy-2023` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
+| 21 | Dastjerdy et al. (2023) | `I--Dastjerdy-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 22 | De Zarzà et al. (2024) | `A--DeZarza-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 23 | Deaton (1985) | `A--Deaton-1985` | yes | yes | A.2 | S | study | yes | yes |
 | 24 | Denton (1971) | `A--Denton-1971` | yes | yes | A.2 | S | study | yes | yes |
@@ -109,7 +91,7 @@ table it appears in; `category` is its `review_stream`.
 | 41 | Huang et al. (2025) | `A--Huang-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 42 | Hyndman & Kostenko (2007) | `I--Hyndman-2007` | yes | yes | A.1 | L | literature | yes | yes |
 | 43 | Hyndman & Koehler (2006) | `I--HyndmanKoehler-2006` | yes | yes | A.1 | L | literature | yes | yes |
-| 44 | ISTQB (2023) | `X--ISTQB-2023` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
+| 44 | ISTQB (2023) | `I--ISTQB-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 45 | ISO (2023) | `I--ISO-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 46 | Laaber et al. (2024) | `I--Laaber-2024` | yes | yes | A.1 | L | literature | yes | yes |
 | 47 | Laspiñas & Murcia (2024) | `L--LaspinasMurcia-2024` | yes | yes | A.2 | S | study | yes | yes |
@@ -117,7 +99,7 @@ table it appears in; `category` is its `review_stream`.
 | 49 | Lewis (1982) | `X--LewisCD-1982` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
 | 50 | Lianto et al. (2023) | `I--Lianto-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 51 | Lim et al. (2025) | `I--Lim-2025` | yes | yes | A.1 | L | literature | yes | yes |
-| 52 | Lin et al. (2025) | `X--Lin-2025` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
+| 52 | Lin et al. (2025) | `I--Lin-2025` | yes | yes | A.1 | S | study | yes | yes |
 | 53 | Lopez-Ledezma and Velarde (2025) | `A--LopezLedezma-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 54 | Lu et al. (2025) | `A--Lu-2025` | yes | yes | A.2 | L | study | yes | yes |
 | 55 | Machfud and Martianto (2023) | `I--Machfud-2023` | yes | yes | A.2 | S | study | yes | yes |
@@ -126,7 +108,7 @@ table it appears in; `category` is its `review_stream`.
 | 58 | PSA (2025) | `L--PSA-2025` | yes | yes | A.2 | S | study | **no** | yes |
 | 59 | Pesaran & Timmermann (1992) | `I--PesaranTimmermann-1992` | yes | yes | A.1 | L | literature | yes | yes |
 | 60 | PSA (2026) | `L--PSA-2026` | yes | yes | A.2 | S | study | **no** | yes |
-| 61 | Powers (2011) | `X--Powers-2011` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
+| 61 | Powers (2011) | `I--Powers-2011` | yes | yes | A.1 | S | study | yes | yes |
 | 62 | Pradipta et al. (2024) | `I--Pradipta-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 63 | Samli et al. (2026) | `I--Samli-2026` | yes | yes | A.2 | S | study | yes | yes |
 | 64 | Santiago et al. (2025) | `L--Santiago-2025` | yes | yes | A.2 | S | study | yes | yes |
@@ -161,8 +143,8 @@ seven sentences are the drafts in `Out/chapter-2-audit-citations.md`, pasted unc
 except for the Deaton paragraph, which sits after the paragraph ending "which leaves a
 two-layer design as the practical resolution".
 
-Six of the seven now pass all five conditions; ISTQB still fails conditions 4 and 5,
-because it has neither a note nor a source copy.
+All seven now pass all five conditions; ISTQB closed on 2026-11-24 when its syllabus was
+downloaded from the ASTQB mirror and its note was extracted.
 
 ### 3. Every reference now has an appendix row
 
@@ -190,8 +172,8 @@ takes them to 25 and 50 rows.
 Three of these (Chow–Lin, Deaton, Denton) are the Chapter III sources from finding 2;
 six (Dastjerdy, ISTQB, Lin, Gaudreault, Lopez-Ledezma, Peysakhovich) are algorithm
 sources; the remaining five (Bangor, Bhutta, Hnatkowska, Machfud, Mostajabdaveh) are
-cited in Chapter II prose. Three of the rows are unverified placeholders because the
-work has no note and no held copy: Dastjerdy, ISTQB and Lin.
+cited in Chapter II prose. Three of the rows were unverified placeholders on the day they
+were added (Dastjerdy, ISTQB, Lin); all three now rest on a held PDF and an extracted note.
 
 Two year labels also disagreed with the reference list. Both are now resolved: the
 appendix rows carry the list's years, the consolidated file was regenerated, and
@@ -207,28 +189,26 @@ The generated table also labelled both Bangko Sentral ng Pilipinas 2026 works
 That is fixed in the build script, which now prints the lettered year the stem
 carries, so the two reports are distinguishable again.
 
-### 4. Six works have no literature-or-study category
+### 4. Two works have no literature-or-study category
 
 Bangor et al. (2008) and Hnatkowska et al. (2022) were the two works whose notes
 existed only as stubs; both are now extracted from their held PDFs, and they take the
 categories their appendix rows already implied, Bangor as literature and Hnatkowska as
-a study. The six that remain have no note at all.
+a study. Four more closed on 2026-11-24, when Dastjerdy et al., ISTQB, Lin et al. and
+Powers were sourced and noted (Dastjerdy and ISTQB as literature, Lin and Powers as
+studies). The two that remain have no note at all.
 
 | Work | Reason |
 | :--- | :--- |
-| Dastjerdy et al. (2023) | No note and no source in the corpus |
-| ISTQB (2023) | No note and no source in the corpus |
-| Lewis (1982) | No note and no source in the corpus |
-| Lin et al. (2025) | No note and no source in the corpus |
-| Powers (2011) | No note and no source in the corpus |
-| Theil (1966) | No note and no source in the corpus |
+| Lewis (1982) | No note and no source in the corpus; the archive.org copy is borrow-only |
+| Theil (1966) | No note and no source in the corpus; the archive.org copy is borrow-only |
 
 Placement is also unresolved at the directory level: `studies/sources/` and
-`studies/markdowns/` are empty, so all 69 held sources sit under `literature/`. The
+`studies/markdowns/` are empty, so all 73 held sources sit under `literature/`. The
 literature-or-study split currently exists only in `review_stream` and the two
 generated tables, not in the corpus layout.
 
-### 5. Eight works lack a source or a note
+### 5. Four works lack a source or a note
 
 **Two series entries no longer have a PDF (2).** The two Philippine Statistics
 Authority entries, PSA (2025) and PSA (2026), each hold a note but no source file. Both
@@ -248,10 +228,18 @@ Awaluddin is the journal's open-access file at the same 9-page length; Vecina an
 Encarnacion is the article at its published 18 pages, two fewer than the converted copy,
 so that metadata entry now records the file actually held.
 
-**No extraction note (6).** Dastjerdy et al. (2023), ISTQB (2023), Lewis (1982), Lin
-et al. (2025), Powers (2011), and Theil (1966) have neither a PDF nor a note and are
-the open sources tracked in `Out/references-missing-sources.md`. Bangor et al. (2008)
-and Hnatkowska et al. (2022) left this list when their notes were extracted.
+**Sourced and noted on 2026-11-24 (4).** Dastjerdy et al. (2023) came from the MDPI
+article-deploy PDF at its published 22 pages; ISTQB (2023) came from the Version 4.0
+syllabus hosted by the ASTQB member board; Lin et al. (2025) is the arXiv preprint of
+the JCGS article; Powers (2011) is the author's postprint of the JMLT article. Each has a
+metadata entry, a conversion and an extraction note, so the citation map now points at
+`I--` stems instead of `X--` ones.
+
+**No extraction note (2).** Lewis (1982) and Theil (1966) remain the open gaps tracked in
+`Out/references-missing-sources.md`: both are borrow-only on archive.org, so neither a
+PDF nor a note can be produced from this workstation without a library or a purchase.
+Bangor et al. (2008) and Hnatkowska et al. (2022) left this list when their notes were
+extracted, and the four above left it on 2026-11-24.
 
 ### Method note
 
@@ -273,6 +261,8 @@ as a Chapter II mention.
 ## What would close the audit
 
 1. Download the two PSA series entries in a browser, place them in `literature/sources/`
-   and record them in `metadata.json`.
-2. Source the six unheld works, or agree they are Chapter III-only and accept the gap.
-3. Decide whether `studies/` should hold the 50 study-classified works.
+   and record them in `metadata.json`. The PSA site answers automated requests with a
+   challenge page and no Wayback snapshot exists, so this needs a manual download.
+2. Obtain Lewis (1982) and Theil (1966) through a library or a purchase, or agree that
+   the SMAPE threshold and Theil's U2 stay unsourced in Chapter III and accept the gap.
+3. Decide whether `studies/` should hold the 52 study-classified works.

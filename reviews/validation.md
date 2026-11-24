@@ -1,8 +1,8 @@
 # Literature Review Matrix Validation
 
-- Generated: **2026-11-24T06:10:53.018546+00:00**
-- Papers: **69** | extracted: **67** | not extracted: **2**
-- Errors: **0** | informational gaps: **12**
+- Generated: **2026-11-24T11:28:28.650493+00:00**
+- Papers: **73** | extracted: **73** | not extracted: **0**
+- Errors: **0** | informational gaps: **11**
 
 Regenerate with `python3 scripts/build_matrix.py --check` (exit 1 on any error).
 Rules are defined in `docs/standards/review-layout.md`.
@@ -25,10 +25,10 @@ Rules are defined in `docs/standards/review-layout.md`.
 | `unrecorded_discrepancies` | 6 |
 | `modules_covered` | 19 |
 | `modules_total` | 19 |
-| `papers_unassigned` | 2 |
-| `extracted` | 67 |
-| `not_extracted` | 2 |
-| `no_doi` | 29 |
+| `papers_unassigned` | 0 |
+| `extracted` | 73 |
+| `not_extracted` | 0 |
+| `no_doi` | 31 |
 | `unverified_venue` | 0 |
 | `no_type` | 0 |
 
@@ -48,20 +48,20 @@ None. Every rule passed.
 - `I--Danahy-2024` describes a discrepancy in `limitations` but these figures are absent from `effects[]`: 10,000, 2.1, 2.1, 2.1, 2.2, 2.2, 2.2, 3.1. Either restore them or stop claiming a discrepancy.
 - `I--Simonse-2024` describes a discrepancy in `limitations` but these figures are absent from `effects[]`: 0.097, 0.484, 0.609, 0.694, 0.797, 4.2, 5.1, 5.1, 5.1, 5.1. Either restore them or stop claiming a discrepancy.
 - `I--Sapiri-2023` describes a discrepancy in `limitations` but these figures are absent from `effects[]`: 4.2, 4.3, 4.3, 998.789. Either restore them or stop claiming a discrepancy.
-- 2 papers have no module assignment yet.
-- 29 entries have no DOI in metadata.json.
+- 31 entries have no DOI in metadata.json.
 
 ## Corpus Composition
 
 | Year | Papers |
 | :--- | ---: |
 | 2026 | 9 |
-| 2025 | 20 |
+| 2025 | 21 |
 | 2024 | 13 |
-| 2023 | 12 |
+| 2023 | 14 |
 | 2022 | 4 |
 | 2018 | 1 |
 | 2015 | 1 |
+| 2011 | 1 |
 | 2008 | 1 |
 | 2007 | 1 |
 | 2006 | 1 |
@@ -74,5 +74,5 @@ None. Every rule passed.
 | Designation | Papers |
 | :--- | ---: |
 | algorithm | 21 |
-| international | 34 |
+| international | 38 |
 | local | 14 |

@@ -1665,6 +1665,106 @@
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
       "source_pdf_path": "literature/sources/Gaudreault & Branco, 2024.pdf",
       "conversion_md_path": "literature/markdowns/Gaudreault & Branco, 2024_marked.md"
+    },
+    "I--Dastjerdy-2023": {
+      "stem": "I--Dastjerdy-2023",
+      "designation": "I",
+      "source_pdf": "Dastjerdy et al., 2023.pdf",
+      "source_pdf_sha256": "cb6785d1d149b07024aa1a91e8a352199fee9be8707503b7afdda557fd18a771",
+      "page_count": 22,
+      "converted_at": "2026-11-24T10:31:05Z",
+      "title": "Review of Applicable Outlier Detection Methods to Treat Geomechanical Data",
+      "authors": [
+        "Dastjerdy, B.",
+        "Saeidi, A.",
+        "Heidarzadeh, S."
+      ],
+      "first_author": "Dastjerdy",
+      "year": 2023,
+      "venue": "Geotechnics",
+      "volume": "3",
+      "issue": "2",
+      "pages": "375-396",
+      "doi": "10.3390/geotechnics3020022",
+      "publication_type": "journal article",
+      "note": "Open-access MDPI review, 22 pages. Held file is the publisher PDF at the published 22-page length (375-396). Cited in Chapter II for outlier-detection methods and in the appendix as the review of fences and statistical tests.",
+      "metadata_source": "verified from PDF page 1 on 2026-11-24",
+      "source_pdf_path": "literature/sources/Dastjerdy et al., 2023.pdf",
+      "conversion_md": "Dastjerdy et al., 2023_marked.md",
+      "conversion_md_path": "literature/markdowns/Dastjerdy et al., 2023_marked.md"
+    },
+    "I--ISTQB-2023": {
+      "stem": "I--ISTQB-2023",
+      "designation": "I",
+      "source_pdf": "International Software Testing Qualifications Board, 2023.pdf",
+      "source_pdf_sha256": "887e0bc0759cbc9f19883c3abb3e0444b781b714b7cab2582731009296e38b5b",
+      "page_count": 74,
+      "converted_at": "2026-11-24T10:32:41Z",
+      "title": "Certified Tester Foundation Level Syllabus (Version 4.0)",
+      "authors": [
+        "International Software Testing Qualifications Board"
+      ],
+      "first_author": "International Software Testing Qualifications Board",
+      "year": 2023,
+      "venue": "ISTQB Certified Tester Foundation Level Syllabus, Version 4.0, 2023",
+      "publisher": "International Software Testing Qualifications Board",
+      "publication_type": "other",
+      "note": "Certification syllabus (Version 4.0), 74 pages, downloaded from the ISTQB National Board mirror at astqb.org. Defines test levels, test types, static and dynamic testing, and the seven ISTQB testing principles.",
+      "metadata_source": "verified from PDF page 1 on 2026-11-24",
+      "source_pdf_path": "literature/sources/International Software Testing Qualifications Board, 2023.pdf",
+      "conversion_md": "International Software Testing Qualifications Board, 2023_marked.md",
+      "conversion_md_path": "literature/markdowns/International Software Testing Qualifications Board, 2023_marked.md"
+    },
+    "I--Lin-2025": {
+      "stem": "I--Lin-2025",
+      "designation": "I",
+      "source_pdf": "Lin et al., 2025.pdf",
+      "source_pdf_sha256": "d5aad36f348b3431a8d14d1355e7ab09620e7dc709819905af6514ca951243dd",
+      "page_count": 30,
+      "converted_at": "2026-11-24T10:33:24Z",
+      "title": "When Tukey meets Chauvenet: a new boxplot criterion for outlier detection",
+      "authors": [
+        "Lin, H.",
+        "Zhang, R.",
+        "Tong, T."
+      ],
+      "first_author": "Lin",
+      "year": 2025,
+      "venue": "Journal of Computational and Graphical Statistics",
+      "volume": "35",
+      "issue": "1",
+      "pages": "198-211",
+      "doi": "10.1080/10618600.2025.2520577",
+      "publication_type": "journal article",
+      "note": "Held file is the arXiv preprint (arXiv:2506.06491, 30 pages) of the JCGS article; page references in the note follow the preprint. Cited in Chapter II for the combination of Tukey's fences with Chauvenet's test.",
+      "metadata_source": "verified from PDF page 1 and the arXiv record on 2026-11-24",
+      "source_pdf_path": "literature/sources/Lin et al., 2025.pdf",
+      "conversion_md": "Lin et al., 2025_marked.md",
+      "conversion_md_path": "literature/markdowns/Lin et al., 2025_marked.md"
+    },
+    "I--Powers-2011": {
+      "stem": "I--Powers-2011",
+      "designation": "I",
+      "source_pdf": "Powers, 2011.pdf",
+      "source_pdf_sha256": "c88bbccd6703cfeddab17e0caa9e93de68fb63407e93eb710e1b2feeb25f7820",
+      "page_count": 27,
+      "converted_at": "2026-11-24T10:46:38Z",
+      "title": "Evaluation: From precision, recall and F-measure to ROC, informedness, markedness & correlation",
+      "authors": [
+        "Powers, D. M. W."
+      ],
+      "first_author": "Powers",
+      "year": 2011,
+      "venue": "Journal of Machine Learning Technologies",
+      "volume": "2",
+      "issue": "1",
+      "pages": "37-63",
+      "publication_type": "journal article",
+      "note": "Held file is the author's postprint of the Journal of Machine Learning Technologies article (arXiv:2010.16061, 27 pages); the article itself runs 37-63. Cited in Chapter II for informedness, markedness and correlation as chance-corrected evaluation measures.",
+      "metadata_source": "verified from PDF page 1 and the arXiv record on 2026-11-24",
+      "source_pdf_path": "literature/sources/Powers, 2011.pdf",
+      "conversion_md": "Powers, 2011_marked.md",
+      "conversion_md_path": "literature/markdowns/Powers, 2011_marked.md"
     }
   }
 }

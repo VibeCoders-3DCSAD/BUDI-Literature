@@ -1,8 +1,8 @@
 # Literature Review Matrix Validation
 
-- Generated: **2026-11-24T05:04:16.970593+00:00**
-- Papers: **69** | extracted: **64** | not extracted: **5**
-- Errors: **0** | informational gaps: **13**
+- Generated: **2026-11-24T06:10:53.018546+00:00**
+- Papers: **69** | extracted: **67** | not extracted: **2**
+- Errors: **0** | informational gaps: **12**
 
 Regenerate with `python3 scripts/build_matrix.py --check` (exit 1 on any error).
 Rules are defined in `docs/standards/review-layout.md`.
@@ -25,12 +25,12 @@ Rules are defined in `docs/standards/review-layout.md`.
 | `unrecorded_discrepancies` | 6 |
 | `modules_covered` | 19 |
 | `modules_total` | 19 |
-| `papers_unassigned` | 5 |
-| `extracted` | 64 |
-| `not_extracted` | 5 |
+| `papers_unassigned` | 2 |
+| `extracted` | 67 |
+| `not_extracted` | 2 |
 | `no_doi` | 29 |
 | `unverified_venue` | 0 |
-| `no_type` | 3 |
+| `no_type` | 0 |
 
 ## Errors
 
@@ -48,9 +48,8 @@ None. Every rule passed.
 - `I--Danahy-2024` describes a discrepancy in `limitations` but these figures are absent from `effects[]`: 10,000, 2.1, 2.1, 2.1, 2.2, 2.2, 2.2, 3.1. Either restore them or stop claiming a discrepancy.
 - `I--Simonse-2024` describes a discrepancy in `limitations` but these figures are absent from `effects[]`: 0.097, 0.484, 0.609, 0.694, 0.797, 4.2, 5.1, 5.1, 5.1, 5.1. Either restore them or stop claiming a discrepancy.
 - `I--Sapiri-2023` describes a discrepancy in `limitations` but these figures are absent from `effects[]`: 4.2, 4.3, 4.3, 998.789. Either restore them or stop claiming a discrepancy.
-- 5 papers have no module assignment yet.
+- 2 papers have no module assignment yet.
 - 29 entries have no DOI in metadata.json.
-- 3 entries have no publication type recorded.
 
 ## Corpus Composition
 

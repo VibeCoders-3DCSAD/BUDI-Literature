@@ -1,7 +1,14 @@
 # References Audit
 
 Audited 2026-11-24 against `Base/references/references.md` §A. 75 references are in
-scope; 50 satisfy all five conditions and 25 do not.
+scope; 49 satisfy all five conditions and 26 do not.
+
+Re-run the same day, after the Box, Yeo and BSP labels were reconciled across the
+reference list and Appendix A, with the full matrix recomputed from the files. The
+label work changed no condition, because the fourteen appendix rows still exist only
+as drafts in `Out/appendix-a-audit-rows.md`. The re-run did correct one cell: He and
+Zhou (2022) is never named in Chapter II, so condition 2 fails for it and the earlier
+count of 50 passing works was one too high.
 
 Each reference is the citing unit, not a file. A work passes only when it is listed,
 discussed, tabulated, categorised, and held with a note.
@@ -21,11 +28,11 @@ discussed, tabulated, categorised, and held with a note.
 | # | Condition | Pass | Fail |
 | :-- | :--- | ---: | ---: |
 | 1 | In the References list | 75 | 0 |
-| 2 | Discussed in Chapter II | 69 | 6 |
+| 2 | Discussed in Chapter II | 68 | 7 |
 | 3 | In the summary tables | 61 | 14 |
 | 4 | Categorised literature or study | 67 | 8 |
 | 5 | PDF and note in the repo | 61 | 14 |
-| — | All five conditions | 50 | 25 |
+| — | All five conditions | 49 | 26 |
 
 Table A.1 carries 21 rows and Table A.2 carries 40, against 75 reference entries. The
 generated tables now carry 18 and 49, matching the 67 extracted notes after the
@@ -75,7 +82,7 @@ table it appears in; `category` is its `review_stream`.
 | 35 | Guo et al. (2024) | `A--Guo-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 36 | Agrawal et al. (2025) | `A--Hamdare-2025` | yes | yes | A.2 | S | study | **no** | yes |
 | 37 | Hamid et al. (2023) | `I--Hamid-2023` | yes | yes | A.2 | S | study | yes | yes |
-| 38 | He & Zhou (2022) | `I--HeZhou-2022` | yes | yes | A.2 | S | study | yes | yes |
+| 38 | He & Zhou (2022) | `I--HeZhou-2022` | yes | **no** | A.2 | S | study | yes | yes |
 | 39 | Hewamalage et al. (2023) | `I--Hewamalage-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 40 | Hnatkowska et al. (2022) | `I--Hnatkowska-2022` | yes | yes | **none** | **none** | **none** | yes | **no** |
 | 41 | Huang et al. (2025) | `A--Huang-2025` | yes | yes | A.2 | S | study | yes | yes |
@@ -121,7 +128,7 @@ table it appears in; `category` is its `review_stream`.
 All 75 entries are present and every in-text citation in Chapter II resolves to an
 entry. No orphan citation was found.
 
-### 2. Six works are never discussed in Chapter II
+### 2. Seven works are never discussed in Chapter II
 
 | Work | Where it is cited instead |
 | :--- | :--- |
@@ -131,6 +138,11 @@ entry. No orphan citation was found.
 | Deaton (1985) | Chapter III, line 478 |
 | Denton (1971) | Chapter III, line 480 |
 | ISTQB (2023) | Chapter III, lines 493 and 495 |
+| He & Zhou (2022) | Chapter III, line 726 and three further uses |
+
+He and Zhou (2022) is the same defect in Chapter III rather than Chapter I: it has an
+A.2 row and a note, and its four uses sit in the Chapter III metrics discussion, so it
+needs a sentence in Chapter II or an honest Chapter III-only status.
 
 The three temporal-disaggregation and pseudo-panel sources support Chapter III's
 FIES distribution and personal-estimate criteria, and ISTQB supports the rule-based
@@ -206,9 +218,19 @@ metadata, notes and generated tables by surname-and-year matching with instituti
 aliases. The one hand-checked ambiguity is Lewis: the 1982 methods guide and the 2018
 SUS review share a surname and were resolved by year.
 
+The re-run tightened the matcher in three places after it disagreed with the first
+pass. Map entries for co-authored works carry no comma, so the leading surname is the
+text before the first comma, `&` or `and`; surnames are matched on word boundaries, so
+`He` no longer matches inside another word and `Lin` no longer matches `Lianto`; and a
+citation in an appendix cell or a generated-table row is read from the author part that
+precedes the first parenthesised year, which keeps a year mentioned later in the same
+cell from standing in for the citation. He and Zhou surfaced under the stricter rules:
+its four uses are in Chapter III, and the loose first pass had counted the bare surname
+as a Chapter II mention.
+
 ## What would close the audit
 
-1. Discuss the six finding-2 works in Chapter II.
+1. Discuss the seven finding-2 works in Chapter II.
 2. Add appendix rows for the fourteen finding-3 works. The Box and Yeo years and the
    BSP 2026a/2026b labels are settled; the rows are drafted in
    `Out/appendix-a-audit-rows.md`.

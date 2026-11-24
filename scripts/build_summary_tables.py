@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 from datetime import date
 from pathlib import Path
 
@@ -40,6 +41,12 @@ def module_text(modules: list[str], labels: dict[str, str]) -> str:
 def work(meta: dict, stem: str) -> str:
     author = str(meta.get("first_author") or stem.split("--")[-1].replace("-", " "))
     year = str(meta.get("year") or "n.d.")
+    # The stem carries the APA letter for a work that shares an author and year
+    # with another (2026a, 2026b), while metadata keeps the bare year for the
+    # corpus statistics. Print the lettered form the chapters cite.
+    match = re.search(r"-(\d{4}[a-z])$", stem)
+    if match and match.group(1).startswith(year):
+        year = match.group(1)
     title = cell(meta.get("title") or "Not reported", 400)
     return f"{author} ({year}). {title}."
 

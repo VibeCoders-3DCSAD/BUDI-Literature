@@ -99,7 +99,7 @@ table it appears in; `category` is its `review_stream`.
 | 46 | Laaber et al. (2024) | `I--Laaber-2024` | yes | yes | A.1 | L | literature | yes | yes |
 | 47 | Laspiñas & Murcia (2024) | `L--LaspinasMurcia-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 48 | Lewis (2018) | `I--Lewis-2018` | yes | yes | A.1 | L | literature | yes | yes |
-| 49 | Lewis (1982) | `X--LewisCD-1982` | yes | yes | A.1 | S | **none** | **no** | **no** |
+| 49 | Lewis (1982) | `X--LewisCD-1982` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
 | 50 | Lianto et al. (2023) | `I--Lianto-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 51 | Lim et al. (2025) | `I--Lim-2025` | yes | yes | A.1 | L | literature | yes | yes |
 | 52 | Lin et al. (2025) | `X--Lin-2025` | yes | yes | A.1 | S | **none** | **no** | **no** |

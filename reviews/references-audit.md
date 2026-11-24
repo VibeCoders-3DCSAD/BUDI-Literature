@@ -1,7 +1,7 @@
 # References Audit
 
 Audited 2026-11-24 against `Base/references/references.md` §A. 75 references are in
-scope; 55 satisfy all five conditions and 20 do not.
+scope; 57 satisfy all five conditions and 18 do not.
 
 Re-run the same day, after the Box, Yeo and BSP labels were reconciled across the
 reference list and Appendix A, with the full matrix recomputed from the files. The
@@ -15,6 +15,12 @@ Six works moved to a full pass: Bhutta et al. (2023), Gaudreault and Branco (202
 Lopez-Ledezma and Velarde (2025), Machfud and Martianto (2023), Mostajabdaveh et al.
 (2025), and Peysakhovich and Sieradzki (2026). The other eight still fail a condition
 they failed before, so the remaining 20 gaps are untouched by the appendix work.
+
+Fourth pass, same day, after the Bangor and Hnatkowska notes were extracted from
+their held PDFs. Both works now carry a `review_stream` and appear in the generated
+tables, so condition 4 passes for 69 works and condition 5 for 63, and the total
+rises from 55 to 57. The remaining 18 gaps are all sources, notes or categories for
+works the corpus does not hold.
 
 Each reference is the citing unit, not a file. A work passes only when it is listed,
 discussed, tabulated, categorised, and held with a note.
@@ -36,12 +42,12 @@ discussed, tabulated, categorised, and held with a note.
 | 1 | In the References list | 75 | 0 |
 | 2 | Discussed in Chapter II | 68 | 7 |
 | 3 | In the summary tables | 75 | 0 |
-| 4 | Categorised literature or study | 67 | 8 |
-| 5 | PDF and note in the repo | 61 | 14 |
-| — | All five conditions | 55 | 20 |
+| 4 | Categorised literature or study | 69 | 6 |
+| 5 | PDF and note in the repo | 63 | 12 |
+| — | All five conditions | 57 | 18 |
 
 Table A.1 carries 25 rows and Table A.2 carries 50, one row for every reference entry.
-The generated tables carry 18 and 49, matching the 67 extracted notes, so eight works
+The generated tables carry 19 and 50, matching the 69 extracted notes, so six works
 with an appendix row have no generated-table row because they have no note.
 
 ## Per-reference matrix
@@ -56,7 +62,7 @@ table it appears in; `category` is its `review_stream`.
 | 3 | Arfani (2022) | `I--Arfani-2022` | yes | yes | A.1 | L | literature | yes | yes |
 | 4 | Ariningsih & Muhammad (2024) | `I--Ariningsih-2024` | yes | yes | A.1 | L | literature | yes | yes |
 | 5 | Arumugam & Natarajan (2023) | `A--Arumugam-2023` | yes | yes | A.2 | S | study | yes | yes |
-| 6 | Bangor et al. (2008) | `I--Bangor-2008` | yes | yes | A.1 | **none** | **none** | yes | **no** |
+| 6 | Bangor et al. (2008) | `I--Bangor-2008` | yes | yes | A.1 | L | literature | yes | yes |
 | 7 | Bhutta et al. (2023) | `I--Bhutta-2023` | yes | yes | A.2 | S | study | yes | yes |
 | 8 | BSP (2025) | `L--BangkoSentral-2025` | yes | **no** | A.2 | S | study | yes | yes |
 | 9 | BSP (2026a) | `L--BangkoSentral-2026a` | yes | yes | A.2 | S | study | yes | yes |
@@ -90,7 +96,7 @@ table it appears in; `category` is its `review_stream`.
 | 37 | Hamid et al. (2023) | `I--Hamid-2023` | yes | yes | A.2 | S | study | yes | yes |
 | 38 | He & Zhou (2022) | `I--HeZhou-2022` | yes | **no** | A.2 | S | study | yes | yes |
 | 39 | Hewamalage et al. (2023) | `I--Hewamalage-2023` | yes | yes | A.1 | L | literature | yes | yes |
-| 40 | Hnatkowska et al. (2022) | `I--Hnatkowska-2022` | yes | yes | A.2 | **none** | **none** | yes | **no** |
+| 40 | Hnatkowska et al. (2022) | `I--Hnatkowska-2022` | yes | yes | A.2 | S | study | yes | yes |
 | 41 | Huang et al. (2025) | `A--Huang-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 42 | Hyndman & Kostenko (2007) | `I--Hyndman-2007` | yes | yes | A.1 | L | literature | yes | yes |
 | 43 | Hyndman & Koehler (2006) | `I--HyndmanKoehler-2006` | yes | yes | A.1 | L | literature | yes | yes |
@@ -200,12 +206,15 @@ The generated table also labelled both Bangko Sentral ng Pilipinas 2026 works
 That is fixed in the build script, which now prints the lettered year the stem
 carries, so the two reports are distinguishable again.
 
-### 4. Eight works have no literature-or-study category
+### 4. Six works have no literature-or-study category
+
+Bangor et al. (2008) and Hnatkowska et al. (2022) were the two works whose notes
+existed only as stubs; both are now extracted from their held PDFs, and they take the
+categories their appendix rows already implied, Bangor as literature and Hnatkowska as
+a study. The six that remain have no note at all.
 
 | Work | Reason |
 | :--- | :--- |
-| Bangor et al. (2008) | Note is an unextracted stub; no `review_stream` |
-| Hnatkowska et al. (2022) | Note is an unextracted stub; no `review_stream` |
 | Dastjerdy et al. (2023) | No note and no source in the corpus |
 | ISTQB (2023) | No note and no source in the corpus |
 | Lewis (1982) | No note and no source in the corpus |
@@ -218,7 +227,7 @@ Placement is also unresolved at the directory level: `studies/sources/` and
 literature-or-study split currently exists only in `review_stream` and the two
 generated tables, not in the corpus layout.
 
-### 5. Fourteen works lack a source, a note, or both
+### 5. Twelve works lack a source or a note
 
 **No PDF in the repo (6).** Agrawal et al. (2025), Board of Governors of the Federal
 Reserve System (2024), Philippine Statistics Authority (2025), Philippine Statistics
@@ -227,11 +236,10 @@ has a conversion and an extracted note, and each metadata entry records that its
 was left behind in `bucket/` during the 2026-11-24 restructure. Those six files are not
 elsewhere in the workspace.
 
-**No extraction note (8).** Bangor et al. (2008) and Hnatkowska et al. (2022) are
-present as stubs with the PDF and conversion held, so only the note is missing. The
-other six — Dastjerdy et al. (2023), ISTQB (2023), Lewis (1982), Lin et al. (2025),
-Powers (2011), and Theil (1966) — have neither a PDF nor a note and are the open
-sources tracked in `Out/references-missing-sources.md`.
+**No extraction note (6).** Dastjerdy et al. (2023), ISTQB (2023), Lewis (1982), Lin
+et al. (2025), Powers (2011), and Theil (1966) have neither a PDF nor a note and are
+the open sources tracked in `Out/references-missing-sources.md`. Bangor et al. (2008)
+and Hnatkowska et al. (2022) left this list when their notes were extracted.
 
 ### Method note
 
@@ -255,6 +263,6 @@ as a Chapter II mention.
 1. Discuss the seven finding-2 works in Chapter II. All seven drafts are in
    `Out/chapter-2-audit-citations.md`, anchored to existing sentences and awaiting a
    paste into the chapter.
-2. Write the Bangor and Hnatkowska notes; hold the six missing PDFs again.
+2. Hold the six missing PDFs again.
 3. Source the six unheld works, or agree they are Chapter III-only and accept the gap.
-4. Decide whether `studies/` should hold the 49 study-classified works.
+4. Decide whether `studies/` should hold the 50 study-classified works.

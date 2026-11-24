@@ -252,8 +252,9 @@ as a Chapter II mention.
 
 ## What would close the audit
 
-1. Discuss the seven finding-2 works in Chapter II. Six drafts are in
-   `Out/chapter-2-audit-citations.md`; He and Zhou is still to draft.
+1. Discuss the seven finding-2 works in Chapter II. All seven drafts are in
+   `Out/chapter-2-audit-citations.md`, anchored to existing sentences and awaiting a
+   paste into the chapter.
 2. Write the Bangor and Hnatkowska notes; hold the six missing PDFs again.
 3. Source the six unheld works, or agree they are Chapter III-only and accept the gap.
 4. Decide whether `studies/` should hold the 49 study-classified works.

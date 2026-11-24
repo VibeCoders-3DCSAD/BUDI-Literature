@@ -17,7 +17,7 @@ module_rationale:
 
 # Consumer Expectations Survey Report: 2nd Quarter 2026
 
-`L--BangkoSentral-2026` — Bangko Sentral ng Pilipinas (2026), *Bangko Sentral ng Pilipinas* \[Not reported]
+`L--BangkoSentral-2026a` — Bangko Sentral ng Pilipinas (2026a), *Consumer Expectations Survey Report: 2nd Quarter 2026* \[Not reported]
 
 ## Summary
 

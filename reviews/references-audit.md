@@ -152,16 +152,19 @@ six (Dastjerdy, ISTQB, Lin, Gaudreault, Lopez-Ledezma, Peysakhovich) are algorit
 sources that already have notes and repo table rows; the remaining five (Bangor,
 Bhutta, Hnatkowska, Machfud, Mostajabdaveh) are cited in Chapter II prose.
 
-Two year labels also disagree with the reference list:
+Two year labels also disagreed with the reference list. Both are now resolved: the
+appendix rows carry the list's years, the consolidated file was regenerated, and
+Section C of `Base/references/references.md` records the resolution.
 
-| Work | Appendix table | Reference list |
+| Work | Appendix table (before) | Reference list and appendix (now) |
 | :--- | :--- | :--- |
 | Box et al. | (2016) | (2015), fifth edition |
 | Yeo et al. | (2024; published online 2023) | (2023) |
 
-The generated table labels both Bangko Sentral ng Pilipinas 2026 works "(2026)",
-omitting the `a`/`b` suffixes that the appendix and the reference list use, so the
-two reports are indistinguishable there.
+The generated table also labelled both Bangko Sentral ng Pilipinas 2026 works
+"(2026)", omitting the `a`/`b` suffixes the appendix and the reference list use.
+That is fixed in the build script, which now prints the lettered year the stem
+carries, so the two reports are distinguishable again.
 
 ### 4. Eight works have no literature-or-study category
 
@@ -206,8 +209,9 @@ SUS review share a surname and were resolved by year.
 ## What would close the audit
 
 1. Discuss the six finding-2 works in Chapter II.
-2. Add appendix rows for the fourteen finding-3 works and settle the Box and Yeo years
-   and the BSP 2026a/2026b labels.
+2. Add appendix rows for the fourteen finding-3 works. The Box and Yeo years and the
+   BSP 2026a/2026b labels are settled; the rows are drafted in
+   `Out/appendix-a-audit-rows.md`.
 3. Write the Bangor and Hnatkowska notes; hold the six missing PDFs again.
 4. Source the six unheld works, or agree they are Chapter III-only and accept the gap.
 5. Decide whether `studies/` should hold the 49 study-classified works.

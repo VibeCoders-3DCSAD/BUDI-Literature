@@ -20,13 +20,14 @@ from pathlib import Path
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-# Conversions live flat in `literature/mds/`, named by their bibliographically
-# correct author and year (`{Author, Year}_marked.md`). The stem -> conversion
-# mapping is not derivable from the filename alone, so it is read from the
-# sidecar `metadata.json` in the same directory (see `corpus_paths`).
-DEFAULT_CORPUS = REPO_ROOT / "literature" / "mds"
+# Conversions live flat in `literature/markdowns/`, named by their
+# bibliographically correct author and year (`{Author, Year}_marked.md`). The
+# stem -> conversion mapping is not derivable from the filename alone, so it is
+# read from the sidecar `metadata.json` in the same directory (see
+# `corpus_paths`).
+DEFAULT_CORPUS = REPO_ROOT / "literature" / "markdowns"
 DEFAULT_METADATA = DEFAULT_CORPUS / "metadata.json"
-DEFAULT_REVIEW = REPO_ROOT / "review"
+DEFAULT_REVIEW = REPO_ROOT / "reviews"
 DEFAULT_NOTES = DEFAULT_REVIEW / "notes"
 DEFAULT_CONFIG = REPO_ROOT / "config" / "taxonomy.yaml"
 
@@ -64,7 +65,7 @@ def corpus_paths(
 ) -> list[tuple[str, Path, Path | None]]:
     """Return [(stem, marked_md_path, note_path|None)] sorted by stem.
 
-    Notes live outside the corpus, in `review/notes/`, so a paper is the union of
+    Notes live outside the corpus, in `reviews/notes/`, so a paper is the union of
     its conversion and its note. A conversion with no note is an unextracted
     paper, not a broken corpus.
 
@@ -84,9 +85,44 @@ def corpus_paths(
     papers = []
     for md in sorted(root.glob("*_marked.md")):
         stem = stem_by_conversion.get(md.name, md.name[: -len("_marked.md")])
-        note_path = note_root / f"{stem}.md"
-        papers.append((stem, md, note_path if note_path.exists() else None))
+        note_path = resolve_note(stem, note_root)
+        papers.append((stem, md, note_path))
     return papers
+
+
+def _slug(text: str) -> str:
+    """Lowercase letters only, so `Lopez-Ledezma` and `Lopez_Ledezma` agree."""
+    return re.sub(r"[^a-z]", "", text.lower())
+
+
+def resolve_note(stem: str, note_root: Path | None = None) -> Path | None:
+    """Find a note for `stem` under either supported filename convention.
+
+    The corpus accepts `{stem}.md` (the retired `A--Author-2024` form) and
+    `{year}[-suffix]-{Author_Names}.md`, the year-first form the corpus now uses.
+    The year-first name is matched on the publication year plus the first
+    author's surname, both normalised to lowercase letters, so a note stays
+    discoverable while its filename is migrated. A stem with no matching note
+    returns `None`, which the builder treats as an unextracted paper.
+    """
+    root = Path(note_root) if note_root else DEFAULT_NOTES
+    direct = root / f"{stem}.md"
+    if direct.exists():
+        return direct
+    entries = load_metadata()
+    meta = entries.get(stem) or {}
+    year = str(meta.get("year") or "")
+    surname = _slug(str(meta.get("first_author") or ""))
+    if not year or not surname:
+        return None
+    for candidate in sorted(root.glob("*.md")):
+        name = candidate.name
+        if not name.startswith(year):
+            continue
+        rest = _slug(name[len(year):])
+        if surname in rest:
+            return candidate
+    return None
 
 
 _FRONTMATTER_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.DOTALL)

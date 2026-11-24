@@ -30,8 +30,8 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-NOTES = ROOT / "review" / "notes"
-METADATA = ROOT / "literature" / "mds" / "metadata.json"
+NOTES = ROOT / "reviews" / "notes"
+METADATA = ROOT / "literature" / "markdowns" / "metadata.json"
 
 # --- depth gate ------------------------------------------------------------
 # Reference notes in this repo run 3,200-6,700 words with 15-152 evidence rows.
@@ -211,7 +211,7 @@ def main() -> int:
     ap.add_argument("--path", type=Path, help="read the note from this path")
     ap.add_argument("--stdin", action="store_true", help="read the note from stdin")
     ap.add_argument("--write", action="store_true",
-                    help="write the normalized text back to review/notes/{stem}.md")
+                    help="write the normalized text back to reviews/notes/{stem}.md")
     ap.add_argument("--min-words", type=int, default=MIN_WORDS)
     ap.add_argument("--min-effects", type=int, default=MIN_EFFECT_ROWS)
     ap.add_argument("--min-quotes", type=int, default=MIN_QUOTE_ROWS)

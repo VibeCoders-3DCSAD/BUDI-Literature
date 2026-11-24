@@ -89,7 +89,7 @@ def build(notes_dir: Path, out_dir: Path) -> tuple[int, int]:
     lit = [
         "# Related Literature",
         "",
-        f"Generated {generated} from `review/notes/`. {len(literature)} extracted works are marked `review_stream: literature`.",
+        f"Generated {generated} from `reviews/notes/`. {len(literature)} extracted works are marked `review_stream: literature`.",
         "These works supply definitions, standards, context, or methods; they are not reported as primary studies in the review.",
         "",
         "| Work | Focus | Modules |",
@@ -103,7 +103,7 @@ def build(notes_dir: Path, out_dir: Path) -> tuple[int, int]:
     stu = [
         "# Related Studies",
         "",
-        f"Generated {generated} from `review/notes/`. {len(studies)} extracted works are marked `review_stream: study`.",
+        f"Generated {generated} from `reviews/notes/`. {len(studies)} extracted works are marked `review_stream: study`.",
         "These works report primary data, a model, or a system evaluation and are summarized for comparison.",
         "",
         "| Study | Design | Sample | Key finding | Limitation | Modules |",
@@ -147,7 +147,7 @@ def build(notes_dir: Path, out_dir: Path) -> tuple[int, int]:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build the Chapter 2 related-literature and related-studies tables.")
     parser.add_argument("--notes", type=Path, default=DEFAULT_NOTES)
-    parser.add_argument("--out", type=Path, default=Path("review/summary"))
+    parser.add_argument("--out", type=Path, default=Path("reviews/summary-tables"))
     args = parser.parse_args()
     lit, stu = build(args.notes, args.out)
     print(f"wrote {args.out/'related-literature.md'} ({lit} works)")

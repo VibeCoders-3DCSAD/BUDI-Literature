@@ -9,7 +9,7 @@ MarkItDown, adds YAML frontmatter with conversion metadata, optionally
 and extracts page-aware text with paragraph detection via pdfminer.six.
 
 It no longer creates empty `_summarized.json` placeholders. Extraction now
-lives in an authored note at `review/notes/{stem}.md` (see
+lives in an authored note at `reviews/notes/{stem}.md` (see
 `docs/standards/note-format.md`); `scripts/build_matrix.py` writes a note stub
 for any paper that has none, so the conversion step has nothing to seed.
 """

@@ -3,11 +3,11 @@
     python3 scripts/build_matrix.py            # build all generated outputs
     python3 scripts/build_matrix.py --check    # validate only, exit 1 on error
 
-`review/literature-review-matrix.md` is a generated view, not a database. It is
+`reviews/literature-review-matrix.md` is a generated view, not a database. It is
 rebuilt from three sources, in this order of authority:
 
-    literature/mds/metadata.json              bibliographic metadata (page-1 verified)
-    review/notes/{stem}.md                    extraction, including module assignment
+    literature/markdowns/metadata.json              bibliographic metadata (page-1 verified)
+    reviews/notes/{stem}.md                    extraction, including module assignment
     config/taxonomy.yaml                      the module namespace
 
 A paper is assigned to zero or more modules of `config/taxonomy.yaml` by whoever
@@ -20,15 +20,15 @@ and re-run. Column definitions: `docs/standards/review-layout.md`. Note grammar:
 `docs/standards/note-format.md`.
 
 Generated outputs:
-    review/literature-review-matrix.md   lean 15-column index, one row per paper
-    review/data/papers.csv               the same projection, for spreadsheets
-    review/data/screening.csv            corpus triage inventory
-    review/data/quotes.csv               one record per extracted quotation
-    review/data/effects.csv              one record per statistical result
-    review/data/themes.csv               per-module coverage tally
-    review/validation.md                 what passed, what failed, what is missing
+    reviews/literature-review-matrix.md   lean 15-column index, one row per paper
+    reviews/data/papers.csv               the same projection, for spreadsheets
+    reviews/data/screening.csv            corpus triage inventory
+    reviews/data/quotes.csv               one record per extracted quotation
+    reviews/data/effects.csv              one record per statistical result
+    reviews/data/themes.csv               per-module coverage tally
+    reviews/validation.md                 what passed, what failed, what is missing
 
-`review/notes/` and `review/synthesis/` are authored. This script never
+`reviews/notes/` and `reviews/syntheses/` are authored. This script never
 overwrites an existing note; it writes a stub only for a paper that has none, so
 the set of unextracted papers stays visible without erasing extraction work.
 """
@@ -718,9 +718,9 @@ def render_matrix(rows: list[dict], quotes: list[dict], effects: list[dict], gen
         "",
         f"- Corpus: **{len(rows)}** papers | **{sum(1 for r in rows if r['status'] == 'extracted')}** extracted, "
         f"**{sum(1 for r in rows if r['status'] != 'extracted')}** not extracted",
-        "- Bibliographic source: `literature/mds/metadata.json` (page-1 verified)",
+        "- Bibliographic source: `literature/markdowns/metadata.json` (page-1 verified)",
         f"- Taxonomy: `config/taxonomy.yaml` — {len(module_of)} modules in {len(section_name)} outline sections",
-        "- Extraction source: `review/notes/{stem}.md` (authored)",
+        "- Extraction source: `reviews/notes/{stem}.md` (authored)",
         "- Column definitions and validation rules: `docs/standards/review-layout.md`",
         "",
         f"Long tables: [`data/papers.csv`](data/papers.csv) | [`data/screening.csv`](data/screening.csv) | "
@@ -804,7 +804,7 @@ def render_note_stub(row: dict) -> str:
 
 def _stub_conversion_footer(meta: dict, stem: str) -> str:
     conversion = meta.get("conversion_md") or f"{stem}_marked.md"
-    return f"Conversion: [`{conversion}`](../../literature/mds/{conversion})"
+    return f"Conversion: [`{conversion}`](../../literature/markdowns/{conversion})"
 
 
 def render_validation(rows: list[dict], f: Findings, stats: dict, generated: str) -> str:

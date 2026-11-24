@@ -102,7 +102,7 @@ table it appears in; `category` is its `review_stream`.
 | 49 | Lewis (1982) | `X--LewisCD-1982` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
 | 50 | Lianto et al. (2023) | `I--Lianto-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 51 | Lim et al. (2025) | `I--Lim-2025` | yes | yes | A.1 | L | literature | yes | yes |
-| 52 | Lin et al. (2025) | `X--Lin-2025` | yes | yes | A.1 | S | **none** | **no** | **no** |
+| 52 | Lin et al. (2025) | `X--Lin-2025` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
 | 53 | Lopez-Ledezma and Velarde (2025) | `A--LopezLedezma-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 54 | Lu et al. (2025) | `A--Lu-2025` | yes | yes | A.2 | L | study | yes | yes |
 | 55 | Machfud and Martianto (2023) | `I--Machfud-2023` | yes | yes | A.2 | S | study | yes | yes |

@@ -1,7 +1,7 @@
 # References Audit
 
 Audited 2026-11-24 against `Base/references/references.md` §A. 75 references are in
-scope; 57 satisfy all five conditions and 18 do not.
+scope; 63 satisfy all five conditions and 12 do not.
 
 Re-run the same day, after the Box, Yeo and BSP labels were reconciled across the
 reference list and Appendix A, with the full matrix recomputed from the files. The
@@ -15,6 +15,11 @@ Six works moved to a full pass: Bhutta et al. (2023), Gaudreault and Branco (202
 Lopez-Ledezma and Velarde (2025), Machfud and Martianto (2023), Mostajabdaveh et al.
 (2025), and Peysakhovich and Sieradzki (2026). The other eight still fail a condition
 they failed before, so the remaining 20 gaps are untouched by the appendix work.
+
+Fifth pass, same day, after the seven drafted sentences were pasted into Chapter II
+and the citation map was recomputed against the new text. Condition 2 now passes for
+all 75 works, and six of the seven gain a full pass, taking the total from 57 to 63.
+ISTQB remains in the 12 because it still has no note and no held source.
 
 Fourth pass, same day, after the Bangor and Hnatkowska notes were extracted from
 their held PDFs. Both works now carry a `review_stream` and appear in the generated
@@ -40,11 +45,11 @@ discussed, tabulated, categorised, and held with a note.
 | # | Condition | Pass | Fail |
 | :-- | :--- | ---: | ---: |
 | 1 | In the References list | 75 | 0 |
-| 2 | Discussed in Chapter II | 68 | 7 |
+| 2 | Discussed in Chapter II | 75 | 0 |
 | 3 | In the summary tables | 75 | 0 |
 | 4 | Categorised literature or study | 69 | 6 |
 | 5 | PDF and note in the repo | 63 | 12 |
-| — | All five conditions | 57 | 18 |
+| — | All five conditions | 63 | 12 |
 
 Table A.1 carries 25 rows and Table A.2 carries 50, one row for every reference entry.
 The generated tables carry 19 and 50, matching the 69 extracted notes, so six works
@@ -57,14 +62,14 @@ table it appears in; `category` is its `review_stream`.
 
 | # | Work (citing form) | Stem | 1 Refs | 2 Ch II | 3 App. table | 3 Repo table | 4 Category | 5 PDF | 5 Note |
 | ---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Adams, Bord, & Katcher (2022) | `I--Adams-2022` | yes | **no** | A.2 | S | study | yes | yes |
+| 1 | Adams, Bord, & Katcher (2022) | `I--Adams-2022` | yes | yes | A.2 | S | study | yes | yes |
 | 2 | Alenazi & Sas (2023) | `A--Alenazi-2023` | yes | yes | A.2 | S | study | yes | yes |
 | 3 | Arfani (2022) | `I--Arfani-2022` | yes | yes | A.1 | L | literature | yes | yes |
 | 4 | Ariningsih & Muhammad (2024) | `I--Ariningsih-2024` | yes | yes | A.1 | L | literature | yes | yes |
 | 5 | Arumugam & Natarajan (2023) | `A--Arumugam-2023` | yes | yes | A.2 | S | study | yes | yes |
 | 6 | Bangor et al. (2008) | `I--Bangor-2008` | yes | yes | A.1 | L | literature | yes | yes |
 | 7 | Bhutta et al. (2023) | `I--Bhutta-2023` | yes | yes | A.2 | S | study | yes | yes |
-| 8 | BSP (2025) | `L--BangkoSentral-2025` | yes | **no** | A.2 | S | study | yes | yes |
+| 8 | BSP (2025) | `L--BangkoSentral-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 9 | BSP (2026a) | `L--BangkoSentral-2026a` | yes | yes | A.2 | S | study | yes | yes |
 | 10 | BSP (2026b) | `L--BangkoSentral-2026b` | yes | yes | A.2 | S | study | yes | yes |
 | 11 | Board of Governors (2024) | `I--FederalReserve-2024` | yes | yes | A.2 | S | study | **no** | yes |
@@ -72,15 +77,15 @@ table it appears in; `category` is its `review_stream`.
 | 13 | Brooke (1996) | `I--Brooke-1996` | yes | yes | A.1 | L | literature | yes | yes |
 | 14 | Bürgi (2025) | `I--Burgi-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 15 | Bunyi (2024) | `L--Bunyi-2024` | yes | yes | A.2 | S | study | yes | yes |
-| 16 | Chow and Lin (1971) | `A--ChowLin-1971` | yes | **no** | A.2 | S | study | yes | yes |
+| 16 | Chow and Lin (1971) | `A--ChowLin-1971` | yes | yes | A.2 | S | study | yes | yes |
 | 17 | Claro & Noval (2025) | `L--Claro-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 18 | Cumaio et al. (2026) | `I--Cumaio-2026` | yes | yes | A.2 | S | study | yes | yes |
 | 19 | Danahy et al. (2024) | `I--Danahy-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 20 | Dasmariñas et al. (2024) | `L--Dasmarinas-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 21 | Dastjerdy et al. (2023) | `X--Dastjerdy-2023` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
 | 22 | De Zarzà et al. (2024) | `A--DeZarza-2024` | yes | yes | A.2 | S | study | yes | yes |
-| 23 | Deaton (1985) | `A--Deaton-1985` | yes | **no** | A.2 | S | study | yes | yes |
-| 24 | Denton (1971) | `A--Denton-1971` | yes | **no** | A.2 | S | study | yes | yes |
+| 23 | Deaton (1985) | `A--Deaton-1985` | yes | yes | A.2 | S | study | yes | yes |
+| 24 | Denton (1971) | `A--Denton-1971` | yes | yes | A.2 | S | study | yes | yes |
 | 25 | Dey & Arefin (2025) | `A--DeyArefin-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 26 | Dobos et al. (2023) | `A--Dobos-2023` | yes | yes | A.2 | S | study | yes | yes |
 | 27 | D'Souza et al. (2026) | `A--DSouza-2026` | yes | yes | A.1 | L | literature | yes | yes |
@@ -94,13 +99,13 @@ table it appears in; `category` is its `review_stream`.
 | 35 | Guo et al. (2024) | `A--Guo-2024` | yes | yes | A.2 | S | study | yes | yes |
 | 36 | Agrawal et al. (2025) | `A--Hamdare-2025` | yes | yes | A.2 | S | study | **no** | yes |
 | 37 | Hamid et al. (2023) | `I--Hamid-2023` | yes | yes | A.2 | S | study | yes | yes |
-| 38 | He & Zhou (2022) | `I--HeZhou-2022` | yes | **no** | A.2 | S | study | yes | yes |
+| 38 | He & Zhou (2022) | `I--HeZhou-2022` | yes | yes | A.2 | S | study | yes | yes |
 | 39 | Hewamalage et al. (2023) | `I--Hewamalage-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 40 | Hnatkowska et al. (2022) | `I--Hnatkowska-2022` | yes | yes | A.2 | S | study | yes | yes |
 | 41 | Huang et al. (2025) | `A--Huang-2025` | yes | yes | A.2 | S | study | yes | yes |
 | 42 | Hyndman & Kostenko (2007) | `I--Hyndman-2007` | yes | yes | A.1 | L | literature | yes | yes |
 | 43 | Hyndman & Koehler (2006) | `I--HyndmanKoehler-2006` | yes | yes | A.1 | L | literature | yes | yes |
-| 44 | ISTQB (2023) | `X--ISTQB-2023` | yes | **no** | A.1 | **none** | **none** | **no** | **no** |
+| 44 | ISTQB (2023) | `X--ISTQB-2023` | yes | yes | A.1 | **none** | **none** | **no** | **no** |
 | 45 | ISO (2023) | `I--ISO-2023` | yes | yes | A.1 | L | literature | yes | yes |
 | 46 | Laaber et al. (2024) | `I--Laaber-2024` | yes | yes | A.1 | L | literature | yes | yes |
 | 47 | Laspiñas & Murcia (2024) | `L--LaspinasMurcia-2024` | yes | yes | A.2 | S | study | yes | yes |
@@ -140,28 +145,20 @@ table it appears in; `category` is its `review_stream`.
 All 75 entries are present and every in-text citation in Chapter II resolves to an
 entry. No orphan citation was found.
 
-### 2. Seven works are never discussed in Chapter II
+### 2. Every work is now discussed in Chapter II
 
-| Work | Where it is cited instead |
-| :--- | :--- |
-| Adams, Bord, & Katcher (2022) | Chapter III, line 256 (credit-card behaviour) |
-| Bangko Sentral ng Pilipinas (2025) | Chapter I, lines 44 and 160 |
-| Chow and Lin (1971) | Chapter III, line 480 |
-| Deaton (1985) | Chapter III, line 478 |
-| Denton (1971) | Chapter III, line 480 |
-| ISTQB (2023) | Chapter III, lines 493 and 495 |
-| He & Zhou (2022) | Chapter III, line 726 and three further uses |
+This finding is closed. Seven works had no Chapter II discussion before 2026-11-24, and
+each now has one: Adams, Bord and Katcher (2022) in the classifier paragraph, the Bangko
+Sentral ng Pilipinas (2025) in the Philippine evidence paragraph, Chow and Lin (1971),
+Deaton (1985) and Denton (1971) in a new paragraph on reconciling sources reported at a
+coarser frequency, the International Software Testing Qualifications Board (2023) in the
+rule-based evaluation, and He and Zhou (2022) in the savings and debt paragraph. The
+seven sentences are the drafts in `Out/chapter-2-audit-citations.md`, pasted unchanged
+except for the Deaton paragraph, which sits after the paragraph ending "which leaves a
+two-layer design as the practical resolution".
 
-He and Zhou (2022) is the same defect in Chapter III rather than Chapter I: it has an
-A.2 row and a note, and its four uses sit in the Chapter III metrics discussion, so it
-needs a sentence in Chapter II or an honest Chapter III-only status.
-
-The three temporal-disaggregation and pseudo-panel sources support Chapter III's
-FIES distribution and personal-estimate criteria, and ISTQB supports the rule-based
-test criteria. Each needs at least one sentence in Chapter II — the natural homes are
-the National HFCE forecasting discussion for Chow–Lin, Deaton and Denton, and the
-rule-based classification evaluation for ISTQB — or the reference list entry needs to
-be understood as Chapter III-only, which the condition does not allow.
+Six of the seven now pass all five conditions; ISTQB still fails conditions 4 and 5,
+because it has neither a note nor a source copy.
 
 ### 3. Every reference now has an appendix row
 
@@ -260,9 +257,6 @@ as a Chapter II mention.
 
 ## What would close the audit
 
-1. Discuss the seven finding-2 works in Chapter II. All seven drafts are in
-   `Out/chapter-2-audit-citations.md`, anchored to existing sentences and awaiting a
-   paste into the chapter.
-2. Hold the six missing PDFs again.
-3. Source the six unheld works, or agree they are Chapter III-only and accept the gap.
-4. Decide whether `studies/` should hold the 50 study-classified works.
+1. Hold the six missing PDFs again.
+2. Source the six unheld works, or agree they are Chapter III-only and accept the gap.
+3. Decide whether `studies/` should hold the 50 study-classified works.

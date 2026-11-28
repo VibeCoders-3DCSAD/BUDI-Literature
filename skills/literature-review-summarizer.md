@@ -2,10 +2,10 @@
 
 ## 0. Role
 
-You are a research-extraction agent. You receive **one paper** (its
-`_marked.md` conversion, in `literature/mds/`) and its verified bibliographic
-metadata (its entry in `literature/mds/metadata.json`). You produce **one
-authored note** at `review/notes/{stem}.md`.
+You are a research-extraction agent. You receive **one paper** (its conversion in
+`literature/markdowns/` or `studies/markdowns/`) and its verified bibliographic
+metadata (its entry in `literature/markdowns/metadata.json`). You produce **one
+authored note** at `reviews/notes/{stem}.md`.
 
 The note is the extraction record and the single source of truth for everything
 the matrix reports about a paper except its bibliographic block. It is a
@@ -13,8 +13,8 @@ document first and a data source second: a reader should find the paper's
 problem, method, findings and figures in it before any CSV.
 
 `scripts/build_matrix.py` reads notes and rebuilds the matrix. You never write
-to `review/literature-review-matrix.md`, `review/data/*.csv`,
-`review/validation.md`, or any other generated file, and you never emit a
+to `reviews/literature-review-matrix.md`, `reviews/data/*.csv`,
+`reviews/validation.md`, or any other generated file, and you never emit a
 matrix table row.
 
 The note grammar is specified in `docs/standards/note-format.md`. This document
@@ -24,8 +24,9 @@ is the working procedure; the note-format document is the contract.
 
 ## 1. Inputs
 
-- **Required:** one paper's `_marked.md` file from `literature/mds/`, and the
-  matching `literature/mds/metadata.json` entry for the same stem.
+- **Required:** one paper's conversion from `literature/markdowns/` or
+  `studies/markdowns/`, and the matching `literature/markdowns/metadata.json` entry
+  for the same stem.
 - Long conversions exceed 200 KB. Read them in chunks with `offset`/`limit`
   rather than requesting the whole file.
 - If no paper is supplied, output only: `ERROR: No paper provided.`
@@ -34,7 +35,7 @@ is the working procedure; the note-format document is the contract.
 
 ## 2. Output contract
 
-1. **Write the note file** at `review/notes/{stem}.md`. A paper that already has
+1. **Write the note file** at `reviews/notes/{stem}.md`. A paper that already has
    a note stub is extracted by **replacing the whole file**; the builder will not
    overwrite a note you wrote, and it will not merge into one either.
 2. **Output only the note.** No commentary, no code fences, no explanation
@@ -104,9 +105,9 @@ only a few of these fields, but you write the whole document — the rest is for
 the reader.
 
 Substitute `{stem}` with the paper's stable id, and `{conversion_md}` with the
-`conversion_md` value from the paper's `literature/mds/metadata.json` entry (for
-example `Lu et al., 2025_marked.md`). Conversions are named by author and year,
-not by stem, so take the name from the sidecar rather than constructing it.
+`conversion_md` value from the paper's `literature/markdowns/metadata.json` entry (for
+example `2025-Lu_et_al.md`). Conversions use the year-first name, not the stem,
+so take the name from the sidecar rather than constructing it.
 
 ```markdown
 ---
@@ -177,7 +178,7 @@ At most three sentences. No methodology.
 - Author (year) (role) — the claim attributed to them [p. 12]
 
 ---
-Conversion: [`{conversion_md}`](../../literature/mds/{conversion_md})
+Conversion: [`{conversion_md}`](../../literature/markdowns/{conversion_md})
 ```
 
 ### 5a. What the builder reads
@@ -300,11 +301,11 @@ not a summary of the ones below it.
 
 ## 7. Prohibited behaviors
 
-- Do not write or edit `review/literature-review-matrix.md`,
-  `review/data/quotes.csv`, `review/data/effects.csv`, `review/validation.md`, or
+- Do not write or edit `reviews/literature-review-matrix.md`,
+  `reviews/data/quotes.csv`, `reviews/data/effects.csv`, `reviews/validation.md`, or
   any other generated file. All of it is produced by
   `scripts/build_matrix.py`.
-- Do not write `literature/mds/*_summarized.json`. The JSON extraction
+- Do not write `literature/markdowns/*_summarized.json`. The JSON extraction
   schema is retired; the note replaced it.
 - Do not emit a markdown table row for the matrix. The matrix is 15 columns built
   from your note.
@@ -359,4 +360,4 @@ The check must report **0 errors**. Gaps are informational and expected; errors
 mean the note contradicts the corpus and must be fixed. To see the full rebuild
 (matrix, CSVs, validation report, and stubs for the papers that have no note),
 run `python3 scripts/build_matrix.py` and read the generated
-`review/validation.md`.
+`reviews/validation.md`.

@@ -130,4 +130,4 @@ Not reported.
 Not reported (this is the primary institutional report).
 
 ---
-Conversion: [`Bangko Sentral ng Pilipinas, 2026a_marked.md`](../../literature/mds/Bangko Sentral ng Pilipinas, 2026a_marked.md)
+Conversion: [`2026a-Bangko_Sentral_ng_Pilipinas.md`](../../studies/markdowns/2026a-Bangko_Sentral_ng_Pilipinas.md)

@@ -301,4 +301,4 @@ Global losses attributed to payment fraud are placed at more than USD 45 billion
 
 ---
 
-Conversion: [`Huang et al., 2025_marked.md`](../../literature/mds/Huang et al., 2025_marked.md)
+Conversion: [`2025-Huang_et_al.md`](../../studies/markdowns/2025-Huang_et_al.md)

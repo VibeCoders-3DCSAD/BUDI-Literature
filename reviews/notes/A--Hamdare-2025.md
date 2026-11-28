@@ -258,4 +258,4 @@ No train/test split, no cross-validation, no random seed, no hyperparameter tabl
 
 ---
 
-Conversion: [`Agrawal et al., 2025_marked.md`](../../literature/mds/Agrawal et al., 2025_marked.md)
+Conversion: [`2025-Agrawal_et_al.md`](../../studies/markdowns/2025-Agrawal_et_al.md)

@@ -1,0 +1,74 @@
+paper_id,first_author,year,designation,type,status,module_count,modules,has_doi,venue_verified,converted
+A--DSouza-2026,D'Souza,2026,algorithm,preprint,extracted,10,financial_planning; budgeting; pfm_apps_overview; pfm_apps_features; pfm_apps_problems; sarima; rule_based_classification; model_algorithm_integration; software_quality_evaluation; model_performance_evaluation,yes,yes,yes
+A--Peysakhovich-2026,Peysakhovich,2026,algorithm,preprint,extracted,3,interquartile_range; model_algorithm_integration; model_performance_evaluation,yes,yes,yes
+I--Cumaio-2026,Cumaio,2026,international,journal-article,extracted,3,financial_planning; savings_debt_management; income_expense_management,yes,yes,yes
+I--Samli-2026,Samli,2026,international,journal-article,extracted,3,financial_planning; budgeting; savings_debt_management,no,yes,yes
+I--Yadav-2026,Yadav,2026,international,journal-article,extracted,14,financial_planning; budgeting; savings_debt_management; income_expense_management; pfm_apps_overview; pfm_apps_features; pfm_apps_problems; pfm_apps_importance; rule_based_classification; linear_programming; model_algorithm_integration; data_collection; model_development; system_development,yes,yes,yes
+L--BangkoSentral-2026a,Bangko Sentral ng Pilipinas,2026,local,report,extracted,2,budgeting; savings_debt_management,no,yes,yes
+L--BangkoSentral-2026b,Bangko Sentral ng Pilipinas,2026,local,report,extracted,2,savings_debt_management; income_expense_management,no,yes,yes
+L--Francisco-2026,Francisco,2026,local,journal-article,extracted,4,financial_planning; budgeting; savings_debt_management; data_collection,no,yes,yes
+L--PSA-2026,Philippine Statistics Authority,2026,local,dataset,extracted,2,data_collection; model_development,no,yes,yes
+A--DeyArefin-2025,Dey,2025,algorithm,journal-article,extracted,9,financial_planning; budgeting; savings_debt_management; income_expense_management; rule_based_classification; data_collection; model_development; system_development; model_performance_evaluation,no,yes,yes
+A--Ghonaim-2025,Ghonaim,2025,algorithm,journal-article,extracted,12,budgeting; savings_debt_management; income_expense_management; pfm_apps_overview; pfm_apps_features; pfm_apps_problems; model_algorithm_integration; data_collection; model_development; system_development; software_quality_evaluation; model_performance_evaluation,no,yes,yes
+A--Gulbakyt-2025,Gulbakyt,2025,algorithm,journal-article,extracted,5,financial_planning; budgeting; linear_programming; data_collection; model_performance_evaluation,no,yes,yes
+A--Hamdare-2025,Agrawal,2025,algorithm,journal-article,extracted,5,income_expense_management; model_algorithm_integration; data_collection; model_development; model_performance_evaluation,no,yes,yes
+A--Huang-2025,Huang,2025,algorithm,journal-article,extracted,3,model_algorithm_integration; software_quality_evaluation; model_performance_evaluation,yes,yes,yes
+A--LopezLedezma-2025,Lopez-Ledezma,2025,algorithm,conference-paper,extracted,1,model_performance_evaluation,yes,yes,yes
+A--Lu-2025,Lu,2025,algorithm,journal-article,extracted,5,budgeting; sarima; linear_programming; model_algorithm_integration; model_performance_evaluation,yes,yes,yes
+A--Mostajabdaveh-2025,Mostajabdaveh,2025,algorithm,journal-article,extracted,1,linear_programming,yes,yes,yes
+A--Thakur-2025,Thakur,2025,algorithm,journal-article,extracted,9,budgeting; income_expense_management; pfm_apps_overview; pfm_apps_features; pfm_apps_problems; model_algorithm_integration; model_development; system_development; model_performance_evaluation,yes,yes,yes
+A--Zhong-2025,Zhong,2025,algorithm,conference-paper,extracted,4,rule_based_classification; model_algorithm_integration; model_development; model_performance_evaluation,yes,yes,yes
+I--Burgi-2025,Bürgi,2025,international,journal-article,extracted,1,model_performance_evaluation,yes,yes,yes
+I--Ganong-2025,Ganong,2025,international,working-paper,extracted,4,financial_planning; budgeting; savings_debt_management; income_expense_management,no,yes,yes
+I--Lim-2025,Lim,2025,international,journal-article,extracted,1,software_quality_evaluation,yes,yes,yes
+I--Lin-2025,Lin,2025,international,journal-article,extracted,1,interquartile_range,yes,yes,yes
+I--Yoganandham-2025,Yoganandham,2025,international,journal-article,extracted,4,financial_planning; budgeting; savings_debt_management; income_expense_management,no,yes,yes
+L--BangkoSentral-2025,Bangko Sentral ng Pilipinas,2025,local,report,extracted,4,financial_planning; savings_debt_management; income_expense_management; data_collection,no,yes,yes
+L--Claro-2025,Claro,2025,local,journal-article,extracted,1,savings_debt_management,no,yes,yes
+L--Esperanza-2025,Esperanza,2025,local,journal-article,extracted,4,financial_planning; budgeting; savings_debt_management; data_collection,no,yes,yes
+L--PSA-2025,Philippine Statistics Authority,2025,local,dataset,extracted,2,data_collection; model_development,no,yes,yes
+L--Santiago-2025,Santiago,2025,local,journal-article,extracted,8,budgeting; income_expense_management; model_algorithm_integration; development_methodology; data_collection; system_development; software_quality_evaluation; model_performance_evaluation,yes,yes,yes
+L--Vecina-2025,Vecina,2025,local,journal-article,extracted,8,financial_planning; budgeting; savings_debt_management; income_expense_management; pfm_apps_features; pfm_apps_problems; pfm_apps_importance; data_collection,no,yes,yes
+A--DeZarza-2024,de Zarza,2024,algorithm,journal-article,extracted,6,financial_planning; budgeting; savings_debt_management; income_expense_management; linear_programming; model_algorithm_integration,no,yes,yes
+A--GaudreaultBranco-2024,Gaudreault,2024,algorithm,journal-article,extracted,1,model_performance_evaluation,yes,yes,yes
+A--Guo-2024,Guo,2024,algorithm,journal-article,extracted,2,rule_based_classification; model_performance_evaluation,yes,yes,yes
+I--Ariningsih-2024,Ariningsih,2024,international,journal-article,extracted,1,software_quality_evaluation,yes,yes,yes
+I--Danahy-2024,Danahy,2024,international,journal-article,extracted,1,savings_debt_management,yes,yes,yes
+I--FederalReserve-2024,Board of Governors of the Federal Reserve System,2024,international,report,extracted,2,financial_planning; savings_debt_management,no,yes,yes
+I--Laaber-2024,Laaber,2024,international,preprint,extracted,1,rule_based_classification,yes,yes,yes
+I--Pradipta-2024,Pradipta,2024,international,journal-article,extracted,2,sarima; model_performance_evaluation,yes,yes,yes
+I--Simonse-2024,Simonse,2024,international,journal-article,extracted,2,savings_debt_management; income_expense_management,yes,yes,yes
+L--Bunyi-2024,Bunyi,2024,local,working-paper,extracted,5,financial_planning; savings_debt_management; rule_based_classification; data_collection; model_performance_evaluation,no,yes,yes
+L--Dasmarinas-2024,Dasmariñas,2024,local,journal-article,extracted,3,sarima; data_collection; model_performance_evaluation,yes,yes,yes
+L--FSCC-2024,Financial Stability Coordination Council,2024,local,report,extracted,2,savings_debt_management; income_expense_management,no,yes,yes
+L--LaspinasMurcia-2024,Laspinas,2024,local,journal-article,extracted,1,model_performance_evaluation,no,yes,yes
+A--Alenazi-2023,Alenazi,2023,algorithm,conference-paper,extracted,5,budgeting; income_expense_management; pfm_apps_overview; pfm_apps_features; pfm_apps_problems,yes,yes,yes
+A--Arumugam-2023,Arumugam,2023,algorithm,journal-article,extracted,2,sarima; model_performance_evaluation,yes,yes,yes
+A--Dobos-2023,Dobos,2023,algorithm,journal-article,extracted,2,interquartile_range; model_performance_evaluation,yes,yes,yes
+I--Bhutta-2023,Bhutta,2023,international,journal-article,extracted,2,financial_planning; savings_debt_management,yes,yes,yes
+I--Dastjerdy-2023,Dastjerdy,2023,international,journal-article,extracted,1,interquartile_range,yes,yes,yes
+I--Hamid-2023,Hamid,2023,international,journal-article,extracted,2,financial_planning; savings_debt_management,yes,yes,yes
+I--Hewamalage-2023,Hewamalage,2023,international,journal-article,extracted,2,sarima; model_performance_evaluation,yes,yes,yes
+I--ISO-2023,International Organization for Standardization,2023,international,other,extracted,1,software_quality_evaluation,no,yes,yes
+I--ISTQB-2023,International Software Testing Qualifications Board,2023,international,report,extracted,1,rule_based_classification,no,yes,yes
+I--Lianto-2023,Lianto,2023,international,journal-article,extracted,1,software_quality_evaluation,yes,yes,yes
+I--Machfud-2023,Machfud,2023,international,journal-article,extracted,2,budgeting; linear_programming,yes,yes,yes
+I--Sapiri-2023,Sapiri,2023,international,journal-article,extracted,2,financial_planning; savings_debt_management,no,yes,yes
+I--Sathe-2023,Sathe,2023,international,journal-article,extracted,1,development_methodology,yes,yes,yes
+I--Yeo-2023,Yeo,2023,international,journal-article,extracted,4,financial_planning; budgeting; savings_debt_management; income_expense_management,yes,yes,yes
+I--Adams-2022,Adams,2022,international,report,extracted,2,savings_debt_management; income_expense_management,no,yes,yes
+I--Arfani-2022,Arfani,2022,international,thesis,extracted,1,rule_based_classification,no,yes,yes
+I--HeZhou-2022,He,2022,international,journal-article,extracted,2,savings_debt_management; income_expense_management,yes,yes,yes
+I--Hnatkowska-2022,Hnatkowska,2022,international,conference-paper,extracted,1,rule_based_classification,yes,yes,yes
+I--Lewis-2018,Lewis,2018,international,journal-article,extracted,1,software_quality_evaluation,yes,yes,yes
+I--Box-2015,Box,2015,international,book,extracted,1,sarima,no,yes,yes
+I--Powers-2011,Powers,2011,international,journal-article,extracted,1,model_performance_evaluation,no,yes,yes
+I--Bangor-2008,Bangor,2008,international,journal-article,extracted,1,software_quality_evaluation,yes,yes,yes
+I--Hyndman-2007,Hyndman,2007,international,journal-article,extracted,1,sarima,no,yes,yes
+I--HyndmanKoehler-2006,Hyndman,2006,international,journal-article,extracted,1,model_performance_evaluation,yes,yes,yes
+I--Brooke-1996,Brooke,1996,international,book-chapter,extracted,1,software_quality_evaluation,no,yes,yes
+I--PesaranTimmermann-1992,Pesaran,1992,international,journal-article,extracted,1,model_performance_evaluation,yes,yes,yes
+A--Deaton-1985,Deaton,1985,algorithm,journal-article,extracted,2,data_collection; model_development,yes,yes,yes
+I--Tukey-1977,Tukey,1977,international,book,extracted,1,interquartile_range,no,yes,yes
+A--ChowLin-1971,Chow,1971,algorithm,journal-article,extracted,1,model_development,yes,yes,yes
+A--Denton-1971,Denton,1971,algorithm,journal-article,extracted,1,model_development,yes,yes,yes

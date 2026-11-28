@@ -228,4 +228,4 @@ Financial resilience is not guaranteed by financial inclusion: South Africa repo
 
 ---
 
-Conversion: [`Bunyi, 2024_marked.md`](../../literature/mds/Bunyi, 2024_marked.md)
+Conversion: [`2024-Bunyi.md`](../../studies/markdowns/2024-Bunyi.md)

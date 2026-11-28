@@ -232,4 +232,4 @@ Regional funds in Kazakhstan are distributed by maslikhats, the district represe
 
 ---
 
-Conversion: [`Gulbakyt, 2025_marked.md`](../../literature/mds/Gulbakyt, 2025_marked.md)
+Conversion: [`2025-Gulbakyt_et_al.md`](../../studies/markdowns/2025-Gulbakyt_et_al.md)

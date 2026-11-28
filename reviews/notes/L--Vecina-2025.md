@@ -176,4 +176,4 @@ Micro, small and medium enterprises in the Philippines face financing constraint
 
 ---
 
-Conversion: [`Encarnacion & Vecina, 2025_marked.md`](../../literature/mds/Encarnacion & Vecina, 2025_marked.md)
+Conversion: [`2025-Vecina_&_Encarnacion.md`](../../studies/markdowns/2025-Vecina_&_Encarnacion.md)

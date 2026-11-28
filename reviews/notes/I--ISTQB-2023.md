@@ -107,4 +107,4 @@ Not reported. The syllabus is a normative certification document: it allocates e
 
 ---
 
-Conversion: [`International Software Testing Qualifications Board, 2023_marked.md`](../../literature/markdowns/International Software Testing Qualifications Board, 2023_marked.md)
+Conversion: [`2023-International_Software_Testing_Qualifications_Board.md`](../../literature/markdowns/2023-International_Software_Testing_Qualifications_Board.md)

@@ -111,4 +111,4 @@ Point forecasts can be compared with the Diebold–Mariano framework, but direct
 
 ---
 
-Conversion: [Bürgi, 2025_marked.md](../../literature/mds/Bürgi, 2025_marked.md)
+Conversion: [`2025-Bürgi.md`](../../studies/markdowns/2025-Bürgi.md)

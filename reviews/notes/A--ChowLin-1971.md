@@ -112,4 +112,4 @@ Statistical agencies and researchers frequently observe a series quarterly but n
 
 ---
 
-Conversion: [`Chow & Lin, 1971_marked.md`](../../literature/markdowns/Chow & Lin, 1971_marked.md)
+Conversion: [`1971-Chow_&_Lin.md`](../../studies/markdowns/1971-Chow_&_Lin.md)

@@ -37,3 +37,7 @@ Not reported.
 ## Quotes
 
 Not reported.
+
+---
+
+Conversion: [`2022-Adams_et_al.md`](../../studies/markdowns/2022-Adams_et_al.md)

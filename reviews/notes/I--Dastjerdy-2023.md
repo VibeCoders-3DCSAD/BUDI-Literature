@@ -137,4 +137,4 @@ Geomechanical models and designs depend on laboratory data, and untreated extrem
 
 ---
 
-Conversion: [`Dastjerdy et al., 2023_marked.md`](../../literature/markdowns/Dastjerdy et al., 2023_marked.md)
+Conversion: [`2023-Dastjerdy_et_al.md`](../../literature/markdowns/2023-Dastjerdy_et_al.md)

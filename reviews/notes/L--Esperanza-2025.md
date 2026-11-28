@@ -319,4 +319,4 @@ The stated gap is behavioural and structural: existing fintech models, in the au
 
 ---
 
-Conversion: [`Esperanza et al., 2025_marked.md`](../../literature/mds/Esperanza et al., 2025_marked.md)
+Conversion: [`2025-Esperanza_et_al.md`](../../studies/markdowns/2025-Esperanza_et_al.md)

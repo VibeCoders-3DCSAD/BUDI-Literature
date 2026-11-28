@@ -105,7 +105,7 @@ def build(notes_dir: Path, out_dir: Path) -> tuple[int, int]:
     for r in literature:
         lit.append(f"| {r['work']} | {r['finding']} | {r['modules']} |")
     lit.append("")
-    (out_dir / "related-literature.md").write_text("\n".join(lit))
+    (out_dir / "related-literature.md").write_text("\n".join(lit), encoding="utf-8")
 
     stu = [
         "# Related Studies",
@@ -121,7 +121,7 @@ def build(notes_dir: Path, out_dir: Path) -> tuple[int, int]:
             f"| {r['work']} | {r['design']} | {r['sample']} | {r['finding']} | {r['gap']} | {r['modules']} |"
         )
     stu.append("")
-    (out_dir / "related-studies.md").write_text("\n".join(stu))
+    (out_dir / "related-studies.md").write_text("\n".join(stu), encoding="utf-8")
 
     lit_compact = [
         "# Related Literature Summary",
@@ -134,7 +134,7 @@ def build(notes_dir: Path, out_dir: Path) -> tuple[int, int]:
             f"| {r['work']} | {sentence_cell(note_finding(r['stem']), 180)} | {r['modules']} |"
         )
     lit_compact.append("")
-    (out_dir / "related-literature-compact.md").write_text("\n".join(lit_compact))
+    (out_dir / "related-literature-compact.md").write_text("\n".join(lit_compact), encoding="utf-8")
 
     stu_compact = [
         "# Related Studies Summary",
@@ -147,7 +147,7 @@ def build(notes_dir: Path, out_dir: Path) -> tuple[int, int]:
             f"| {r['work']} | {sentence_cell(r['finding'], 220)} | {cell(r['modules'], 400)} |"
         )
     stu_compact.append("")
-    (out_dir / "related-studies-compact.md").write_text("\n".join(stu_compact))
+    (out_dir / "related-studies-compact.md").write_text("\n".join(stu_compact), encoding="utf-8")
     return len(literature), len(studies)
 
 

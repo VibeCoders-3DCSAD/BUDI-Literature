@@ -119,4 +119,4 @@ Measured process data contain both random and gross errors, and reconciliation r
 
 ---
 
-Conversion: [Dobos et al., 2023_marked.md](../../literature/mds/Dobos et al., 2023_marked.md)
+Conversion: [`2023-Dobos_et_al.md`](../../studies/markdowns/2023-Dobos_et_al.md)

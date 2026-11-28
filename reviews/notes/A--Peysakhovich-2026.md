@@ -112,4 +112,4 @@ Risk systems rely on daily valuation outputs, and errors in them can stay hidden
 
 ---
 
-Conversion: [`Peysakhovich & Sieradzki, 2026_marked.md`](../../literature/mds/Peysakhovich & Sieradzki, 2026_marked.md)
+Conversion: [`2026-Peysakhovich_&_Sieradzki.md`](../../studies/markdowns/2026-Peysakhovich_&_Sieradzki.md)

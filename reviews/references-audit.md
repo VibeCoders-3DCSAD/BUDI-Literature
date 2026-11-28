@@ -24,7 +24,7 @@ discussed, tabulated, categorised, and held with a note.
 | 2 | Discussed in Chapter II at least once | Surname and year occur together in `Base/chapters/working-v3/chapter-2.md`, with institutional aliases (BSP, PSA, FSCC, ISO, ISTQB) handled explicitly. |
 | 3 | In the summary tables | A row in Table A.1 or A.2 of `Base/chapters/working-v3/appendices.md`. The generated table (`reviews/summary-tables/related-literature.md` or `related-studies.md`) is reported in its own matrix column, because a work with no extracted note cannot appear there. |
 | 4 | Categorised as related literature or related study | `review_stream` in the note frontmatter, cross-checked against placement under `literature/` or `studies/`. |
-| 5 | Source and notes in the repo | PDF in `literature/sources/` (named in `literature/markdowns/metadata.json`) and an authored note in `reviews/notes/` with `status: extracted`. |
+| 5 | Source and notes in the repo | PDF in the matching `literature/sources/` or `studies/sources/` (named in `literature/markdowns/metadata.json`) and an authored note in `reviews/notes/` with `status: extracted`. |
 
 ## Result by condition
 
@@ -203,10 +203,10 @@ studies). The two that remain have no note at all.
 | Lewis (1982) | No note and no source in the corpus; the archive.org copy is borrow-only |
 | Theil (1966) | No note and no source in the corpus; the archive.org copy is borrow-only |
 
-Placement is also unresolved at the directory level: `studies/sources/` and
-`studies/markdowns/` are empty, so all 73 held sources sit under `literature/`. The
-literature-or-study split currently exists only in `review_stream` and the two
-generated tables, not in the corpus layout.
+Placement is now resolved at the directory level: the 21 literature-classified
+works live in `literature/markdowns/` and `literature/sources/`, and the 52 studies
+live in `studies/markdowns/` and `studies/sources/`. The split mirrors
+`review_stream` and the two generated tables.
 
 ### 5. Four works lack a source or a note
 
@@ -265,4 +265,5 @@ as a Chapter II mention.
    challenge page and no Wayback snapshot exists, so this needs a manual download.
 2. Obtain Lewis (1982) and Theil (1966) through a library or a purchase, or agree that
    the SMAPE threshold and Theil's U2 stay unsourced in Chapter III and accept the gap.
-3. Decide whether `studies/` should hold the 52 study-classified works.
+3. ~~Decide whether `studies/` should hold the 52 study-classified works.~~ Done
+   2026-11-28: `studies/` holds the 52 study-classified works.

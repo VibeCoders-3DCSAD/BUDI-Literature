@@ -13,4 +13,4 @@ conversion_metadata:
 
 Metadata-only placeholder. The full text is paywalled and was not obtained. Do not
 use this file as a source for claims that require the article body. Bibliographic
-metadata is in `metadata.json`; the note is in `review/notes/I--Hnatkowska-2022.md`.
+metadata is in `metadata.json`; the note is in `reviews/notes/I--Hnatkowska-2022.md`.

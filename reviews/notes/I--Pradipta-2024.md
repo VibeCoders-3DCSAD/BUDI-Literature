@@ -110,4 +110,4 @@ The company studied holds ten fruit products and supplies hotels, and it cannot 
 
 ---
 
-Conversion: [Pradipta et al., 2024_marked.md](../../literature/mds/Pradipta et al., 2024_marked.md)
+Conversion: [`2024-Pradipta_et_al.md`](../../studies/markdowns/2024-Pradipta_et_al.md)

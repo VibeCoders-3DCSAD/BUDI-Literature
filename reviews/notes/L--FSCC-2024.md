@@ -170,4 +170,4 @@ Not reported.
 - Basel Committee on Banking Supervision (methodology) — Basel III and the countercyclical capital buffer framework [p. 55]
 
 ---
-Conversion: [`Financial Stability Coordination Council, 2024_marked.md`](../../literature/mds/Financial Stability Coordination Council, 2024_marked.md)
+Conversion: [`2024-Financial_Stability_Coordination_Council.md`](../../studies/markdowns/2024-Financial_Stability_Coordination_Council.md)

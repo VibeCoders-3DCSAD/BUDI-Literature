@@ -313,4 +313,4 @@ Procedure as printed:
 
 ---
 
-Conversion: [`Danahy et al., 2024_marked.md`](../../literature/mds/Danahy et al., 2024_marked.md)
+Conversion: [`2024-Danahy_et_al.md`](../../studies/markdowns/2024-Danahy_et_al.md)

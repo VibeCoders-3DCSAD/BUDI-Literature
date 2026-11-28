@@ -105,4 +105,4 @@ Forecasters are often judged on whether they call the direction of change, not o
 
 ---
 
-Conversion: [Pesaran & Timmermann, 1992_marked.md](../../literature/mds/Pesaran & Timmermann, 1992_marked.md)
+Conversion: [`1992-Pesaran_&_Timmermann.md`](../../literature/markdowns/1992-Pesaran_&_Timmermann.md)

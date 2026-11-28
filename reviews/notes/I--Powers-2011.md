@@ -137,4 +137,4 @@ Powers argues that Recall, Precision and F-measure are a poorly motivated way to
 
 ---
 
-Conversion: [`Powers, 2011_marked.md`](../../literature/markdowns/Powers, 2011_marked.md)
+Conversion: [`2011-Powers.md`](../../studies/markdowns/2011-Powers.md)

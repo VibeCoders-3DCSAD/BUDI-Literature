@@ -218,4 +218,4 @@ The authors argue that most existing budgeting applications lack Arabic-language
 
 ---
 
-Conversion: [`Ghonaim & El-Sharawy, 2025_marked.md`](../../literature/mds/Ghonaim & El-Sharawy, 2025_marked.md)
+Conversion: [`2025-Ghonaim_&_El-Sharawy.md`](../../studies/markdowns/2025-Ghonaim_&_El-Sharawy.md)

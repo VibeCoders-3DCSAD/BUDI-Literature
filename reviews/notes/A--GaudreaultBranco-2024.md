@@ -119,4 +119,4 @@ Imbalanced classification is common and the minority class usually matters most 
 
 ---
 
-Conversion: [`Gaudreault & Branco, 2024_marked.md`](../../literature/markdowns/Gaudreault & Branco, 2024_marked.md)
+Conversion: [`2024-Gaudreault_&_Branco.md`](../../studies/markdowns/2024-Gaudreault_&_Branco.md)

@@ -195,4 +195,4 @@ The paper develops two optimization models. The individual financial recommendat
 
 ---
 
-Conversion: [`De Zarzà et al., 2023_marked.md`](../../literature/mds/De Zarzà et al., 2023_marked.md)
+Conversion: [`2024-de_Zarza_et_al.md`](../../studies/markdowns/2024-de_Zarza_et_al.md)

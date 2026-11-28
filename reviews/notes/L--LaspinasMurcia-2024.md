@@ -207,4 +207,4 @@ Conventional econometric models depend on linear associations and a limited fact
 
 ---
 
-Conversion: [`Laspiñas & Murcia, 2024_marked.md`](../../literature/mds/Laspiñas & Murcia, 2024_marked.md)
+Conversion: [`2024-Laspinas_&_Murcia.md`](../../studies/markdowns/2024-Laspinas_&_Murcia.md)

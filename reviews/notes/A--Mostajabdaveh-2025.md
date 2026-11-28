@@ -121,4 +121,4 @@ Pre-positioned relief supplies rarely cover all demand after a major earthquake,
 
 ---
 
-Conversion: [`Mostajabdaveh et al., 2025_marked.md`](../../literature/mds/Mostajabdaveh et al., 2025_marked.md)
+Conversion: [`2025-Mostajabdaveh_et_al.md`](../../studies/markdowns/2025-Mostajabdaveh_et_al.md)

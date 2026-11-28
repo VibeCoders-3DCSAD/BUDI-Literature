@@ -345,4 +345,4 @@ The report is a monitoring document rather than a hypothesis-testing study: it e
 
 ---
 
-Conversion: [`Bangko Sentral ng Pilipinas, 2026b_marked.md`](../../literature/mds/Bangko Sentral ng Pilipinas, 2026b_marked.md)
+Conversion: [`2026b-Bangko_Sentral_ng_Pilipinas.md`](../../studies/markdowns/2026b-Bangko_Sentral_ng_Pilipinas.md)

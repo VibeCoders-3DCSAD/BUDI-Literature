@@ -113,4 +113,4 @@ Two sources of a series disagree at different frequencies: a survey of large est
 
 ---
 
-Conversion: [`Denton, 1971_marked.md`](../../literature/markdowns/Denton, 1971_marked.md)
+Conversion: [`1971-Denton.md`](../../studies/markdowns/1971-Denton.md)

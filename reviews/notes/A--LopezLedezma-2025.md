@@ -113,4 +113,4 @@ Fraud, intrusion and anomaly detection are binary classification problems in whi
 
 ---
 
-Conversion: [`Lopez-Ledezma & Velarde, 2025_marked.md`](../../literature/mds/Lopez-Ledezma & Velarde, 2025_marked.md)
+Conversion: [`2025-Lopez-Ledezma_&_Velarde.md`](../../studies/markdowns/2025-Lopez-Ledezma_&_Velarde.md)

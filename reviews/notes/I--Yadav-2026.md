@@ -205,4 +205,4 @@ Locator: The paper describes these as design intentions of a system that was nev
 
 ---
 
-Conversion: [`Yadav et al, 2026_marked.md`](../../literature/mds/Yadav et al, 2026_marked.md)
+Conversion: [`2026-Yadav_et_al.md`](../../literature/markdowns/2026-Yadav_et_al.md)

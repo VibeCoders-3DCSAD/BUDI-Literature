@@ -149,4 +149,4 @@ Low purchasing power limits both the quantity and the variety of food a househol
 
 ---
 
-Conversion: [`Machfud & Martianto, 2023_marked.md`](../../literature/mds/Machfud & Martianto, 2023_marked.md)
+Conversion: [`2023-Machfud_&_Martianto.md`](../../studies/markdowns/2023-Machfud_&_Martianto.md)

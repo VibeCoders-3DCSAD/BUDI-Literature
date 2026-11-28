@@ -153,4 +153,4 @@ The paper prints no outcome statistics: no frequency, percentage, mean, standard
 
 ---
 
-Conversion: [`Francisco et al., 2026_marked.md`](../../literature/mds/Francisco et al., 2026_marked.md)
+Conversion: [`2026-Francisco_et_al.md`](../../studies/markdowns/2026-Francisco_et_al.md)

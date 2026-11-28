@@ -231,4 +231,4 @@ Most individuals on fixed incomes need to keep expenditures within budget, yet e
 
 ---
 
-Conversion: [`Thakur, 2025_marked.md`](../../literature/mds/Thakur, 2025_marked.md)
+Conversion: [`2025-Thakur_&_Jadhav.md`](../../studies/markdowns/2025-Thakur_&_Jadhav.md)

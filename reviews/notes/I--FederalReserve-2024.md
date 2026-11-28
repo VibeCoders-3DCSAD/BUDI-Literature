@@ -146,4 +146,4 @@ Not reported (survey reporting, no model equations).
 Not reported (this is the primary institutional report).
 
 ---
-Conversion: [`Federal Reserve, 2024_marked.md`](../../literature/mds/Federal Reserve, 2024_marked.md)
+Conversion: [`2024-Board_of_Governors_of_the_Federal_Reserve_System.md`](../../studies/markdowns/2024-Board_of_Governors_of_the_Federal_Reserve_System.md)

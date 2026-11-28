@@ -45,7 +45,6 @@ from pathlib import Path
 
 from common import (
     DEFAULT_CONFIG,
-    DEFAULT_CORPUS,
     DEFAULT_METADATA,
     DEFAULT_NOTES,
     DEFAULT_REVIEW,
@@ -464,7 +463,7 @@ def validate(rows: list[dict], f: Findings, taxonomy: dict) -> dict:
     # --- corpus resolvability --------------------------------------------
     unmarked = [r["paper_id"] for r in rows if not r["_marked"]]
     for stem in unmarked:
-        f.error(f"`{stem}` is in the matrix but has no `_marked.md` in the corpus.")
+        f.error(f"`{stem}` is in the matrix but has no conversion in the corpus.")
     stats["unmarked"] = len(unmarked)
 
     # --- duplicates ------------------------------------------------------
@@ -803,8 +802,9 @@ def render_note_stub(row: dict) -> str:
 
 
 def _stub_conversion_footer(meta: dict, stem: str) -> str:
-    conversion = meta.get("conversion_md") or f"{stem}_marked.md"
-    return f"Conversion: [`{conversion}`](../../literature/markdowns/{conversion})"
+    conversion = meta.get("conversion_md") or f"{stem}.md"
+    path = meta.get("conversion_md_path") or f"literature/markdowns/{conversion}"
+    return f"Conversion: [`{conversion}`](../../{path})"
 
 
 def render_validation(rows: list[dict], f: Findings, stats: dict, generated: str) -> str:
@@ -858,7 +858,11 @@ def load_yaml(path: str | Path) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Build the generated literature review matrix.")
-    ap.add_argument("--corpus", default=str(DEFAULT_CORPUS))
+    ap.add_argument(
+        "--corpus",
+        default=None,
+        help="One corpus directory; omit to scan literature/markdowns and studies/markdowns.",
+    )
     ap.add_argument("--metadata", default=str(DEFAULT_METADATA))
     ap.add_argument("--config", default=str(DEFAULT_CONFIG))
     ap.add_argument("--out", default=str(DEFAULT_REVIEW / "literature-review-matrix.md"))

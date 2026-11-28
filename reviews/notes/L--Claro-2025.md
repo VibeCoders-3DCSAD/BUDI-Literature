@@ -139,4 +139,4 @@ Filipino households face inadequate savings — only 30% hold sufficient savings
 
 ---
 
-Conversion: [`Claro & Noval, 2025_marked.md`](../../literature/mds/Claro & Noval, 2025_marked.md)
+Conversion: [`2025-Claro_&_Noval.md`](../../studies/markdowns/2025-Claro_&_Noval.md)

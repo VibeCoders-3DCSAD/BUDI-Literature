@@ -226,4 +226,4 @@ Rising household indebtedness, wider access to credit and increasingly complex f
 
 ---
 
-Conversion: [`Samli et al., 2026_marked.md`](../../literature/mds/Samli et al., 2026_marked.md)
+Conversion: [`2026-Samli_et_al.md`](../../studies/markdowns/2026-Samli_et_al.md)

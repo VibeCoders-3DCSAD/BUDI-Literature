@@ -217,4 +217,4 @@ Procedure as printed:
 - World Bank (2019) (context) — reports high unaffordability among low- and middle-income Malaysian households and low savings. [p. 480]
 
 ---
-Conversion: [`Hamid et al., 2023_marked.md`](../../literature/mds/Hamid et al., 2023_marked.md)
+Conversion: [`2023-Hamid_et_al.md`](../../studies/markdowns/2023-Hamid_et_al.md)

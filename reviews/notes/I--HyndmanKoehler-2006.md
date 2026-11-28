@@ -108,4 +108,4 @@ Practitioners compare forecasting methods across series measured in different un
 
 ---
 
-Conversion: [Hyndman & Koehler, 2006_marked.md](../../literature/mds/Hyndman & Koehler, 2006_marked.md)
+Conversion: [`2006-Hyndman_&_Koehler.md`](../../literature/markdowns/2006-Hyndman_&_Koehler.md)

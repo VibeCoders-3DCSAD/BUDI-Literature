@@ -141,3 +141,5 @@ Business rules are usually written in free-form natural language by experts who 
 - Evans, Domain-Driven Design (method) — the ubiquitous-language idea behind the synonym and verb glossaries [Section 4.C, p. 947]
 
 ---
+
+Conversion: [`2022-Hnatkowska_et_al.md`](../../studies/markdowns/2022-Hnatkowska_et_al.md)

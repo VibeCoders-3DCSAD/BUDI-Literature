@@ -118,4 +118,4 @@ Professional planners recommend an emergency fund of three to six months of expe
 
 ---
 
-Conversion: [`Bhutta et al., 2023_marked.md`](../../literature/mds/Bhutta et al., 2023_marked.md)
+Conversion: [`2023-Bhutta_et_al.md`](../../studies/markdowns/2023-Bhutta_et_al.md)

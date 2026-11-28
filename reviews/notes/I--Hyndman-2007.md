@@ -74,4 +74,4 @@ Not reported.
 
 ---
 
-Conversion: [Hyndman & Kostenko, 2007_marked.md](../../literature/mds/Hyndman & Kostenko, 2007_marked.md)
+Conversion: [`2007-Hyndman_&_Kostenko.md`](../../literature/markdowns/2007-Hyndman_&_Kostenko.md)

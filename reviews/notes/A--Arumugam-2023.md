@@ -113,4 +113,4 @@ The paper uses Theil's U and the augmented Dickey–Fuller test without citing t
 
 ---
 
-Conversion: [Arumugam & Natarajan, 2023_marked.md](../../literature/mds/Arumugam & Natarajan, 2023_marked.md)
+Conversion: [`2023-Arumugam_&_Natarajan.md`](../../studies/markdowns/2023-Arumugam_&_Natarajan.md)

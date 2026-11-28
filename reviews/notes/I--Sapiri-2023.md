@@ -215,4 +215,4 @@ Young investors have come to dominate the Indonesian capital market, with invest
 
 ---
 
-Conversion: [`Awaluddin, 2023_marked.md`](../../literature/mds/Awaluddin, 2023_marked.md)
+Conversion: [`2023-Sapiri_&_Awaluddin.md`](../../studies/markdowns/2023-Sapiri_&_Awaluddin.md)

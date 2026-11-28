@@ -20,12 +20,15 @@ from pathlib import Path
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-# Conversions live flat in `literature/markdowns/`, named by their
-# bibliographically correct author and year (`{Author, Year}_marked.md`). The
-# stem -> conversion mapping is not derivable from the filename alone, so it is
-# read from the sidecar `metadata.json` in the same directory (see
-# `corpus_paths`).
-DEFAULT_CORPUS = REPO_ROOT / "literature" / "markdowns"
+# Conversions live flat in `literature/markdowns/` and `studies/markdowns/`,
+# split by `review_stream` and named year-first (`YYYY-Author[_&_Author2].md`).
+# The stem -> conversion mapping is not derivable from the filename alone, so it
+# is read from the sidecar `metadata.json` (see `corpus_paths`).
+DEFAULT_CORPORA = (
+    REPO_ROOT / "literature" / "markdowns",
+    REPO_ROOT / "studies" / "markdowns",
+)
+DEFAULT_CORPUS = DEFAULT_CORPORA[0]
 DEFAULT_METADATA = DEFAULT_CORPUS / "metadata.json"
 DEFAULT_REVIEW = REPO_ROOT / "reviews"
 DEFAULT_NOTES = DEFAULT_REVIEW / "notes"
@@ -63,30 +66,32 @@ def load_metadata(corpus_dir: str | Path | None = None) -> dict:
 def corpus_paths(
     corpus_dir: str | Path | None = None, notes_dir: str | Path | None = None
 ) -> list[tuple[str, Path, Path | None]]:
-    """Return [(stem, marked_md_path, note_path|None)] sorted by stem.
+    """Return [(stem, conversion_path, note_path|None)] sorted by stem.
 
-    Notes live outside the corpus, in `reviews/notes/`, so a paper is the union of
-    its conversion and its note. A conversion with no note is an unextracted
-    paper, not a broken corpus.
+    Scans both collections unless `corpus_dir` names one. Notes live outside the
+    corpus, in `reviews/notes/`, so a paper is the union of its conversion and its
+    note. A conversion with no note is an unextracted paper, not a broken corpus.
 
-    Conversions are named by author and year, not by stem, so each filename is
-    mapped back to its stem through the sidecar's `conversion_md` field. An
-    unrecognized conversion (one the sidecar does not list) falls back to its
-    filename stem; it will not match a note or a metadata entry and is ignored
-    by the builder, which is the desired treatment for a stray conversion.
+    Conversions use the year-first name, not the stem, so each filename is mapped
+    back to its stem through the sidecar's `conversion_md` field. An unrecognized
+    conversion (one the sidecar does not list) falls back to its filename stem; it
+    will not match a note or a metadata entry and is ignored by the builder, which
+    is the desired treatment for a stray conversion.
     """
-    root = Path(corpus_dir) if corpus_dir else DEFAULT_CORPUS
+    roots = [Path(corpus_dir)] if corpus_dir else list(DEFAULT_CORPORA)
     note_root = Path(notes_dir) if notes_dir else DEFAULT_NOTES
+    meta_root = roots[0] if (roots[0] / "metadata.json").exists() else None
     stem_by_conversion = {
         entry["conversion_md"]: stem
-        for stem, entry in load_metadata(root).items()
+        for stem, entry in load_metadata(meta_root).items()
         if entry.get("conversion_md")
     }
     papers = []
-    for md in sorted(root.glob("*_marked.md")):
-        stem = stem_by_conversion.get(md.name, md.name[: -len("_marked.md")])
-        note_path = resolve_note(stem, note_root)
-        papers.append((stem, md, note_path))
+    for root in roots:
+        for md in sorted(root.glob("*.md")):
+            stem = stem_by_conversion.get(md.name, md.stem)
+            note_path = resolve_note(stem, note_root)
+            papers.append((stem, md, note_path))
     return papers
 
 

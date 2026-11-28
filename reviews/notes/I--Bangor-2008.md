@@ -149,3 +149,5 @@ The SUS gives practitioners a single number, but not a way to say what the numbe
 - ISO (1998) (method) — the guidance that a usability judgment should combine the score with success and failure evidence [Section 5.1, p. 591]
 
 ---
+
+Conversion: [`2008-Bangor_et_al.md`](../../literature/markdowns/2008-Bangor_et_al.md)

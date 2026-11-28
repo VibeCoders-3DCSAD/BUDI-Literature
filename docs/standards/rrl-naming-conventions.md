@@ -6,11 +6,11 @@ differently:
 | Artefact | Name | Lives in |
 |----------|------|----------|
 | stem (stable id) | `{Prefix}--{AuthorLastName}-{Year}{LetterSuffix}` | `paper_id`; the note filename |
-| PDF | first author and year, e.g. `Bunyi, 2024.pdf` | `literature/pdfs/` (fetched, gitignored) |
-| conversion | the PDF name plus `_marked.md` | `literature/mds/` |
+| PDF | first author and year, e.g. `Bunyi, 2024.pdf` | `literature/sources/` or `studies/sources/` (committed through Git LFS) |
+| conversion | year-first, e.g. `2024-Bunyi.md` | `literature/markdowns/` or `studies/markdowns/` |
 
 The stem is **not** derivable from the PDF or conversion filename. The binding
-between a stem and its files is recorded in `literature/mds/metadata.json`
+between a stem and its files is recorded in `literature/markdowns/metadata.json`
 (`source_pdf`, `source_pdf_path`, `conversion_md`); resolve a stem through that
 sidecar, never by guessing a filename.
 
@@ -48,33 +48,36 @@ paper's year (the builder checks this against the sidecar).
 
 ## PDFs
 
-Fetched into `literature/pdfs/` (gitignored), flat. A PDF is named for its first
-author and year, which keeps it recognisable without the sidecar:
+Fetched into `literature/sources/` or `studies/sources/`, flat, and committed
+through Git LFS. A PDF is named for its first author and year, which keeps it
+recognisable without the sidecar:
 
 - one author: `Bunyi, 2024.pdf`
 - two authors: `Claro & Noval, 2025.pdf`
 - three or more: `DSouza et al., 2026.pdf`
 - corporate author: `Bangko Sentral ng Pilipinas, 2026a.pdf`
 
-Fresh downloads land in `bucket/` at the repo root and are triaged into
-`literature/pdfs/` (see `docs/standards/rrl-workflow.md`).
+Fresh downloads land in `bucket/` at the repo root and are triaged into the
+matching collection's `sources/` (see `docs/standards/rrl-workflow.md`).
 
 ## Conversions
 
 `scripts/prepare_pdf.py` converts a PDF to `{pdf-name}_marked.md` with a
-frontmatter block recording the source PDF's SHA-256 and page count. Conversions
-live flat in `literature/mds/`, and their names are recorded per stem in the
-sidecar. Do not rename a conversion without updating `metadata.json`.
+frontmatter block recording the source PDF's SHA-256 and page count. Rename it to
+the year-first form (`{Year}{Suffix}-{Author1}[_{&_}{Author2}][_et_al].md`) and
+place it flat in `literature/markdowns/` or `studies/markdowns/` by
+`review_stream`. Its name is recorded per stem in the sidecar. Do not rename a
+conversion without updating `metadata.json`.
 
 ## Authored Extraction Note Naming
 
-A note takes the stem as its filename, in `review/notes/`:
+A note takes the stem as its filename, in `reviews/notes/`:
 
 ```
-review/notes/{stem}.md
+reviews/notes/{stem}.md
 ```
 
-Example: `review/notes/A--Lu-2025.md`. Calling scripts locate a note from the
+Example: `reviews/notes/A--Lu-2025.md`. Calling scripts locate a note from the
 stem, so it is the note — not the conversion — that carries the stable id.
 
 The note grammar is specified in `docs/standards/note-format.md`.

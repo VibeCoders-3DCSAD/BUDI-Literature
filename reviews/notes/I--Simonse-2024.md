@@ -254,4 +254,4 @@ Procedure as printed:
 - Lusardi and Mitchell (2014); Dare et al. (2021) (context) — financial literacy, attitudes, and self-efficacy as factors the paper did not include [p. 9]
 
 ---
-Conversion: [`Simonse et al., 2024_marked.md`](../../literature/mds/Simonse et al., 2024_marked.md)
+Conversion: [`2024-Simonse_et_al.md`](../../studies/markdowns/2024-Simonse_et_al.md)

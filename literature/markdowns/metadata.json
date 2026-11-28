@@ -20,9 +20,9 @@
       "publisher": "British Computer Society",
       "note": "Lancaster University. Twelve-page conference paper; the proceedings paginate from 1.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Alenazi & Sas, 2023.pdf",
-      "conversion_md": "Alenazi & Sas, 2023_marked.md",
-      "conversion_md_path": "literature/mds/Alenazi & Sas, 2023_marked.md"
+      "source_pdf_path": "studies/sources/Alenazi & Sas, 2023.pdf",
+      "conversion_md": "2023-Alenazi_&_Sas.md",
+      "conversion_md_path": "studies/markdowns/2023-Alenazi_&_Sas.md"
     },
     "A--Arumugam-2023": {
       "stem": "A--Arumugam-2023",
@@ -46,9 +46,9 @@
       "publication_type": "journal article",
       "note": "Open access. Compares ARIMA and SARIMA on six time series with MSE, RMSE, MAPE and Theil's U; the paper the Chapter 3 requirement of beating the naive forecast by Theil's U2 rests on.",
       "metadata_source": "verified from PDF page 1 on 2026-11-18",
-      "source_pdf_path": "literature/pdfs/Arumugam & Natarajan, 2023.pdf",
-      "conversion_md": "Arumugam & Natarajan, 2023_marked.md",
-      "conversion_md_path": "literature/mds/Arumugam & Natarajan, 2023_marked.md"
+      "source_pdf_path": "studies/sources/Arumugam & Natarajan, 2023.pdf",
+      "conversion_md": "2023-Arumugam_&_Natarajan.md",
+      "conversion_md_path": "studies/markdowns/2023-Arumugam_&_Natarajan.md"
     },
     "A--DSouza-2026": {
       "stem": "A--DSouza-2026",
@@ -70,9 +70,9 @@
       "note": "Four authors, complete. SSRN preprint posted 17 March 2026; DOI 10.2139/ssrn.6351098. Previously recorded the affiliation as the venue; resolved 2026-10-31.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
       "venue_unverified": false,
-      "source_pdf_path": "literature/pdfs/DSouza et al., 2026.pdf",
-      "conversion_md": "DSouza et al., 2026_marked.md",
-      "conversion_md_path": "literature/mds/DSouza et al., 2026_marked.md",
+      "source_pdf_path": "literature/sources/DSouza et al., 2026.pdf",
+      "conversion_md": "2026-D'Souza_et_al.md",
+      "conversion_md_path": "literature/markdowns/2026-D'Souza_et_al.md",
       "publication_type": "preprint",
       "doi": "10.2139/ssrn.6351098",
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6351098"
@@ -96,9 +96,9 @@
       "venue": "AI, 5, 91-114",
       "note": "Year 2024 confirmed from page 1 running head \"Recommendations. AI 2024, 5, 91-114\". The source PDF filename says 2023 and is wrong. Accents restored on de Zarzà / de Curtò from the page 1 byline.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/De Zarzà et al., 2023.pdf",
-      "conversion_md": "De Zarzà et al., 2023_marked.md",
-      "conversion_md_path": "literature/mds/De Zarzà et al., 2023_marked.md",
+      "source_pdf_path": "studies/sources/De Zarzà et al., 2023.pdf",
+      "conversion_md": "2024-de_Zarza_et_al.md",
+      "conversion_md_path": "studies/markdowns/2024-de_Zarza_et_al.md",
       "publication_type": "journal-article"
     },
     "A--DeyArefin-2025": {
@@ -120,9 +120,9 @@
       "issue": "47s",
       "note": "New entry. Converted 2026-09-29 from 'Dey & Arefin, 2025.pdf', which was staged in literature/papers/ but had no conversion; the Chapter 2 evidence map had recorded Dey and Arefin (2025) as absent from the corpus. e-ISSN 2468-4376. No DOI printed. Received 30 Dec 2024, accepted 25 Feb 2025.",
       "metadata_source": "verified from PDF page 1 on 2026-09-29",
-      "source_pdf_path": "literature/pdfs/Dey & Arefin, 2025.pdf",
-      "conversion_md": "Dey & Arefin, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Dey & Arefin, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Dey & Arefin, 2025.pdf",
+      "conversion_md": "2025-Dey_&_Arefin.md",
+      "conversion_md_path": "studies/markdowns/2025-Dey_&_Arefin.md"
     },
     "A--Dobos-2023": {
       "stem": "A--Dobos-2023",
@@ -150,9 +150,9 @@
       "publication_type": "journal article",
       "note": "Open access under CC BY. Benchmarks statistical and machine-learning anomaly detectors, including interquartile-range-style statistical baselines, on gross error detection; supplies the comparison the IQR method is placed against.",
       "metadata_source": "verified from PDF page 1 on 2026-11-18",
-      "source_pdf_path": "literature/pdfs/Dobos et al., 2023.pdf",
-      "conversion_md": "Dobos et al., 2023_marked.md",
-      "conversion_md_path": "literature/mds/Dobos et al., 2023_marked.md"
+      "source_pdf_path": "studies/sources/Dobos et al., 2023.pdf",
+      "conversion_md": "2023-Dobos_et_al.md",
+      "conversion_md_path": "studies/markdowns/2023-Dobos_et_al.md"
     },
     "A--Ghonaim-2025": {
       "stem": "A--Ghonaim-2025",
@@ -171,9 +171,9 @@
       "venue": "International Journal of Theoretical and Applied Research (IJTAR), 4(2), 840-852",
       "note": "Verified from page 1 on 2026-09-27. No DOI present on page 1. Top mobile_design scorer (0.41); added to close a verified-source gap.",
       "metadata_source": "verified from PDF page 1 on 2026-09-27",
-      "source_pdf_path": "literature/pdfs/Ghonaim & El-Sharawy, 2025.pdf",
-      "conversion_md": "Ghonaim & El-Sharawy, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Ghonaim & El-Sharawy, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Ghonaim & El-Sharawy, 2025.pdf",
+      "conversion_md": "2025-Ghonaim_&_El-Sharawy.md",
+      "conversion_md_path": "studies/markdowns/2025-Ghonaim_&_El-Sharawy.md"
     },
     "A--Gulbakyt-2025": {
       "stem": "A--Gulbakyt-2025",
@@ -193,9 +193,9 @@
       "year": "2025",
       "venue": "Journal of Applied Data Sciences, 6(4), 3075-3088",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Gulbakyt, 2025.pdf",
-      "conversion_md": "Gulbakyt, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Gulbakyt, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Gulbakyt, 2025.pdf",
+      "conversion_md": "2025-Gulbakyt_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Gulbakyt_et_al.md"
     },
     "A--Guo-2024": {
       "stem": "A--Guo-2024",
@@ -220,9 +220,9 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-08",
       "venue_unverified": false,
       "publication_type": "journal article",
-      "source_pdf_path": "literature/pdfs/Guo et al., 2024.pdf",
-      "conversion_md": "Guo et al., 2024_marked.md",
-      "conversion_md_path": "literature/mds/Guo et al., 2024_marked.md"
+      "source_pdf_path": "studies/sources/Guo et al., 2024.pdf",
+      "conversion_md": "2024-Guo_et_al.md",
+      "conversion_md_path": "studies/markdowns/2024-Guo_et_al.md"
     },
     "A--Hamdare-2025": {
       "stem": "A--Hamdare-2025",
@@ -242,9 +242,9 @@
       "venue": "International Journal of Computational Intelligence Systems, 18, 165",
       "note": "Corrected from the earlier Hamdare-first record: the source PDF and marked Markdown list Renuka Agrawal first, Aryan Khanna second, and Safa Hamdare third. The internal stem remains A--Hamdare-2025 so existing review data and citations stay linkable. Source PDF restored to literature/sources on 2026-11-24 from the archived copy; its SHA-256 matches the conversion frontmatter.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "bucket/Agrawal et al., 2025.pdf",
-      "conversion_md": "Agrawal et al., 2025_marked.md",
-      "conversion_md_path": "literature/mds/Agrawal et al., 2025_marked.md",
+      "source_pdf_path": "studies/sources/Agrawal et al., 2025.pdf",
+      "conversion_md": "2025-Agrawal_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Agrawal_et_al.md",
       "publication_type": "journal-article"
     },
     "A--Huang-2025": {
@@ -270,9 +270,9 @@
       "doi": "10.4018/JGIM.395852",
       "note": "Six authors set in a two-column masthead; the first text extraction showed only the left column and wrongly suggested a sole author. Received 2025-09-07, accepted 2025-12-01.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Huang et al., 2025.pdf",
-      "conversion_md": "Huang et al., 2025_marked.md",
-      "conversion_md_path": "literature/mds/Huang et al., 2025_marked.md"
+      "source_pdf_path": "studies/sources/Huang et al., 2025.pdf",
+      "conversion_md": "2025-Huang_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Huang_et_al.md"
     },
     "A--Lu-2025": {
       "stem": "A--Lu-2025",
@@ -292,9 +292,9 @@
       "venue": "Journal of Technology Informatics and Engineering, 4(3), 493-520",
       "doi": "10.51903/jtie.v4i3.466",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Lu et al., 2025.pdf",
-      "conversion_md": "Lu et al., 2025_marked.md",
-      "conversion_md_path": "literature/mds/Lu et al., 2025_marked.md"
+      "source_pdf_path": "studies/sources/Lu et al., 2025.pdf",
+      "conversion_md": "2025-Lu_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Lu_et_al.md"
     },
     "A--Thakur-2025": {
       "stem": "A--Thakur-2025",
@@ -314,9 +314,9 @@
       "doi": "10.14744/sigma.2025.00119",
       "note": "Verified from page 1 on 2026-09-27. Second mobile_design paper added to reach the 5-source quota.",
       "metadata_source": "verified from PDF page 1 on 2026-09-27",
-      "source_pdf_path": "literature/pdfs/Thakur, 2025.pdf",
-      "conversion_md": "Thakur, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Thakur, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Thakur, 2025.pdf",
+      "conversion_md": "2025-Thakur_&_Jadhav.md",
+      "conversion_md_path": "studies/markdowns/2025-Thakur_&_Jadhav.md"
     },
     "A--Zhong-2025": {
       "stem": "A--Zhong-2025",
@@ -335,9 +335,9 @@
       "doi": "10.1145/3776759.3776850",
       "note": "Conference paper, Beijing, 19-21 Sept 2025. Previously recorded as an unpublished University of Chicago manuscript.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Zhong, 2025.pdf",
-      "conversion_md": "Zhong, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Zhong, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Zhong, 2025.pdf",
+      "conversion_md": "2025-Zhong.md",
+      "conversion_md_path": "studies/markdowns/2025-Zhong.md"
     },
     "I--Cumaio-2026": {
       "stem": "I--Cumaio-2026",
@@ -361,9 +361,9 @@
       "doi": "10.3390/jrfm19060425",
       "note": "MDPI. The venue had been the literal string 'Review', which is a document-type label at the top of the manuscript, not a journal name.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Cumaio et al., 2026.pdf",
-      "conversion_md": "Cumaio et al., 2026_marked.md",
-      "conversion_md_path": "literature/mds/Cumaio et al., 2026_marked.md"
+      "source_pdf_path": "studies/sources/Cumaio et al., 2026.pdf",
+      "conversion_md": "2026-Cumaio_et_al.md",
+      "conversion_md_path": "studies/markdowns/2026-Cumaio_et_al.md"
     },
     "I--Danahy-2024": {
       "stem": "I--Danahy-2024",
@@ -385,9 +385,9 @@
       "doi": "10.1111/joca.12581",
       "note": "Volume and issue numbers are not printed on page 1. Uses the 2020 Study on Collegiate Financial Wellness (N = 25,310).",
       "metadata_source": "verified from PDF page 1 on 2026-09-29",
-      "source_pdf_path": "literature/pdfs/Danahy et al., 2024.pdf",
-      "conversion_md": "Danahy et al., 2024_marked.md",
-      "conversion_md_path": "literature/mds/Danahy et al., 2024_marked.md",
+      "source_pdf_path": "studies/sources/Danahy et al., 2024.pdf",
+      "conversion_md": "2024-Danahy_et_al.md",
+      "conversion_md_path": "studies/markdowns/2024-Danahy_et_al.md",
       "publication_type": "journal-article"
     },
     "I--FederalReserve-2024": {
@@ -408,9 +408,9 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-08",
       "venue_unverified": false,
       "publication_type": "institutional report",
-      "source_pdf_path": "bucket/Federal Reserve, 2024.pdf",
-      "conversion_md": "Federal Reserve, 2024_marked.md",
-      "conversion_md_path": "literature/mds/Federal Reserve, 2024_marked.md"
+      "source_pdf_path": "studies/sources/Federal Reserve, 2024.pdf",
+      "conversion_md": "2024-Board_of_Governors_of_the_Federal_Reserve_System.md",
+      "conversion_md_path": "studies/markdowns/2024-Board_of_Governors_of_the_Federal_Reserve_System.md"
     },
     "I--Ganong-2025": {
       "stem": "I--Ganong-2025",
@@ -434,9 +434,9 @@
       "metadata_source": "verified from PDF page 1 on 2026-09-29",
       "publication_type": "working paper",
       "notes": "NBER Working Paper 34227.",
-      "source_pdf_path": "literature/pdfs/Ganong et al., 2025.pdf",
-      "conversion_md": "Ganong et al., 2025_marked.md",
-      "conversion_md_path": "literature/mds/Ganong et al., 2025_marked.md"
+      "source_pdf_path": "studies/sources/Ganong et al., 2025.pdf",
+      "conversion_md": "2025-Ganong_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Ganong_et_al.md"
     },
     "I--Samli-2026": {
       "stem": "I--Samli-2026",
@@ -456,9 +456,9 @@
       "venue": "Labuan Bulletin of International Business & Finance, 24(1)",
       "note": "Year corrected from 2025: Volume 24 Issue 1, received 2 May 2026.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Samli et al., 2026.pdf",
-      "conversion_md": "Samli et al., 2026_marked.md",
-      "conversion_md_path": "literature/mds/Samli et al., 2026_marked.md"
+      "source_pdf_path": "studies/sources/Samli et al., 2026.pdf",
+      "conversion_md": "2026-Samli_et_al.md",
+      "conversion_md_path": "studies/markdowns/2026-Samli_et_al.md"
     },
     "I--Sapiri-2023": {
       "stem": "I--Sapiri-2023",
@@ -477,9 +477,9 @@
       "venue": "Journal of Distribution Science, 21(11), 45-53",
       "note": "Renamed from I--Awaluddin-2023: Muhtar Sapiri is the first author. Source PDF restored to literature/sources on 2026-11-24 from the journal's open-access file (Journal of Distribution Science 21(11), pp. 45-53, 9 pages), matching the page count of the converted file.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "bucket/Awaluddin, 2023.pdf",
-      "conversion_md": "Awaluddin, 2023_marked.md",
-      "conversion_md_path": "literature/mds/Awaluddin, 2023_marked.md",
+      "source_pdf_path": "studies/sources/Awaluddin, 2023.pdf",
+      "conversion_md": "2023-Sapiri_&_Awaluddin.md",
+      "conversion_md_path": "studies/markdowns/2023-Sapiri_&_Awaluddin.md",
       "publication_type": "journal-article"
     },
     "I--Yadav-2026": {
@@ -502,9 +502,9 @@
       "issue": "4",
       "doi": "10.55041/ISJEM06330",
       "metadata_source": "verified from PDF page 1 on 2026-09-29",
-      "source_pdf_path": "literature/pdfs/Yadav et al, 2026.pdf",
-      "conversion_md": "Yadav et al, 2026_marked.md",
-      "conversion_md_path": "literature/mds/Yadav et al, 2026_marked.md",
+      "source_pdf_path": "literature/sources/Yadav et al, 2026.pdf",
+      "conversion_md": "2026-Yadav_et_al.md",
+      "conversion_md_path": "literature/markdowns/2026-Yadav_et_al.md",
       "publication_type": "journal-article"
     },
     "I--Yeo-2023": {
@@ -526,9 +526,9 @@
       "doi": "10.1057/s41264-023-00249-1",
       "note": "Published online 3 Oct 2023; issue dated 2024. Cited as 2023 per the online-first date.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Yeo et al., 2023.pdf",
-      "conversion_md": "Yeo et al., 2023_marked.md",
-      "conversion_md_path": "literature/mds/Yeo et al., 2023_marked.md"
+      "source_pdf_path": "studies/sources/Yeo et al., 2023.pdf",
+      "conversion_md": "2023-Yeo_et_al.md",
+      "conversion_md_path": "studies/markdowns/2023-Yeo_et_al.md"
     },
     "I--Yoganandham-2025": {
       "stem": "I--Yoganandham-2025",
@@ -547,9 +547,9 @@
       "note": "WEAK VENUE: \"Degres Journal\" with no volume, issue or pages. Not a stable scholarly outlet. Do not count toward a topic source quota without panel sign-off. ISSN 0376-8163 confirmed as Degres Journal on 2026-10-31. The outlet remains weak and the page-1 record still lacks a stable volume/issue/pages citation.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
       "venue_unverified": false,
-      "source_pdf_path": "literature/pdfs/Yoganandham, 2025.pdf",
-      "conversion_md": "Yoganandham, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Yoganandham, 2025_marked.md",
+      "source_pdf_path": "literature/sources/Yoganandham, 2025.pdf",
+      "conversion_md": "2025-Yoganandham.md",
+      "conversion_md_path": "literature/markdowns/2025-Yoganandham.md",
       "publication_type": "journal-article"
     },
     "L--BangkoSentral-2025": {
@@ -571,9 +571,9 @@
       "venue_unverified": false,
       "publication_type": "institutional report",
       "notes": "Publisher is the issuing agency; institutional series, not a journal.",
-      "source_pdf_path": "bucket/Bangko Sentral ng Pilipinas, 2025.pdf",
-      "conversion_md": "Bangko Sentral ng Pilipinas, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Bangko Sentral ng Pilipinas, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Bangko Sentral ng Pilipinas, 2025.pdf",
+      "conversion_md": "2025-Bangko_Sentral_ng_Pilipinas.md",
+      "conversion_md_path": "studies/markdowns/2025-Bangko_Sentral_ng_Pilipinas.md"
     },
     "L--BangkoSentral-2026a": {
       "stem": "L--BangkoSentral-2026a",
@@ -594,9 +594,9 @@
       "publication_type": "institutional report",
       "venue_unverified": false,
       "notes": "Publisher is the issuing agency; the department name is an issuing unit, not a venue.",
-      "source_pdf_path": "literature/pdfs/Bangko Sentral ng Pilipinas, 2026a.pdf",
-      "conversion_md": "Bangko Sentral ng Pilipinas, 2026a_marked.md",
-      "conversion_md_path": "literature/mds/Bangko Sentral ng Pilipinas, 2026a_marked.md"
+      "source_pdf_path": "studies/sources/Bangko Sentral ng Pilipinas, 2026a.pdf",
+      "conversion_md": "2026a-Bangko_Sentral_ng_Pilipinas.md",
+      "conversion_md_path": "studies/markdowns/2026a-Bangko_Sentral_ng_Pilipinas.md"
     },
     "L--BangkoSentral-2026b": {
       "stem": "L--BangkoSentral-2026b",
@@ -617,9 +617,9 @@
       "venue_unverified": false,
       "publication_type": "institutional report",
       "notes": "Publisher is the issuing agency; institutional series, not a journal.",
-      "source_pdf_path": "literature/pdfs/Bangko Sentral ng Pilipinas, 2026b.pdf",
-      "conversion_md": "Bangko Sentral ng Pilipinas, 2026b_marked.md",
-      "conversion_md_path": "literature/mds/Bangko Sentral ng Pilipinas, 2026b_marked.md"
+      "source_pdf_path": "studies/sources/Bangko Sentral ng Pilipinas, 2026b.pdf",
+      "conversion_md": "2026b-Bangko_Sentral_ng_Pilipinas.md",
+      "conversion_md_path": "studies/markdowns/2026b-Bangko_Sentral_ng_Pilipinas.md"
     },
     "L--Claro-2025": {
       "stem": "L--Claro-2025",
@@ -638,9 +638,9 @@
       "venue": "ISRG Journal of Economics, Business and Management, 3(6)",
       "note": "Byline on page 1 is Dyna Mae L. Claro and Joseph Elmer G. Noval, matching the 'Claro and Noval' citation in Chapter 2 V3. The stem is correct.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Claro & Noval, 2025.pdf",
-      "conversion_md": "Claro & Noval, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Claro & Noval, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Claro & Noval, 2025.pdf",
+      "conversion_md": "2025-Claro_&_Noval.md",
+      "conversion_md_path": "studies/markdowns/2025-Claro_&_Noval.md"
     },
     "L--Dasmarinas-2024": {
       "stem": "L--Dasmarinas-2024",
@@ -666,9 +666,9 @@
       "publisher": "Polytechnic University of the Philippines",
       "note": "Venue, pages and DOI are NOT readable in the held copy and were confirmed on 2026-09-27 against the publisher's OJS record (publishing.pup.edu.ph), whose recommended citation matches the string above. The held PDF is the pre-typeset manuscript: its document properties are still the submission template ('Paper Title (use style: paper title)', author 'Mini Carrascal'), and the document carries no journal header, page numbers, or DOI of its own. Scope limit: the study models national aggregate quarterly HFCE 2001-2021 (84 quarters) and contains no individual-household, budget-allocation or savings content, so it evidences population-level seasonality only. Publisher labels the issue 'Vol. 14 No. 1 (2021)' while the citation year is 2024; the journal's own citation format uses 2024.",
       "metadata_source": "verified from PDF page 1 on 2026-09-27",
-      "source_pdf_path": "literature/pdfs/Dasmarinas et al., 2024.pdf",
-      "conversion_md": "Dasmarinas et al., 2024_marked.md",
-      "conversion_md_path": "literature/mds/Dasmarinas et al., 2024_marked.md"
+      "source_pdf_path": "studies/sources/Dasmarinas et al., 2024.pdf",
+      "conversion_md": "2024-Dasmariñas_et_al.md",
+      "conversion_md_path": "studies/markdowns/2024-Dasmariñas_et_al.md"
     },
     "L--Esperanza-2025": {
       "stem": "L--Esperanza-2025",
@@ -691,9 +691,9 @@
       "venue": "ASEAN Journal of Management & Innovation, 12(2), 111-127",
       "note": "Six authors verified from PDF page 1: Esperanza, Bithay, Jesus, Ople-Alviola, Sumilhig, and Basilisco. The earlier note that only one author was named was incorrect.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Esperanza et al., 2025.pdf",
-      "conversion_md": "Esperanza et al., 2025_marked.md",
-      "conversion_md_path": "literature/mds/Esperanza et al., 2025_marked.md",
+      "source_pdf_path": "studies/sources/Esperanza et al., 2025.pdf",
+      "conversion_md": "2025-Esperanza_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Esperanza_et_al.md",
       "publication_type": "journal-article"
     },
     "L--Francisco-2026": {
@@ -720,9 +720,9 @@
       "metadata_source": "verified from PDF page 1 on 2026-09-29",
       "venue_unverified": false,
       "notes": "CONFLICT: PDF page 1 prints only E-ISSN 2980-4760 / P-ISSN 2980-4752, Vol 04 Issue 01, Feb 2026, Article 41. It does not print a journal name. chapter-2.md records the venue as \"International Journal of Multidisciplinary Educational Research and Innovation\", but a sibling article in this corpus carrying the identical E-ISSN 2980-4760 (L--Atento-2025) prints the running footer \"International Journal of Health and Business Analytics\". Resolve against the publisher record before citing the journal name. Journal name not printed on page 1; two conflicting names circulate for this ISSN.",
-      "source_pdf_path": "literature/pdfs/Francisco et al., 2026.pdf",
-      "conversion_md": "Francisco et al., 2026_marked.md",
-      "conversion_md_path": "literature/mds/Francisco et al., 2026_marked.md"
+      "source_pdf_path": "studies/sources/Francisco et al., 2026.pdf",
+      "conversion_md": "2026-Francisco_et_al.md",
+      "conversion_md_path": "studies/markdowns/2026-Francisco_et_al.md"
     },
     "L--LaspinasMurcia-2024": {
       "stem": "L--LaspinasMurcia-2024",
@@ -740,9 +740,9 @@
       "year": "2024",
       "venue": "TWIST, 19(2), 92-97",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Laspiñas & Murcia, 2024.pdf",
-      "conversion_md": "Laspiñas & Murcia, 2024_marked.md",
-      "conversion_md_path": "literature/mds/Laspiñas & Murcia, 2024_marked.md"
+      "source_pdf_path": "studies/sources/Laspiñas & Murcia, 2024.pdf",
+      "conversion_md": "2024-Laspinas_&_Murcia.md",
+      "conversion_md_path": "studies/markdowns/2024-Laspinas_&_Murcia.md"
     },
     "L--PSA-2025": {
       "stem": "L--PSA-2025",
@@ -762,9 +762,9 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-08",
       "venue_unverified": false,
       "publication_type": "institutional statistics",
-      "source_pdf_path": "bucket/Philippine Statistics Authority, 2025b.pdf",
-      "conversion_md": "Philippine Statistics Authority, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Philippine Statistics Authority, 2025_marked.md"
+      "source_pdf_path": "",
+      "conversion_md": "2025-Philippine_Statistics_Authority.md",
+      "conversion_md_path": "studies/markdowns/2025-Philippine_Statistics_Authority.md"
     },
     "L--PSA-2026": {
       "stem": "L--PSA-2026",
@@ -784,9 +784,9 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-08",
       "venue_unverified": false,
       "publication_type": "institutional statistics",
-      "source_pdf_path": "bucket/Philippine Statistics Authority, 2026b.pdf",
-      "conversion_md": "Philippine Statistics Authority, 2026_marked.md",
-      "conversion_md_path": "literature/mds/Philippine Statistics Authority, 2026_marked.md"
+      "source_pdf_path": "",
+      "conversion_md": "2026-Philippine_Statistics_Authority.md",
+      "conversion_md_path": "studies/markdowns/2026-Philippine_Statistics_Authority.md"
     },
     "L--Santiago-2025": {
       "stem": "L--Santiago-2025",
@@ -810,9 +810,9 @@
       "doi": "10.26483/ijarcs.v16i3.7256",
       "note": "Title and year recovered from page 1 on 2026-09-27; both were previously null, which made this the top-scoring system_evaluation paper uncitable. Page range 128-137 is still unconfirmed - not visible on page 1.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "literature/pdfs/Santiago, 2025.pdf",
-      "conversion_md": "Santiago, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Santiago, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Santiago, 2025.pdf",
+      "conversion_md": "2025-Santiago_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Santiago_et_al.md"
     },
     "L--Vecina-2025": {
       "stem": "L--Vecina-2025",
@@ -831,9 +831,9 @@
       "venue": "Divine Word International Journal of Management and Humanities, 4(2), 1688-1707",
       "note": "Two authors, confirmed from page 1: Rey Anthony P. Vecina (first) and Marie Joy G. Encarnacion. The source PDF filename reverses the order (\"Encarnacion & Vecina\") and is wrong. Source PDF restored to literature/sources on 2026-11-24 from the journal's own download (DWIJMH 4(2), pp. 1688-1705, 18 pages). This copy is one page-pair shorter than the 20-page file that was converted, so page_count records the file now held; the cited pages 1690 and 1696 are present.",
       "metadata_source": "verified from PDF page 1 on 2026-09-26",
-      "source_pdf_path": "bucket/Encarnacion & Vecina, 2025.pdf",
-      "conversion_md": "Encarnacion & Vecina, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Encarnacion & Vecina, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Encarnacion & Vecina, 2025.pdf",
+      "conversion_md": "2025-Vecina_&_Encarnacion.md",
+      "conversion_md_path": "studies/markdowns/2025-Vecina_&_Encarnacion.md"
     },
     "I--Hamid-2023": {
       "designation": "I",
@@ -854,10 +854,10 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-12",
       "stem": "I--Hamid-2023",
       "source_pdf_sha256": "826820f32fe088f30e2022fe6836fb3fc1c04ccadf19f0f43a3d9ef6fd7c15b4",
-      "source_pdf_path": "literature/pdfs/Hamid et al., 2023.pdf",
+      "source_pdf_path": "studies/sources/Hamid et al., 2023.pdf",
       "page_count": 21,
-      "conversion_md": "Hamid et al., 2023_marked.md",
-      "conversion_md_path": "literature/mds/Hamid et al., 2023_marked.md"
+      "conversion_md": "2023-Hamid_et_al.md",
+      "conversion_md_path": "studies/markdowns/2023-Hamid_et_al.md"
     },
     "I--Simonse-2024": {
       "designation": "I",
@@ -879,10 +879,10 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-12",
       "stem": "I--Simonse-2024",
       "source_pdf_sha256": "d68206cd68dee5ee302ff36228062159ba3edf272c50ecddb620a28a435974eb",
-      "source_pdf_path": "literature/pdfs/Simonse et al., 2024.pdf",
+      "source_pdf_path": "studies/sources/Simonse et al., 2024.pdf",
       "page_count": 13,
-      "conversion_md": "Simonse et al., 2024_marked.md",
-      "conversion_md_path": "literature/mds/Simonse et al., 2024_marked.md"
+      "conversion_md": "2024-Simonse_et_al.md",
+      "conversion_md_path": "studies/markdowns/2024-Simonse_et_al.md"
     },
     "L--Bunyi-2024": {
       "designation": "L",
@@ -898,10 +898,10 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-12",
       "stem": "L--Bunyi-2024",
       "source_pdf_sha256": "08f4c4a2f6884076c90cf0981f47df0bca6f6727b831354f7dd2ac8a4bc01896",
-      "source_pdf_path": "literature/pdfs/Bunyi, 2024.pdf",
+      "source_pdf_path": "studies/sources/Bunyi, 2024.pdf",
       "page_count": 28,
-      "conversion_md": "Bunyi, 2024_marked.md",
-      "conversion_md_path": "literature/mds/Bunyi, 2024_marked.md"
+      "conversion_md": "2024-Bunyi.md",
+      "conversion_md_path": "studies/markdowns/2024-Bunyi.md"
     },
     "L--FSCC-2024": {
       "designation": "L",
@@ -917,10 +917,10 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-12",
       "stem": "L--FSCC-2024",
       "source_pdf_sha256": "12997303154a22180fe9597a3aad30d63a495e31fe66e56cdf01f269b295475b",
-      "source_pdf_path": "literature/pdfs/Financial Stability Coordination Council, 2024.pdf",
+      "source_pdf_path": "studies/sources/Financial Stability Coordination Council, 2024.pdf",
       "page_count": 64,
-      "conversion_md": "Financial Stability Coordination Council, 2024_marked.md",
-      "conversion_md_path": "literature/mds/Financial Stability Coordination Council, 2024_marked.md"
+      "conversion_md": "2024-Financial_Stability_Coordination_Council.md",
+      "conversion_md_path": "studies/markdowns/2024-Financial_Stability_Coordination_Council.md"
     },
     "I--Hyndman-2007": {
       "stem": "I--Hyndman-2007",
@@ -942,9 +942,9 @@
       "publication_type": "journal article",
       "note": "Four-page practice article; no DOI is printed. Retrieved on 2026-10-21 from an archived copy of the author's institutional copy (robjhyndman.com), because the live site returns a bot challenge. The article documents minimum sample-size requirements for seasonal models and warns that published tables of minimum sample sizes are oversimplified.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Hyndman & Kostenko, 2007.pdf",
-      "conversion_md": "Hyndman & Kostenko, 2007_marked.md",
-      "conversion_md_path": "literature/mds/Hyndman & Kostenko, 2007_marked.md"
+      "source_pdf_path": "literature/sources/Hyndman & Kostenko, 2007.pdf",
+      "conversion_md": "2007-Hyndman_&_Kostenko.md",
+      "conversion_md_path": "literature/markdowns/2007-Hyndman_&_Kostenko.md"
     },
     "I--Ariningsih-2024": {
       "stem": "I--Ariningsih-2024",
@@ -968,9 +968,9 @@
       "publication_type": "journal article",
       "note": "Volume, issue, page range and DOI were verified from the publisher landing page on 2026-10-21; the PDF itself prints none of them. The study applies the 2023 edition of ISO/IEC 25010 to a ticketing system and weights the characteristics with the analytic hierarchy process.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Ariningsih & Muhammad, 2024.pdf",
-      "conversion_md": "Ariningsih & Muhammad, 2024_marked.md",
-      "conversion_md_path": "literature/mds/Ariningsih & Muhammad, 2024_marked.md"
+      "source_pdf_path": "literature/sources/Ariningsih & Muhammad, 2024.pdf",
+      "conversion_md": "2024-Ariningsih_&_Muhammad.md",
+      "conversion_md_path": "literature/markdowns/2024-Ariningsih_&_Muhammad.md"
     },
     "I--Brooke-1996": {
       "stem": "I--Brooke-1996",
@@ -990,9 +990,9 @@
       "publication_type": "book chapter",
       "note": "Author copy of the chapter that introduced the System Usability Scale. The PDF carries the author, affiliation and abstract only; the book title, editors, publisher and page range come from the standard citation of the chapter. No DOI.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Brooke, 1996.pdf",
-      "conversion_md": "Brooke, 1996_marked.md",
-      "conversion_md_path": "literature/mds/Brooke, 1996_marked.md"
+      "source_pdf_path": "literature/sources/Brooke, 1996.pdf",
+      "conversion_md": "1996-Brooke.md",
+      "conversion_md_path": "literature/markdowns/1996-Brooke.md"
     },
     "I--Box-2015": {
       "stem": "I--Box-2015",
@@ -1015,9 +1015,9 @@
       "publication_type": "book",
       "note": "Fifth edition; the PDF is a 709-page scan with an OCR text layer and a copyright line of 2016 (the file was produced on 21 May 2015). EDITION MISMATCH: Chapter 2 cites Box and Jenkins (1970), the first edition, which could not be obtained in full text. The seasonal-ARIMA estimation and diagnostic material that Chapter 2 relies on is present in both editions, but chapter, page, table and figure numbers differ between editions, so any locator taken from this file must be re-checked against the 1970 edition before it is printed.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Box et al., 2015.pdf",
-      "conversion_md": "Box et al., 2015_marked.md",
-      "conversion_md_path": "literature/mds/Box et al., 2015_marked.md"
+      "source_pdf_path": "literature/sources/Box et al., 2015.pdf",
+      "conversion_md": "2015-Box_et_al.md",
+      "conversion_md_path": "literature/markdowns/2015-Box_et_al.md"
     },
     "I--Tukey-1977": {
       "stem": "I--Tukey-1977",
@@ -1037,9 +1037,9 @@
       "publication_type": "book",
       "note": "711-page scan with a noisy OCR text layer: character errors are frequent, the front matter is interleaved with the exhibits, and the title page is only partly legible. The text of Chapter 2, 'Hinges and 5-number summaries' (pp. 28-33), which defines hinges as a robust stand-in for quartiles, is present and is the part Chapter 2 relies on. Any quotation must be checked against the page image before it is printed.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Tukey, 1977.pdf",
-      "conversion_md": "Tukey, 1977_marked.md",
-      "conversion_md_path": "literature/mds/Tukey, 1977_marked.md"
+      "source_pdf_path": "literature/sources/Tukey, 1977.pdf",
+      "conversion_md": "1977-Tukey.md",
+      "conversion_md_path": "literature/markdowns/1977-Tukey.md"
     },
     "I--Laaber-2024": {
       "stem": "I--Laaber-2024",
@@ -1062,9 +1062,9 @@
       "publication_type": "preprint",
       "note": "17-page preprint posted on 16 December 2024; not peer reviewed. The paper evaluates automated testing of a medical rule engine (black-box and white-box evolutionary testing against expected-output oracles). It does not study equivalence partitioning or boundary value analysis.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Laaber et al., 2024.pdf",
-      "conversion_md": "Laaber et al., 2024_marked.md",
-      "conversion_md_path": "literature/mds/Laaber et al., 2024_marked.md"
+      "source_pdf_path": "literature/sources/Laaber et al., 2024.pdf",
+      "conversion_md": "2024-Laaber_et_al.md",
+      "conversion_md_path": "literature/markdowns/2024-Laaber_et_al.md"
     },
     "I--Lewis-2018": {
       "stem": "I--Lewis-2018",
@@ -1087,9 +1087,9 @@
       "publication_type": "journal article",
       "note": "Published article by a single author, James R. Lewis; Lewis and Sauro wrote the earlier 2016 psychometric note that this article revisits and extends. The held file is an author-accessible copy of the published version.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Lewis, 2018.pdf",
-      "conversion_md": "Lewis, 2018_marked.md",
-      "conversion_md_path": "literature/mds/Lewis, 2018_marked.md"
+      "source_pdf_path": "literature/sources/Lewis, 2018.pdf",
+      "conversion_md": "2018-Lewis.md",
+      "conversion_md_path": "literature/markdowns/2018-Lewis.md"
     },
     "I--Lianto-2023": {
       "stem": "I--Lianto-2023",
@@ -1116,9 +1116,9 @@
       "publication_type": "journal article",
       "note": "Article written in Indonesian; volume, issue, page range and DOI were verified from the publisher landing page on 2026-10-21. It applies four characteristics of the 2011 edition of ISO/IEC 25010 (functional suitability, performance efficiency, usability, portability) to a virtual-reality gamelan application.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Lianto et al., 2023.pdf",
-      "conversion_md": "Lianto et al., 2023_marked.md",
-      "conversion_md_path": "literature/mds/Lianto et al., 2023_marked.md"
+      "source_pdf_path": "literature/sources/Lianto et al., 2023.pdf",
+      "conversion_md": "2023-Lianto_et_al.md",
+      "conversion_md_path": "literature/markdowns/2023-Lianto_et_al.md"
     },
     "I--Lim-2025": {
       "stem": "I--Lim-2025",
@@ -1143,9 +1143,9 @@
       "publication_type": "journal article",
       "note": "Open access article (CC BY 4.0); article number 11. The review inventories the usability questionnaires used in mobile health studies and reports how many studies used each instrument.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Lim et al., 2025.pdf",
-      "conversion_md": "Lim et al., 2025_marked.md",
-      "conversion_md_path": "literature/mds/Lim et al., 2025_marked.md"
+      "source_pdf_path": "literature/sources/Lim et al., 2025.pdf",
+      "conversion_md": "2025-Lim_et_al.md",
+      "conversion_md_path": "literature/markdowns/2025-Lim_et_al.md"
     },
     "I--Sathe-2023": {
       "stem": "I--Sathe-2023",
@@ -1169,9 +1169,9 @@
       "publication_type": "journal article",
       "note": "Special-issue article (September 2023) from the call for papers 'When titans meet - Industry 4.0, Lean and Circular Economy Opportunities'. The PDF prints the full citation, including the DOI and the article number e20231796.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Sathe & Panse, 2023.pdf",
-      "conversion_md": "Sathe & Panse, 2023_marked.md",
-      "conversion_md_path": "literature/mds/Sathe & Panse, 2023_marked.md"
+      "source_pdf_path": "literature/sources/Sathe & Panse, 2023.pdf",
+      "conversion_md": "2023-Sathe_&_Panse.md",
+      "conversion_md_path": "literature/markdowns/2023-Sathe_&_Panse.md"
     },
     "I--Arfani-2022": {
       "stem": "I--Arfani-2022",
@@ -1190,9 +1190,9 @@
       "publication_type": "thesis or dissertation",
       "note": "26-page Indonesian undergraduate thesis (skripsi), supervised by Patmi Kasih and Danar Putra Pamungkas. EDITION MISMATCH: Chapter 2 cites the published proceedings version - Arfani, Kasih and Pamungkas (2022), SEMNAS INOTEK 6(1), 338-343 - whose publisher blocked automated access, so the full text could not be retrieved. The held thesis is by the same first author, in the same year, with the same two supervisors as co-authors of the published version, and reports the same study (black box testing of a student attendance application using equivalence partitioning and boundary value analysis).",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Arfani et al., 2022.pdf",
-      "conversion_md": "Arfani et al., 2022_marked.md",
-      "conversion_md_path": "literature/mds/Arfani et al., 2022_marked.md"
+      "source_pdf_path": "literature/sources/Arfani et al., 2022.pdf",
+      "conversion_md": "2022-Arfani.md",
+      "conversion_md_path": "literature/markdowns/2022-Arfani.md"
     },
     "I--ISO-2023": {
       "stem": "I--ISO-2023",
@@ -1212,9 +1212,9 @@
       "publication_type": "other",
       "note": "International standard, 11 pages. The file held is a preview copy of the paid standard: the cover, scope, definitions and the characteristic model are present, but the full clause bodies are not. It is used in Chapter 2 as the source for the eight product quality characteristics of the 2023 edition.",
       "metadata_source": "verified from PDF page 1 on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/International Organization for Standardization, 2023.pdf",
-      "conversion_md": "International Organization for Standardization, 2023_marked.md",
-      "conversion_md_path": "literature/mds/International Organization for Standardization, 2023_marked.md"
+      "source_pdf_path": "literature/sources/International Organization for Standardization, 2023.pdf",
+      "conversion_md": "2023-International_Organization_for_Standardization.md",
+      "conversion_md_path": "literature/markdowns/2023-International_Organization_for_Standardization.md"
     },
     "I--Bangor-2008": {
       "stem": "I--Bangor-2008",
@@ -1239,9 +1239,9 @@
       "publication_type": "journal article",
       "note": "PAYWALLED / no full text obtained. Metadata only from publisher record (Taylor & Francis). Cited for SUS interpretation/benchmarks (Lewis references this work). Not converted to Markdown; no extraction note with full tables.",
       "metadata_source": "verified from publisher record on 2026-10-21",
-      "source_pdf_path": "Not reported",
-      "conversion_md": "Bangor et al., 2008_marked.md",
-      "conversion_md_path": "literature/mds/Bangor et al., 2008_marked.md"
+      "source_pdf_path": "literature/sources/Bangor, 2008.pdf",
+      "conversion_md": "2008-Bangor_et_al.md",
+      "conversion_md_path": "literature/markdowns/2008-Bangor_et_al.md"
     },
     "I--Hnatkowska-2022": {
       "stem": "I--Hnatkowska-2022",
@@ -1264,9 +1264,9 @@
       "publication_type": "conference paper",
       "note": "PAYWALLED / no full text obtained (IEEE Xplore). Metadata only. Cited for compatibility checking of business rules; Laaber 2024 is the held paper for oracle/expected-output claims, not equivalence partitioning/boundary value analysis. The source PDF was in the repository under the vendor filename hnatkowska2022.pdf and was renamed to the author-year convention on 2026-11-18.",
       "metadata_source": "verified from IEEE/publisher record on 2026-10-21",
-      "source_pdf_path": "literature/pdfs/Hnatkowska et al., 2022.pdf",
-      "conversion_md": "Hnatkowska et al., 2022_marked.md",
-      "conversion_md_path": "literature/mds/Hnatkowska et al., 2022_marked.md"
+      "source_pdf_path": "studies/sources/Hnatkowska et al., 2022.pdf",
+      "conversion_md": "2022-Hnatkowska_et_al.md",
+      "conversion_md_path": "studies/markdowns/2022-Hnatkowska_et_al.md"
     },
     "I--Adams-2022": {
       "stem": "I--Adams-2022",
@@ -1288,9 +1288,9 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-31",
       "venue_unverified": false,
       "publication_type": "report",
-      "source_pdf_path": "literature/pdfs/Federal Reserve, 2022.pdf",
-      "conversion_md": "Federal Reserve, 2022_marked.md",
-      "conversion_md_path": "literature/mds/Federal Reserve, 2022_marked.md"
+      "source_pdf_path": "studies/sources/Federal Reserve, 2022.pdf",
+      "conversion_md": "2022-Adams_et_al.md",
+      "conversion_md_path": "studies/markdowns/2022-Adams_et_al.md"
     },
     "I--Burgi-2025": {
       "stem": "I--Burgi-2025",
@@ -1313,9 +1313,9 @@
       "publication_type": "journal article",
       "note": "Open access under CC BY. Published online 2024-08-25, issue year 2025. Reviews directional-accuracy tests including the Pesaran-Timmermann test and proposes small-sample extensions; supports the MDA criterion.",
       "metadata_source": "verified from PDF page 1 on 2026-11-18",
-      "source_pdf_path": "literature/pdfs/Bürgi, 2025.pdf",
-      "conversion_md": "Bürgi, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Bürgi, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Bürgi, 2025.pdf",
+      "conversion_md": "2025-Bürgi.md",
+      "conversion_md_path": "studies/markdowns/2025-Bürgi.md"
     },
     "I--HeZhou-2022": {
       "stem": "I--HeZhou-2022",
@@ -1340,9 +1340,9 @@
       "metadata_source": "verified from PDF page 1 on 2026-10-31",
       "venue_unverified": false,
       "publication_type": "journal article",
-      "source_pdf_path": "literature/pdfs/He & Zhou, 2022.pdf",
-      "conversion_md": "He & Zhou, 2022_marked.md",
-      "conversion_md_path": "literature/mds/He & Zhou, 2022_marked.md"
+      "source_pdf_path": "studies/sources/He & Zhou, 2022.pdf",
+      "conversion_md": "2022-He_&_Zhou.md",
+      "conversion_md_path": "studies/markdowns/2022-He_&_Zhou.md"
     },
     "I--Hewamalage-2023": {
       "stem": "I--Hewamalage-2023",
@@ -1367,9 +1367,9 @@
       "publication_type": "journal article",
       "note": "Open access. Published online 2022-12-02, issue year 2023; the PDF was named 2022 on download and was renamed to the issue year. Argues for naive and seasonal-naive benchmarks, scaled errors (MASE), and warns that MAPE is unstable near zero.",
       "metadata_source": "verified from PDF page 1 on 2026-11-18",
-      "source_pdf_path": "literature/pdfs/Hewamalage et al., 2023.pdf",
-      "conversion_md": "Hewamalage et al., 2023_marked.md",
-      "conversion_md_path": "literature/mds/Hewamalage et al., 2023_marked.md"
+      "source_pdf_path": "literature/sources/Hewamalage et al., 2023.pdf",
+      "conversion_md": "2023-Hewamalage_et_al.md",
+      "conversion_md_path": "literature/markdowns/2023-Hewamalage_et_al.md"
     },
     "I--HyndmanKoehler-2006": {
       "stem": "I--HyndmanKoehler-2006",
@@ -1393,9 +1393,9 @@
       "publication_type": "journal article",
       "note": "Defines MASE and shows that percentage-error measures are undefined or infinite when the series contains zero; the source of the MASE threshold used in Chapter 3.",
       "metadata_source": "verified from PDF page 1 on 2026-11-18",
-      "source_pdf_path": "literature/pdfs/Hyndman & Koehler, 2006.pdf",
-      "conversion_md": "Hyndman & Koehler, 2006_marked.md",
-      "conversion_md_path": "literature/mds/Hyndman & Koehler, 2006_marked.md"
+      "source_pdf_path": "literature/sources/Hyndman & Koehler, 2006.pdf",
+      "conversion_md": "2006-Hyndman_&_Koehler.md",
+      "conversion_md_path": "literature/markdowns/2006-Hyndman_&_Koehler.md"
     },
     "I--PesaranTimmermann-1992": {
       "stem": "I--PesaranTimmermann-1992",
@@ -1419,9 +1419,9 @@
       "publication_type": "journal article",
       "note": "Defines the directional-accuracy test that Chapter 3 applies to MDA. Page range is 461-465; the working note in In/task.md listed 561-565, which the printed journal pages contradict.",
       "metadata_source": "verified from PDF page 1 on 2026-11-18",
-      "source_pdf_path": "literature/pdfs/Pesaran & Timmermann, 1992.pdf",
-      "conversion_md": "Pesaran & Timmermann, 1992_marked.md",
-      "conversion_md_path": "literature/mds/Pesaran & Timmermann, 1992_marked.md"
+      "source_pdf_path": "literature/sources/Pesaran & Timmermann, 1992.pdf",
+      "conversion_md": "1992-Pesaran_&_Timmermann.md",
+      "conversion_md_path": "literature/markdowns/1992-Pesaran_&_Timmermann.md"
     },
     "I--Pradipta-2024": {
       "stem": "I--Pradipta-2024",
@@ -1446,9 +1446,9 @@
       "publication_type": "journal article",
       "note": "Open access. Applies SARIMA with a sliding window to seasonal demand and interprets its 3.91% MAPE with Lewis's bands; the recent-use citation for the SMAPE interpretation scale.",
       "metadata_source": "verified from PDF page 1 on 2026-11-18",
-      "source_pdf_path": "literature/pdfs/Pradipta et al., 2024.pdf",
-      "conversion_md": "Pradipta et al., 2024_marked.md",
-      "conversion_md_path": "literature/mds/Pradipta et al., 2024_marked.md"
+      "source_pdf_path": "studies/sources/Pradipta et al., 2024.pdf",
+      "conversion_md": "2024-Pradipta_et_al.md",
+      "conversion_md_path": "studies/markdowns/2024-Pradipta_et_al.md"
     },
     "I--Bhutta-2023": {
       "stem": "I--Bhutta-2023",
@@ -1471,9 +1471,9 @@
       "publisher": "Elsevier",
       "note": "Federal Reserve Board. The PDF is the FEDS working paper 2021-076, dated November 17, 2021; the journal version appeared in 2023 and the reference list cites that version. Body text therefore predates the journal copy-edit.",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/pdfs/Bhutta et al., 2023.pdf",
-      "conversion_md": "Bhutta et al., 2023_marked.md",
-      "conversion_md_path": "literature/mds/Bhutta et al., 2023_marked.md"
+      "source_pdf_path": "studies/sources/Bhutta et al., 2023.pdf",
+      "conversion_md": "2023-Bhutta_et_al.md",
+      "conversion_md_path": "studies/markdowns/2023-Bhutta_et_al.md"
     },
     "A--LopezLedezma-2025": {
       "stem": "A--LopezLedezma-2025",
@@ -1495,9 +1495,9 @@
       "publisher": "Springer",
       "note": "Universidad Privada Boliviana and IU International University of Applied Sciences. The PDF is the author's manuscript (arXiv 2505.04204); the version of record paginates 569-578.",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/pdfs/Lopez-Ledezma & Velarde, 2025.pdf",
-      "conversion_md": "Lopez-Ledezma & Velarde, 2025_marked.md",
-      "conversion_md_path": "literature/mds/Lopez-Ledezma & Velarde, 2025_marked.md"
+      "source_pdf_path": "studies/sources/Lopez-Ledezma & Velarde, 2025.pdf",
+      "conversion_md": "2025-Lopez-Ledezma_&_Velarde.md",
+      "conversion_md_path": "studies/markdowns/2025-Lopez-Ledezma_&_Velarde.md"
     },
     "I--Machfud-2023": {
       "stem": "I--Machfud-2023",
@@ -1519,9 +1519,9 @@
       "publisher": "Institut Pertanian Bogor",
       "note": "Institut Pertanian Bogor. Written in Indonesian with an English abstract; the published PDF, not a manuscript.",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/pdfs/Machfud & Martianto, 2023.pdf",
-      "conversion_md": "Machfud & Martianto, 2023_marked.md",
-      "conversion_md_path": "literature/mds/Machfud & Martianto, 2023_marked.md"
+      "source_pdf_path": "studies/sources/Machfud & Martianto, 2023.pdf",
+      "conversion_md": "2023-Machfud_&_Martianto.md",
+      "conversion_md_path": "studies/markdowns/2023-Machfud_&_Martianto.md"
     },
     "A--Mostajabdaveh-2025": {
       "stem": "A--Mostajabdaveh-2025",
@@ -1544,9 +1544,9 @@
       "publisher": "Elsevier",
       "note": "Polytechnique Montreal, Koc University and University of Vienna. The PDF is the arXiv preprint 2512.19882 dated December 24, 2025; the journal version paginates 522-537 and its appendix differs from the preprint's online supplement.",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/pdfs/Mostajabdaveh et al., 2025.pdf",
-      "conversion_md": "Mostajabdaveh et al., 2025_marked.md",
-      "conversion_md_path": "literature/mds/Mostajabdaveh et al., 2025_marked.md"
+      "source_pdf_path": "studies/sources/Mostajabdaveh et al., 2025.pdf",
+      "conversion_md": "2025-Mostajabdaveh_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Mostajabdaveh_et_al.md"
     },
     "A--Peysakhovich-2026": {
       "stem": "A--Peysakhovich-2026",
@@ -1568,9 +1568,9 @@
       "publisher": "arXiv",
       "note": "UBS and NYU Stern. Preprint dated June 2026; no journal version exists as of this intake.",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/pdfs/Peysakhovich & Sieradzki, 2026.pdf",
-      "conversion_md": "Peysakhovich & Sieradzki, 2026_marked.md",
-      "conversion_md_path": "literature/mds/Peysakhovich & Sieradzki, 2026_marked.md"
+      "source_pdf_path": "studies/sources/Peysakhovich & Sieradzki, 2026.pdf",
+      "conversion_md": "2026-Peysakhovich_&_Sieradzki.md",
+      "conversion_md_path": "studies/markdowns/2026-Peysakhovich_&_Sieradzki.md"
     },
     "A--ChowLin-1971": {
       "stem": "A--ChowLin-1971",
@@ -1587,14 +1587,14 @@
       "pages": "372-375",
       "doi": "10.2307/1928739",
       "publisher": "MIT Press (JSTOR scan)",
-      "conversion_md": "Chow & Lin, 1971_marked.md",
+      "conversion_md": "1971-Chow_&_Lin.md",
       "note": "Journal scan served through JSTOR; the two-column layout leaves the converted text out of reading order in places.",
       "source_pdf_sha256": "86f5834450f101a035456e5093a43932561c3c4836471a32be115403f063d495",
       "page_count": 5,
       "converted_at": "2026-11-24T04:31:48Z",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/sources/Chow & Lin, 1971.pdf",
-      "conversion_md_path": "literature/markdowns/Chow & Lin, 1971_marked.md"
+      "source_pdf_path": "studies/sources/Chow & Lin, 1971.pdf",
+      "conversion_md_path": "studies/markdowns/1971-Chow_&_Lin.md"
     },
     "A--Deaton-1985": {
       "stem": "A--Deaton-1985",
@@ -1610,14 +1610,14 @@
       "pages": "109-126",
       "doi": "10.1016/0304-4076(85)90134-4",
       "publisher": "North-Holland",
-      "conversion_md": "Deaton, 1985_marked.md",
+      "conversion_md": "1985-Deaton.md",
       "note": "Publisher PDF of the journal article; typeset for print, so hyphenation is carried into the conversion.",
       "source_pdf_sha256": "f57c4a0986df0043b069f1e8663d7846d94dfa4a1b6e9c99b8316e4b236c8769",
       "page_count": 18,
       "converted_at": "2026-11-24T04:32:55Z",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/sources/Deaton, 1985.pdf",
-      "conversion_md_path": "literature/markdowns/Deaton, 1985_marked.md"
+      "source_pdf_path": "studies/sources/Deaton, 1985.pdf",
+      "conversion_md_path": "studies/markdowns/1985-Deaton.md"
     },
     "A--Denton-1971": {
       "stem": "A--Denton-1971",
@@ -1633,14 +1633,14 @@
       "pages": "99-102",
       "doi": "10.1080/01621459.1971.10482227",
       "publisher": "Taylor & Francis (Michigan State University download)",
-      "conversion_md": "Denton, 1971_marked.md",
+      "conversion_md": "1971-Denton.md",
       "note": "Publisher PDF retrieved through an institutional download; the cover page carries the download stamp.",
       "source_pdf_sha256": "bcf6beda0bd0dc23ee7ed0c147ae70c2f942f67e8f65a2c8d461489446ea1db6",
       "page_count": 5,
       "converted_at": "2026-11-24T04:33:08Z",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/sources/Denton, 1971.pdf",
-      "conversion_md_path": "literature/markdowns/Denton, 1971_marked.md"
+      "source_pdf_path": "studies/sources/Denton, 1971.pdf",
+      "conversion_md_path": "studies/markdowns/1971-Denton.md"
     },
     "A--GaudreaultBranco-2024": {
       "stem": "A--GaudreaultBranco-2024",
@@ -1657,14 +1657,14 @@
       "pages": "5533-5575",
       "doi": "10.1007/s10994-023-06497-5",
       "publisher": "Springer",
-      "conversion_md": "Gaudreault & Branco, 2024_marked.md",
+      "conversion_md": "2024-Gaudreault_&_Branco.md",
       "note": "Springer version of record, downloaded 2026-11-24; the file name was corrected from 'Gaudreat & Blanco'.",
       "source_pdf_sha256": "067c16a4a104454ed03e255a41f8c0ef2d13da56458d140eb783e84c36b3b2a9",
       "page_count": 43,
       "converted_at": "2026-11-24T04:40:35Z",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
-      "source_pdf_path": "literature/sources/Gaudreault & Branco, 2024.pdf",
-      "conversion_md_path": "literature/markdowns/Gaudreault & Branco, 2024_marked.md"
+      "source_pdf_path": "studies/sources/Gaudreault & Branco, 2024.pdf",
+      "conversion_md_path": "studies/markdowns/2024-Gaudreault_&_Branco.md"
     },
     "I--Dastjerdy-2023": {
       "stem": "I--Dastjerdy-2023",
@@ -1690,8 +1690,8 @@
       "note": "Open-access MDPI review, 22 pages. Held file is the publisher PDF at the published 22-page length (375-396). Cited in Chapter II for outlier-detection methods and in the appendix as the review of fences and statistical tests.",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
       "source_pdf_path": "literature/sources/Dastjerdy et al., 2023.pdf",
-      "conversion_md": "Dastjerdy et al., 2023_marked.md",
-      "conversion_md_path": "literature/markdowns/Dastjerdy et al., 2023_marked.md"
+      "conversion_md": "2023-Dastjerdy_et_al.md",
+      "conversion_md_path": "literature/markdowns/2023-Dastjerdy_et_al.md"
     },
     "I--ISTQB-2023": {
       "stem": "I--ISTQB-2023",
@@ -1712,8 +1712,8 @@
       "note": "Certification syllabus (Version 4.0), 74 pages, downloaded from the ISTQB National Board mirror at astqb.org. Defines test levels, test types, static and dynamic testing, and the seven ISTQB testing principles.",
       "metadata_source": "verified from PDF page 1 on 2026-11-24",
       "source_pdf_path": "literature/sources/International Software Testing Qualifications Board, 2023.pdf",
-      "conversion_md": "International Software Testing Qualifications Board, 2023_marked.md",
-      "conversion_md_path": "literature/markdowns/International Software Testing Qualifications Board, 2023_marked.md"
+      "conversion_md": "2023-International_Software_Testing_Qualifications_Board.md",
+      "conversion_md_path": "literature/markdowns/2023-International_Software_Testing_Qualifications_Board.md"
     },
     "I--Lin-2025": {
       "stem": "I--Lin-2025",
@@ -1738,9 +1738,9 @@
       "publication_type": "journal article",
       "note": "Held file is the arXiv preprint (arXiv:2506.06491, 30 pages) of the JCGS article; page references in the note follow the preprint. Cited in Chapter II for the combination of Tukey's fences with Chauvenet's test.",
       "metadata_source": "verified from PDF page 1 and the arXiv record on 2026-11-24",
-      "source_pdf_path": "literature/sources/Lin et al., 2025.pdf",
-      "conversion_md": "Lin et al., 2025_marked.md",
-      "conversion_md_path": "literature/markdowns/Lin et al., 2025_marked.md"
+      "source_pdf_path": "studies/sources/Lin et al., 2025.pdf",
+      "conversion_md": "2025-Lin_et_al.md",
+      "conversion_md_path": "studies/markdowns/2025-Lin_et_al.md"
     },
     "I--Powers-2011": {
       "stem": "I--Powers-2011",
@@ -1762,9 +1762,9 @@
       "publication_type": "journal article",
       "note": "Held file is the author's postprint of the Journal of Machine Learning Technologies article (arXiv:2010.16061, 27 pages); the article itself runs 37-63. Cited in Chapter II for informedness, markedness and correlation as chance-corrected evaluation measures.",
       "metadata_source": "verified from PDF page 1 and the arXiv record on 2026-11-24",
-      "source_pdf_path": "literature/sources/Powers, 2011.pdf",
-      "conversion_md": "Powers, 2011_marked.md",
-      "conversion_md_path": "literature/markdowns/Powers, 2011_marked.md"
+      "source_pdf_path": "studies/sources/Powers, 2011.pdf",
+      "conversion_md": "2011-Powers.md",
+      "conversion_md_path": "studies/markdowns/2011-Powers.md"
     }
   }
 }

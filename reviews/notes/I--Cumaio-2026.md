@@ -188,4 +188,4 @@ Financial literacy and behavioural finance developed largely independently and w
 
 ---
 
-Conversion: [`Cumaio et al., 2026_marked.md`](../../literature/mds/Cumaio et al., 2026_marked.md)
+Conversion: [`2026-Cumaio_et_al.md`](../../studies/markdowns/2026-Cumaio_et_al.md)

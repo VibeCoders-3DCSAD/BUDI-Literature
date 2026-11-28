@@ -216,4 +216,4 @@ Household final consumption expenditure is 73.5% of Philippine GDP, and the 2020
 
 ---
 
-Conversion: [`Dasmarinas et al., 2024_marked.md`](../../literature/mds/Dasmarinas et al., 2024_marked.md)
+Conversion: [`2024-Dasmariñas_et_al.md`](../../studies/markdowns/2024-Dasmariñas_et_al.md)

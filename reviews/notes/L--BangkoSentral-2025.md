@@ -158,4 +158,4 @@ CLAIM AUDIT
 
 ---
 
-Conversion: [`Bangko Sentral ng Pilipinas, 2025_marked.md`](../../literature/mds/Bangko Sentral ng Pilipinas, 2025_marked.md)
+Conversion: [`2025-Bangko_Sentral_ng_Pilipinas.md`](../../studies/markdowns/2025-Bangko_Sentral_ng_Pilipinas.md)

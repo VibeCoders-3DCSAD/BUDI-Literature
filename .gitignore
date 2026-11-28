@@ -3,15 +3,16 @@ __pycache__/
 *.pyc
 .venv/
 
-# Corpus markdown and sidecar — committed (conversions live flat in literature/mds/)
-!literature/mds/
-!literature/mds/**/
+# Corpus markdown and sidecar — committed (conversions live flat in
+# literature/markdowns/ and studies/markdowns/)
+!literature/markdowns/
+!literature/markdowns/**/
+!studies/markdowns/
+!studies/markdowns/**/
 
-# PDFs — fetched, not committed (use scripts/fetch_pdfs.py)
-literature/pdfs/
-*.pdf
+# Source PDFs are committed through Git LFS — see .gitattributes.
 
-# Intake bucket — staged downloads, triaged into literature/pdfs/
+# Intake bucket — staged downloads, triaged into a collection's sources/
 bucket/
 
 # Derived heavy artifacts (regenerable, if a stage ever needs them)
@@ -23,7 +24,7 @@ cache/
 *.zip
 
 # ...except the generated review tables, which are deliverables
-!review/data/*.csv
+!reviews/data/*.csv
 
 # Local scratch
 *.log

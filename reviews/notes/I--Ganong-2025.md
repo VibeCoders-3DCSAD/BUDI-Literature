@@ -365,4 +365,4 @@ The paper uses two main datasets. The primary dataset comes from a payroll proce
 
 ---
 
-Conversion: [`Ganong et al., 2025_marked.md`](../../literature/mds/Ganong et al., 2025_marked.md)
+Conversion: [`2025-Ganong_et_al.md`](../../studies/markdowns/2025-Ganong_et_al.md)

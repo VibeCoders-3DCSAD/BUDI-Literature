@@ -120,4 +120,4 @@ Panel data are scarce outside a few countries; even in the United States there i
 
 ---
 
-Conversion: [`Deaton, 1985_marked.md`](../../literature/markdowns/Deaton, 1985_marked.md)
+Conversion: [`1985-Deaton.md`](../../studies/markdowns/1985-Deaton.md)

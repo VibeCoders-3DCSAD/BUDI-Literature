@@ -1,6 +1,6 @@
 # Related Studies
 
-Generated 2026-11-24 from `reviews/notes/`. 52 extracted works are marked `review_stream: study`.
+Generated 2026-11-28 from `reviews/notes/`. 52 extracted works are marked `review_stream: study`.
 These works report primary data, a model, or a system evaluation and are summarized for comparison.
 
 | Study | Design | Sample | Key finding | Limitation | Modules |

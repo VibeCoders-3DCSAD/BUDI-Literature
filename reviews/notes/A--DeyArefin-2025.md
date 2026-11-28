@@ -251,4 +251,4 @@ Many people find budgeting tedious and complex, which the paper links to overspe
 
 ---
 
-Conversion: [`Dey & Arefin, 2025_marked.md`](../../literature/mds/Dey & Arefin, 2025_marked.md)
+Conversion: [`2025-Dey_&_Arefin.md`](../../studies/markdowns/2025-Dey_&_Arefin.md)
